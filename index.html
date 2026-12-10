@@ -30,7 +30,7 @@ input,select,button,textarea{font:inherit}input,select,textarea{background:#0f12
 <select id="sort"><option value="default">標準順</option><option value="fav">★多い順</option></select>
 </div>
 <div class="stats">
-<span class="pill">接続 <b id="conn">接続中…</b></span>
+<span class="pill">接続 <b id="conn">接続中…</b></span><span class="pill">オンライン <b id="onlineCount">0</b>人：<span id="onlineNames">-</span></span>
 <span class="pill">全体 <b id="all">0</b></span>
 <span class="pill">お気に入り <b id="favTotal">0</b></span>
 <span class="pill">残す <b id="keepN">0</b></span>
@@ -54,13 +54,13 @@ input,select,button,textarea{font:inherit}input,select,textarea{background:#0f12
 const BASE=[{"name":"Ars Nouveau","cat":"魔法","desc":"自作スペル・魔法遊び"},{"name":"Apotheosis","cat":"装備・戦闘","desc":"装備厳選・Gem・強化"},{"name":"Artifacts","cat":"探索・装備","desc":"特殊アクセサリー・装備"},{"name":"L_Ender's Cataclysm","cat":"ボス","desc":"大型ボス・伝説武器"},{"name":"Corail Tombstone","cat":"死亡保護・探索","desc":"死亡時のお墓・アイテム保護"},{"name":"Sophisticated Backpacks","cat":"探索・便利","desc":"高機能バックパック"},{"name":"Waystones","cat":"移動","desc":"登録地点へのワープ"},{"name":"Farmer's Delight","cat":"料理","desc":"農業・料理拡張"},{"name":"FTB Ultimine","cat":"採掘・便利","desc":"一括採掘・一括伐採"},{"name":"JourneyMap","cat":"MAP","desc":"ミニマップ＋全体マップ"},{"name":"Xaero's Minimap","cat":"MAP","desc":"軽量ミニマップ"},{"name":"Xaero's World Map","cat":"MAP","desc":"全体マップ"},{"name":"Iron's Spells 'n Spellbooks","cat":"魔法","desc":"戦闘魔法・召喚"},{"name":"Create","cat":"工業","desc":"歯車・装置・列車"},{"name":"Create Crafts & Additions","cat":"工業","desc":"Createの動力とFE連携"},{"name":"Mekanism","cat":"工業","desc":"鉱石処理・機械・QIO"},{"name":"Mekanism: Generators","cat":"工業","desc":"発電系"},{"name":"Mekanism: Tools","cat":"装備","desc":"Paxel・装備・武器"},{"name":"Applied Energistics 2","cat":"倉庫・自動化","desc":"ME倉庫・自動クラフト"},{"name":"Applied Mekanistics","cat":"倉庫・自動化","desc":"AE2とMekanism連携"},{"name":"AE2 Wireless Terminals","cat":"倉庫・自動化","desc":"無線ME端末"},{"name":"Sophisticated Storage","cat":"倉庫","desc":"高機能ストレージ"},{"name":"Functional Storage","cat":"倉庫","desc":"大量素材向けドロワー"},{"name":"Flux Networks","cat":"電力","desc":"無線送電"},{"name":"Easy Villagers","cat":"便利","desc":"村人運搬・管理"},{"name":"FTB Chunks","cat":"管理・便利","desc":"領地保護・チャンクロード"},{"name":"JEI","cat":"UI・便利","desc":"レシピ・用途検索"},{"name":"Jade","cat":"UI・便利","desc":"見ているブロック情報表示"},{"name":"AppleSkin","cat":"UI・便利","desc":"満腹度表示"},{"name":"Mouse Tweaks","cat":"UI・便利","desc":"インベントリ操作改善"},{"name":"ModernFix","cat":"軽量化","desc":"メモリ・起動時間の最適化"},{"name":"FerriteCore","cat":"軽量化","desc":"メモリ使用量の最適化"},{"name":"Spark","cat":"管理","desc":"TPS・負荷原因の確認"},{"name":"Chunky","cat":"管理","desc":"ワールド事前生成"},{"name":"The Aether","cat":"別ディメンション","desc":"空の異世界・探索"},{"name":"Twilight Forest","cat":"別ディメンション","desc":"黄昏の森・ダンジョン・ボス"},{"name":"The Bumblezone","cat":"別ディメンション","desc":"蜂の異世界"},{"name":"The Undergarden","cat":"別ディメンション","desc":"地下系異世界"},{"name":"Eternal Starlight","cat":"別ディメンション","desc":"異世界探索"},{"name":"MineColonies","cat":"街・NPC","desc":"コロニー運営"},{"name":"Chipped","cat":"建築","desc":"大量の装飾ブロック"},{"name":"FramedBlocks","cat":"建築","desc":"自由形状の建築ブロック"},{"name":"Modern Industrialization","cat":"工業","desc":"大型工業"},{"name":"Immersive Engineering","cat":"工業","desc":"大型工業"},{"name":"Ice and Fire","cat":"冒険・モブ","desc":"ドラゴン・強敵"},{"name":"Hostile Neural Networks","cat":"資源自動化","desc":"モブ素材の自動化"},{"name":"Just Dire Things","cat":"便利・装備","desc":"便利ツール・時間加速など"},{"name":"SlashBlade: Resharped","cat":"武器","desc":"抜刀剣"},{"name":"[TaCZ] Timeless and Classics Zero","cat":"武器","desc":"銃MOD"},{"name":"Touhou Little Maid","cat":"ペット","desc":"東方リトルメイド"}];
 const cfg=window.MOD_LAB_CONFIG;
 const sb=supabase.createClient(cfg.supabaseUrl,cfg.supabaseKey);
-let state=[],favorites=[];
+let state=[],favorites=[],presenceChannel=null;
 const qs=new URLSearchParams(location.search);
 let room=qs.get("room");
 if(!room){room=crypto.randomUUID().replaceAll("-","");qs.set("room",room);history.replaceState(null,"",location.pathname+"?"+qs)}
 const nameInput=document.querySelector("#userName");
 nameInput.value=localStorage.getItem("modlab-name")||"";
-nameInput.oninput=()=>localStorage.setItem("modlab-name",nameInput.value.trim());
+nameInput.oninput=()=>{localStorage.setItem("modlab-name",nameInput.value.trim());updatePresence();};
 const myName=()=>nameInput.value.trim()||"匿名";
 let uid=localStorage.getItem("modlab-uid");if(!uid){uid=crypto.randomUUID();localStorage.setItem("modlab-uid",uid)}
 const favs=n=>favorites.filter(f=>f.mod_name===n);
@@ -75,12 +75,37 @@ async function refresh(){
  const b=await sb.from("mod_favorites").select("*").eq("room_id",room);
  if(!a.error)state=a.data.map(row);if(!b.error)favorites=b.data||[];render();
 }
+function renderPresence(){
+ if(!presenceChannel)return;
+ const p=presenceChannel.presenceState();
+ const members=Object.values(p).flat().filter(Boolean);
+ const byUser=new Map();
+ members.forEach(m=>{if(m.user_id)byUser.set(m.user_id,m)});
+ const list=[...byUser.values()].sort((a,b)=>(a.user_name||"").localeCompare(b.user_name||"","ja"));
+ document.querySelector("#onlineCount").textContent=list.length;
+ document.querySelector("#onlineNames").textContent=list.length?list.map(x=>x.user_name||"匿名").join(" / "):"-";
+}
+async function updatePresence(){
+ if(!presenceChannel)return;
+ const n=nameInput.value.trim()||"匿名";
+ try{await presenceChannel.track({user_id:uid,user_name:n,online_at:new Date().toISOString()});}catch(e){console.error(e)}
+}
+async function setupPresence(){
+ presenceChannel=sb.channel("presence-"+room,{config:{presence:{key:uid}}});
+ presenceChannel
+  .on("presence",{event:"sync"},renderPresence)
+  .on("presence",{event:"join"},renderPresence)
+  .on("presence",{event:"leave"},renderPresence)
+  .subscribe(async status=>{if(status==="SUBSCRIBED")await updatePresence();});
+}
+window.addEventListener("beforeunload",()=>{try{presenceChannel?.untrack()}catch(e){}});
 async function init(){
  let r=await sb.from("mod_items").select("*").eq("room_id",room);
  if(r.error){document.querySelector("#conn").textContent="接続エラー";console.error(r.error);return}
  if(!r.data.length){const seed=BASE.map(x=>db({...x,status:"pool",note:""}));await sb.from("mod_items").upsert(seed,{onConflict:"room_id,mod_name"})}
  await refresh();
  document.querySelector("#conn").textContent="リアルタイム";document.querySelector("#conn").className="live";
+ await setupPresence();
  sb.channel("room-"+room)
  .on("postgres_changes",{event:"*",schema:"public",table:"mod_items",filter:"room_id=eq."+room},refresh)
  .on("postgres_changes",{event:"*",schema:"public",table:"mod_favorites",filter:"room_id=eq."+room},refresh)
