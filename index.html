@@ -130,7 +130,7 @@ function card(x){
  const e=document.createElement("article");e.className="card";e.dataset.cat=x.cat;e.dataset.search=(x.name+" "+x.cat+" "+x.desc+" "+x.note).toLowerCase();
  const fs=favs(x.name);
  e.innerHTML='<div class="top"><div><div class="name"></div><div class="cat"></div></div><button class="star"></button></div><div class="desc"></div><div class="favline"></div><div class="actions"><button>残す</button><button>検討</button><button>外す</button></div><input class="note" placeholder="通話メモ…"><div class="who"></div>';
- e.querySelector(".name").textContent=x.name;const isOfficial=OFFICIAL_NAMES.has(x.name);e.querySelector(".cat").textContent=(x.cat==="ATM10収録"?"ATM10収録":x.cat+(isOfficial?" · ATM10":" · 追加候補"));e.querySelector(".desc").textContent=x.desc||"";
+ e.querySelector(".name").textContent=x.name;const isOfficial=OFFICIAL_NAMES.has(x.name);e.querySelector(".cat").textContent=(x.cat==="ATM10収録"?"未分類（ATM10収録）":x.cat+(isOfficial?" · ATM10":" · 追加候補"));e.querySelector(".desc").textContent=x.desc||"";
  const st=e.querySelector(".star");st.textContent=mine(x.name)?"★":"☆";st.classList.toggle("on",mine(x.name));st.onclick=()=>toggleFav(x.name);
  const line=e.querySelector(".favline");const cnt=document.createElement("span");cnt.className="favcount";cnt.textContent="★ "+fs.length;line.appendChild(cnt);
  fs.sort((a,b)=>(a.user_name||"").localeCompare(b.user_name||"","ja")).forEach(f=>{const c=document.createElement("span");c.className="chip";const d=document.createElement("span");d.className="dot";d.style.setProperty("--h",hue(f.user_id||f.user_name));d.textContent=[...(f.user_name||"?")][0];const t=document.createElement("span");t.textContent=f.user_name||"匿名";c.append(d,t);line.appendChild(c)});
@@ -146,7 +146,7 @@ function render(){
  const count=s=>state.filter(x=>x.status===s).length;
  const officialCount=state.filter(x=>OFFICIAL_NAMES.has(x.name)).length;const extraCount=state.length-officialCount;document.querySelector("#all").textContent=officialCount;document.querySelector("#extraN").textContent=extraCount;document.querySelector("#favTotal").textContent=favorites.length;document.querySelector("#keepN").textContent=count("keep");document.querySelector("#maybeN").textContent=count("maybe");document.querySelector("#dropN").textContent=count("drop");
  ["pool","keep","maybe","drop"].forEach(id=>document.querySelector("#"+id+" .num").textContent=count(id)+"件");
- const sel=document.querySelector("#cat"),old=sel.value,cats=[...new Set(state.map(x=>x.cat))].sort();sel.innerHTML='<option value="">全ジャンル</option>'+cats.map(c=>'<option>'+c+'</option>').join("");sel.value=old;filter();
+ const sel=document.querySelector("#cat"),old=sel.value,cats=[...new Set(state.map(x=>x.cat))].sort();sel.innerHTML='<option value="">全ジャンル</option>'+cats.map(c=>'<option value="'+c+'">'+(c==="ATM10収録"?"未分類（ATM10収録）":c)+'</option>').join("");sel.value=old;filter();
 }
 function filter(){const q=document.querySelector("#search").value.toLowerCase(),c=document.querySelector("#cat").value;document.querySelectorAll(".card").forEach(e=>e.classList.toggle("hide",!((!q||e.dataset.search.includes(q))&&(!c||e.dataset.cat===c))))}
 document.querySelector("#search").oninput=filter;document.querySelector("#cat").onchange=filter;document.querySelector("#sort").onchange=render;
