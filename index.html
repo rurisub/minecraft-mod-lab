@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minecraft MOD Lab</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<style>
+:root{--bg:#0d100e;--panel:#171b18;--card:#202621;--line:#354038;--text:#f2f4ef;--muted:#9ea8a1;--green:#78b35d;--gold:#e0b85f;--red:#c67873;--mint:#69d39f}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0%,rgba(120,179,93,.11),transparent 28%),linear-gradient(#111512,#0b0e0c);color:var(--text);font:14px/1.55 system-ui,"Yu Gothic",Meiryo,sans-serif}
+header{max-width:1500px;margin:auto;padding:30px 24px 14px}.brand{display:flex;gap:13px;align-items:center}.cube{width:46px;height:46px;border-radius:8px;background:linear-gradient(#76aa55 0 43%,#72583d 43%);box-shadow:inset 0 -5px rgba(0,0,0,.14),0 12px 28px #0005}h1{margin:0;font-size:30px}.sub{color:var(--muted)}
+main{max-width:1500px;margin:auto;padding:0 24px 50px}.online{background:#15261b;border:1px solid #3c684d;border-radius:12px;padding:10px 12px;margin-bottom:12px}.toolbar{display:grid;grid-template-columns:minmax(230px,1fr) 180px 170px 150px;gap:8px;background:#181d19ed;border:1px solid var(--line);padding:10px;border-radius:13px;position:sticky;top:8px;z-index:10}
+input,select,button,textarea{font:inherit}input,select,textarea{background:#0f1210;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px 10px}button{background:#252c27;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;cursor:pointer}button:hover{border-color:#718078}
+.stats{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.pill{background:#151916;border:1px solid var(--line);border-radius:999px;padding:5px 10px;color:var(--muted)}.pill b{color:var(--text)}.live{color:var(--mint)!important}
+.board{display:grid;grid-template-columns:repeat(4,minmax(240px,1fr));gap:12px;align-items:start}.col{background:#171b18eb;border:1px solid var(--line);border-radius:14px;overflow:hidden;min-height:390px}.head{display:flex;justify-content:space-between;padding:11px 12px;border-bottom:1px solid var(--line)}.head h2{font-size:14px;margin:0}#pool .head{border-top:3px solid #737970}#keep .head{border-top:3px solid var(--mint)}#maybe .head{border-top:3px solid var(--gold)}#drop .head{border-top:3px solid var(--red)}.cards{display:grid;gap:8px;padding:9px}
+.card{background:var(--card);border:1px solid #303a33;border-radius:10px;padding:10px}.card.hide{display:none}.top{display:flex;justify-content:space-between;gap:7px}.name{font-weight:800}.cat{font-size:11px;color:#b6c0b9}.desc{font-size:12px;color:var(--muted);margin:6px 0}.star{font-size:20px;background:transparent;border:0;padding:0;color:#707972}.star.on{color:var(--gold)}.favline{display:flex;gap:5px;flex-wrap:wrap;align-items:center;min-height:22px;margin:6px 0}.favcount{font-size:10px;color:#879188}.chip{display:inline-flex;align-items:center;gap:4px;background:#151a17;border:1px solid #465149;border-radius:999px;padding:2px 7px;font-size:10px}.dot{width:16px;height:16px;border-radius:50%;display:grid;place-items:center;background:hsl(var(--h) 38% 36%);font-size:9px;font-weight:800}
+.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.actions button{font-size:11px;padding:6px 3px}.note{width:100%;margin-top:6px;font-size:11px;padding:6px 7px}.who{font-size:10px;color:#7f8a82;margin-top:5px}
+.bottom{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:13px}.box{background:#171b18;border:1px solid var(--line);border-radius:13px;padding:12px}.box h3{margin:0 0 8px;font-size:14px}.add{display:grid;grid-template-columns:1.2fr .8fr 1.4fr auto;gap:7px}textarea{width:100%;min-height:140px}
+@media(max-width:1100px){.board{grid-template-columns:repeat(2,1fr)}.bottom{grid-template-columns:1fr}}@media(max-width:700px){header,main{padding-left:12px;padding-right:12px}.toolbar{grid-template-columns:1fr 1fr}.board{grid-template-columns:1fr}.add{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="cube"></div><div><h1>Minecraft MOD Lab</h1><div class="sub">6人でリアルタイムにMODを選ぶ共有ボード</div></div></div></header>
+<main>
+<div class="online"><b>オンライン共有モード</b>　同じURLを開いたメンバーの選択・お気に入り・メモが同期されます。</div>
+<div class="toolbar">
+<input id="search" placeholder="MOD名・ジャンル・メモで検索">
+<select id="cat"><option value="">全ジャンル</option></select>
+<input id="userName" placeholder="最初に自分の名前を入力">
+<select id="sort"><option value="default">標準順</option><option value="fav">★多い順</option></select>
+</div>
+<div class="stats">
+<span class="pill">接続 <b id="conn">接続中…</b></span>
+<span class="pill">全体 <b id="all">0</b></span>
+<span class="pill">お気に入り <b id="favTotal">0</b></span>
+<span class="pill">残す <b id="keepN">0</b></span>
+<span class="pill">検討 <b id="maybeN">0</b></span>
+<span class="pill">外す <b id="dropN">0</b></span>
+<button id="copyLink">共有URLをコピー</button>
+</div>
+<div class="board">
+<section id="pool" class="col"><div class="head"><h2>未選定</h2><span class="num"></span></div><div class="cards"></div></section>
+<section id="keep" class="col"><div class="head"><h2>残す</h2><span class="num"></span></div><div class="cards"></div></section>
+<section id="maybe" class="col"><div class="head"><h2>検討</h2><span class="num"></span></div><div class="cards"></div></section>
+<section id="drop" class="col"><div class="head"><h2>外す</h2><span class="num"></span></div><div class="cards"></div></section>
+</div>
+<div class="bottom">
+<div class="box"><h3>候補MODを追加</h3><div class="add"><input id="newName" placeholder="MOD名"><input id="newCat" placeholder="ジャンル"><input id="newDesc" placeholder="説明"><button id="add">追加</button></div></div>
+<div class="box"><h3>Discord共有用まとめ</h3><div style="display:flex;gap:7px;margin-bottom:7px"><button id="make">まとめを作る</button><button id="copy">コピー</button></div><textarea id="summary"></textarea></div>
+</div>
+</main>
+<script src="./config.js"></script>
+<script>
+const BASE=[{"name":"Ars Nouveau","cat":"魔法","desc":"自作スペル・魔法遊び"},{"name":"Apotheosis","cat":"装備・戦闘","desc":"装備厳選・Gem・強化"},{"name":"Artifacts","cat":"探索・装備","desc":"特殊アクセサリー・装備"},{"name":"L_Ender's Cataclysm","cat":"ボス","desc":"大型ボス・伝説武器"},{"name":"Corail Tombstone","cat":"死亡保護・探索","desc":"死亡時のお墓・アイテム保護"},{"name":"Sophisticated Backpacks","cat":"探索・便利","desc":"高機能バックパック"},{"name":"Waystones","cat":"移動","desc":"登録地点へのワープ"},{"name":"Farmer's Delight","cat":"料理","desc":"農業・料理拡張"},{"name":"FTB Ultimine","cat":"採掘・便利","desc":"一括採掘・一括伐採"},{"name":"JourneyMap","cat":"MAP","desc":"ミニマップ＋全体マップ"},{"name":"Xaero's Minimap","cat":"MAP","desc":"軽量ミニマップ"},{"name":"Xaero's World Map","cat":"MAP","desc":"全体マップ"},{"name":"Iron's Spells 'n Spellbooks","cat":"魔法","desc":"戦闘魔法・召喚"},{"name":"Create","cat":"工業","desc":"歯車・装置・列車"},{"name":"Create Crafts & Additions","cat":"工業","desc":"Createの動力とFE連携"},{"name":"Mekanism","cat":"工業","desc":"鉱石処理・機械・QIO"},{"name":"Mekanism: Generators","cat":"工業","desc":"発電系"},{"name":"Mekanism: Tools","cat":"装備","desc":"Paxel・装備・武器"},{"name":"Applied Energistics 2","cat":"倉庫・自動化","desc":"ME倉庫・自動クラフト"},{"name":"Applied Mekanistics","cat":"倉庫・自動化","desc":"AE2とMekanism連携"},{"name":"AE2 Wireless Terminals","cat":"倉庫・自動化","desc":"無線ME端末"},{"name":"Sophisticated Storage","cat":"倉庫","desc":"高機能ストレージ"},{"name":"Functional Storage","cat":"倉庫","desc":"大量素材向けドロワー"},{"name":"Flux Networks","cat":"電力","desc":"無線送電"},{"name":"Easy Villagers","cat":"便利","desc":"村人運搬・管理"},{"name":"FTB Chunks","cat":"管理・便利","desc":"領地保護・チャンクロード"},{"name":"JEI","cat":"UI・便利","desc":"レシピ・用途検索"},{"name":"Jade","cat":"UI・便利","desc":"見ているブロック情報表示"},{"name":"AppleSkin","cat":"UI・便利","desc":"満腹度表示"},{"name":"Mouse Tweaks","cat":"UI・便利","desc":"インベントリ操作改善"},{"name":"ModernFix","cat":"軽量化","desc":"メモリ・起動時間の最適化"},{"name":"FerriteCore","cat":"軽量化","desc":"メモリ使用量の最適化"},{"name":"Spark","cat":"管理","desc":"TPS・負荷原因の確認"},{"name":"Chunky","cat":"管理","desc":"ワールド事前生成"},{"name":"The Aether","cat":"別ディメンション","desc":"空の異世界・探索"},{"name":"Twilight Forest","cat":"別ディメンション","desc":"黄昏の森・ダンジョン・ボス"},{"name":"The Bumblezone","cat":"別ディメンション","desc":"蜂の異世界"},{"name":"The Undergarden","cat":"別ディメンション","desc":"地下系異世界"},{"name":"Eternal Starlight","cat":"別ディメンション","desc":"異世界探索"},{"name":"MineColonies","cat":"街・NPC","desc":"コロニー運営"},{"name":"Chipped","cat":"建築","desc":"大量の装飾ブロック"},{"name":"FramedBlocks","cat":"建築","desc":"自由形状の建築ブロック"},{"name":"Modern Industrialization","cat":"工業","desc":"大型工業"},{"name":"Immersive Engineering","cat":"工業","desc":"大型工業"},{"name":"Ice and Fire","cat":"冒険・モブ","desc":"ドラゴン・強敵"},{"name":"Hostile Neural Networks","cat":"資源自動化","desc":"モブ素材の自動化"},{"name":"Just Dire Things","cat":"便利・装備","desc":"便利ツール・時間加速など"},{"name":"SlashBlade: Resharped","cat":"武器","desc":"抜刀剣"},{"name":"[TaCZ] Timeless and Classics Zero","cat":"武器","desc":"銃MOD"},{"name":"Touhou Little Maid","cat":"ペット","desc":"東方リトルメイド"}];
+const cfg=window.MOD_LAB_CONFIG;
+const sb=supabase.createClient(cfg.supabaseUrl,cfg.supabaseKey);
+let state=[],favorites=[];
+const qs=new URLSearchParams(location.search);
+let room=qs.get("room");
+if(!room){room=crypto.randomUUID().replaceAll("-","");qs.set("room",room);history.replaceState(null,"",location.pathname+"?"+qs)}
+const nameInput=document.querySelector("#userName");
+nameInput.value=localStorage.getItem("modlab-name")||"";
+nameInput.oninput=()=>localStorage.setItem("modlab-name",nameInput.value.trim());
+const myName=()=>nameInput.value.trim()||"匿名";
+let uid=localStorage.getItem("modlab-uid");if(!uid){uid=crypto.randomUUID();localStorage.setItem("modlab-uid",uid)}
+const favs=n=>favorites.filter(f=>f.mod_name===n);
+const mine=n=>favorites.some(f=>f.mod_name===n&&f.user_id===uid);
+const hue=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))%360;return h};
+const status=s=>["pool","keep","maybe","drop"].includes(s)?s:"pool";
+const row=x=>({name:x.mod_name,cat:x.category,desc:x.description,status:status(x.status),note:x.note||"",updated_by:x.updated_by||""});
+const db=x=>({room_id:room,mod_name:x.name,category:x.cat||"その他",description:x.desc||"",wish:false,status:x.status||"pool",note:x.note||"",updated_by:myName(),updated_at:new Date().toISOString()});
+
+async function refresh(){
+ const a=await sb.from("mod_items").select("*").eq("room_id",room);
+ const b=await sb.from("mod_favorites").select("*").eq("room_id",room);
+ if(!a.error)state=a.data.map(row);if(!b.error)favorites=b.data||[];render();
+}
+async function init(){
+ let r=await sb.from("mod_items").select("*").eq("room_id",room);
+ if(r.error){document.querySelector("#conn").textContent="接続エラー";console.error(r.error);return}
+ if(!r.data.length){const seed=BASE.map(x=>db({...x,status:"pool",note:""}));await sb.from("mod_items").upsert(seed,{onConflict:"room_id,mod_name"})}
+ await refresh();
+ document.querySelector("#conn").textContent="リアルタイム";document.querySelector("#conn").className="live";
+ sb.channel("room-"+room)
+ .on("postgres_changes",{event:"*",schema:"public",table:"mod_items",filter:"room_id=eq."+room},refresh)
+ .on("postgres_changes",{event:"*",schema:"public",table:"mod_favorites",filter:"room_id=eq."+room},refresh)
+ .subscribe();
+}
+async function save(x){x.updated_by=myName();render();const r=await sb.from("mod_items").upsert(db(x),{onConflict:"room_id,mod_name"});if(r.error)console.error(r.error)}
+async function toggleFav(n){
+ if(!nameInput.value.trim()){nameInput.focus();alert("先に自分の名前を入力してね");return}
+ if(mine(n))await sb.from("mod_favorites").delete().eq("room_id",room).eq("mod_name",n).eq("user_id",uid);
+ else await sb.from("mod_favorites").insert({room_id:room,mod_name:n,user_id:uid,user_name:myName()});
+ await refresh();
+}
+function card(x){
+ const e=document.createElement("article");e.className="card";e.dataset.cat=x.cat;e.dataset.search=(x.name+" "+x.cat+" "+x.desc+" "+x.note).toLowerCase();
+ const fs=favs(x.name);
+ e.innerHTML='<div class="top"><div><div class="name"></div><div class="cat"></div></div><button class="star"></button></div><div class="desc"></div><div class="favline"></div><div class="actions"><button>残す</button><button>検討</button><button>外す</button></div><input class="note" placeholder="通話メモ…"><div class="who"></div>';
+ e.querySelector(".name").textContent=x.name;e.querySelector(".cat").textContent=x.cat;e.querySelector(".desc").textContent=x.desc||"";
+ const st=e.querySelector(".star");st.textContent=mine(x.name)?"★":"☆";st.classList.toggle("on",mine(x.name));st.onclick=()=>toggleFav(x.name);
+ const line=e.querySelector(".favline");const cnt=document.createElement("span");cnt.className="favcount";cnt.textContent="★ "+fs.length;line.appendChild(cnt);
+ fs.sort((a,b)=>(a.user_name||"").localeCompare(b.user_name||"","ja")).forEach(f=>{const c=document.createElement("span");c.className="chip";const d=document.createElement("span");d.className="dot";d.style.setProperty("--h",hue(f.user_id||f.user_name));d.textContent=[...(f.user_name||"?")][0];const t=document.createElement("span");t.textContent=f.user_name||"匿名";c.append(d,t);line.appendChild(c)});
+ const bs=e.querySelectorAll(".actions button");bs[0].onclick=()=>{x.status="keep";save(x)};bs[1].onclick=()=>{x.status="maybe";save(x)};bs[2].onclick=()=>{x.status="drop";save(x)};
+ const note=e.querySelector(".note");note.value=x.note||"";let timer;note.oninput=ev=>{x.note=ev.target.value;clearTimeout(timer);timer=setTimeout(()=>save(x),450)};
+ e.querySelector(".who").textContent=x.updated_by?"最終更新："+x.updated_by:"";
+ return e;
+}
+function render(){
+ ["pool","keep","maybe","drop"].forEach(id=>document.querySelector("#"+id+" .cards").innerHTML="");
+ let arr=[...state];if(document.querySelector("#sort").value==="fav")arr.sort((a,b)=>favs(b.name).length-favs(a.name).length||a.name.localeCompare(b.name,"ja"));
+ arr.forEach(x=>document.querySelector("#"+status(x.status)+" .cards").appendChild(card(x)));
+ const count=s=>state.filter(x=>x.status===s).length;
+ document.querySelector("#all").textContent=state.length;document.querySelector("#favTotal").textContent=favorites.length;document.querySelector("#keepN").textContent=count("keep");document.querySelector("#maybeN").textContent=count("maybe");document.querySelector("#dropN").textContent=count("drop");
+ ["pool","keep","maybe","drop"].forEach(id=>document.querySelector("#"+id+" .num").textContent=count(id)+"件");
+ const sel=document.querySelector("#cat"),old=sel.value,cats=[...new Set(state.map(x=>x.cat))].sort();sel.innerHTML='<option value="">全ジャンル</option>'+cats.map(c=>'<option>'+c+'</option>').join("");sel.value=old;filter();
+}
+function filter(){const q=document.querySelector("#search").value.toLowerCase(),c=document.querySelector("#cat").value;document.querySelectorAll(".card").forEach(e=>e.classList.toggle("hide",!((!q||e.dataset.search.includes(q))&&(!c||e.dataset.cat===c))))}
+document.querySelector("#search").oninput=filter;document.querySelector("#cat").onchange=filter;document.querySelector("#sort").onchange=render;
+document.querySelector("#copyLink").onclick=async()=>{await navigator.clipboard.writeText(location.href);document.querySelector("#copyLink").textContent="コピーしました";setTimeout(()=>document.querySelector("#copyLink").textContent="共有URLをコピー",1200)};
+document.querySelector("#add").onclick=async()=>{const n=document.querySelector("#newName").value.trim();if(!n)return;const x={name:n,cat:document.querySelector("#newCat").value.trim()||"その他",desc:document.querySelector("#newDesc").value.trim(),status:"pool",note:""};await save(x);await refresh();document.querySelector("#newName").value="";document.querySelector("#newCat").value="";document.querySelector("#newDesc").value=""};
+function summary(){const sec=(t,a)=>a.length?"【"+t+"】\n"+a.map(x=>"・"+x.name+(x.note?"｜"+x.note:"")).join("\n"):"";const fm=state.filter(x=>favs(x.name).length).sort((a,b)=>favs(b.name).length-favs(a.name).length);const fav=fm.length?"【お気に入り】\n"+fm.map(x=>"・"+x.name+" ★"+favs(x.name).length+"（"+favs(x.name).map(f=>f.user_name).join("、")+"）").join("\n"):"";return [fav,sec("残す",state.filter(x=>x.status==="keep")),sec("検討",state.filter(x=>x.status==="maybe")),sec("外す",state.filter(x=>x.status==="drop"))].filter(Boolean).join("\n\n")}
+document.querySelector("#make").onclick=()=>document.querySelector("#summary").value=summary();document.querySelector("#copy").onclick=async()=>{const t=summary();document.querySelector("#summary").value=t;await navigator.clipboard.writeText(t)};
+init();
+</script>
+</body></html>
