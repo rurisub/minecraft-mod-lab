@@ -2,7 +2,7 @@ window.ATM10_MODS=[
   {
     "name": "Accelerated Decay",
     "cat": "軽量化・管理",
-    "desc": "v21.0.0 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "accelerateddecay",
     "version": "21.0.0",
     "modrinthHash": "b023fe4daf1379f0f4233bea02ba112f3854db3e",
@@ -11,7 +11,7 @@ window.ATM10_MODS=[
   {
     "name": "Actually Additions",
     "cat": "アドオン・連携",
-    "desc": "v1.3.26 / ATM10 8.6収録",
+    "desc": "発電・加工・便利機械などを追加する工業系MOD",
     "modId": "actuallyadditions",
     "version": "1.3.26",
     "modrinthHash": "bd1826f117065dc3d73f0a7197091a4c37829a06",
@@ -20,7 +20,7 @@ window.ATM10_MODS=[
   {
     "name": "Ad Astra",
     "cat": "工業・自動化",
-    "desc": "v1.16.26 / ATM10 8.6収録",
+    "desc": "ロケットで宇宙や惑星を探索できる宇宙MOD",
     "modId": "ad_astra",
     "version": "1.16.26",
     "modrinthHash": "b6c4560cc625a6847e016af576954ff1f0431d99",
@@ -29,7 +29,7 @@ window.ATM10_MODS=[
   {
     "name": "Ad Astra: Giselle Addon",
     "cat": "アドオン・連携",
-    "desc": "v8.6 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "ad_astra_giselle_addon",
     "version": "8.6",
     "modrinthHash": "8b745fe78025d0cec2d908c8ff5bf50e35679945",
@@ -38,7 +38,7 @@ window.ATM10_MODS=[
   {
     "name": "Additional Lights",
     "cat": "建築・装飾",
-    "desc": "v2.1.10 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "additional_lights",
     "version": "2.1.10",
     "modrinthHash": "8dc485146437e8ac40dd29e10747601fd4e372ca",
@@ -47,7 +47,7 @@ window.ATM10_MODS=[
   {
     "name": "Advanced AE",
     "cat": "アドオン・連携",
-    "desc": "v1.6.12-1.21.1 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "advanced_ae",
     "version": "1.6.12-1.21.1",
     "modrinthHash": "9358ccfa5477c7ab1c5ffab6c831e105fe46ecc3",
@@ -56,7 +56,7 @@ window.ATM10_MODS=[
   {
     "name": "Advanced Peripherals",
     "cat": "工業・自動化",
-    "desc": "v1.21.1-0.8.2a / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "advancedperipherals",
     "version": "1.21.1-0.8.2a",
     "modrinthHash": "c5ec43be7209c5f74b27bab0df51979f18c4d02f",
@@ -65,7 +65,7 @@ window.ATM10_MODS=[
   {
     "name": "AE2 Import Export Card",
     "cat": "アドオン・連携",
-    "desc": "v1.21.1-1.9.1 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "ae2importexportcard",
     "version": "1.21.1-1.9.1",
     "modrinthHash": "1b4fdfe01206524912fea28b7dea9e9449673018",
@@ -74,7 +74,7 @@ window.ATM10_MODS=[
   {
     "name": "AE2 JEI Integration",
     "cat": "アドオン・連携",
-    "desc": "v1.2.1 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "ae2jeiintegration",
     "version": "1.2.1",
     "modrinthHash": "e99898b3e9c32bf6ac757e7ad50247746622cdfc",
@@ -83,7 +83,7 @@ window.ATM10_MODS=[
   {
     "name": "AE2:Crafting Tree",
     "cat": "アドオン・連携",
-    "desc": "v1.21.1-1.1.1 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "ae2ct",
     "version": "1.21.1-1.1.1",
     "modrinthHash": "2e425a9dc8891bdcd3b2914506d1bc33414b61be",
@@ -92,7 +92,7 @@ window.ATM10_MODS=[
   {
     "name": "AE2NetworkAnalyzer",
     "cat": "アドオン・連携",
-    "desc": "v1.21-2.1.5-neoforge / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "ae2netanalyser",
     "version": "1.21-2.1.5-neoforge",
     "modrinthHash": "c6cb26a2031687d801bf1763dc0c75cd92f3715c",
@@ -101,7 +101,7 @@ window.ATM10_MODS=[
   {
     "name": "AE2WTLib",
     "cat": "アドオン・連携",
-    "desc": "v19.5.1 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "ae2wtlib",
     "version": "19.5.1",
     "modrinthHash": "b1bee01393b15f1eb0f46d58862ef99234e1d337",
@@ -110,7 +110,7 @@ window.ATM10_MODS=[
   {
     "name": "AEInfinityBooster",
     "cat": "アドオン・連携",
-    "desc": "v2.1.2 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "aeinfinitybooster",
     "version": "2.1.2",
     "modrinthHash": "8a4ba3b0cb8fedb499aa32f63d9e31077c934401",
@@ -119,7 +119,7 @@ window.ATM10_MODS=[
   {
     "name": "AI-Improvements",
     "cat": "軽量化・管理",
-    "desc": "v0.5.3 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "aiimprovements",
     "version": "0.5.3",
     "modrinthHash": "b4a8e11384454bcc341043b251db7fb5afdfdf45",
@@ -128,7 +128,7 @@ window.ATM10_MODS=[
   {
     "name": "Akashic Tome",
     "cat": "魔法",
-    "desc": "v1.8-30 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "akashictome",
     "version": "1.8-30",
     "modrinthHash": "6493e575f295e18fac1f7c5399c05c53caa1f7ce",
@@ -137,7 +137,7 @@ window.ATM10_MODS=[
   {
     "name": "All The Arcanist Gear",
     "cat": "装備・戦闘",
-    "desc": "v1.21.1-21.3.2 / ATM10 8.6収録",
+    "desc": "武器・防具・戦闘要素を拡張するMOD",
     "modId": "allthearcanistgear",
     "version": "1.21.1-21.3.2",
     "modrinthHash": "00298152fb92d382e1659e9c21235ecc44a03433",
@@ -146,7 +146,7 @@ window.ATM10_MODS=[
   {
     "name": "All The Leaks",
     "cat": "軽量化・管理",
-    "desc": "v1.1.16+1.21.1-neoforge / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "alltheleaks",
     "version": "1.1.16+1.21.1-neoforge",
     "modrinthHash": "216772b6278e0d99208517a9207721318903f1e5",
@@ -155,7 +155,7 @@ window.ATM10_MODS=[
   {
     "name": "All the Wizard Gear",
     "cat": "魔法",
-    "desc": "v1.21.1-1.2.0 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "allthewizardgear",
     "version": "1.21.1-1.2.0",
     "modrinthHash": "2eb0436130f08ad1228a1253649b2f28cdf89711",
@@ -164,7 +164,7 @@ window.ATM10_MODS=[
   {
     "name": "AllTheCompressed",
     "cat": "資源・採掘",
-    "desc": "v4.4.0 / ATM10 8.6収録",
+    "desc": "鉱石・採掘・資源集めを拡張するMOD",
     "modId": "allthecompressed",
     "version": "4.4.0",
     "modrinthHash": "265ef9d825d217e4dd6bf9b0c0824da982cc5c22",
@@ -173,7 +173,7 @@ window.ATM10_MODS=[
   {
     "name": "Allthemodium",
     "cat": "資源・採掘",
-    "desc": "v3.2.1 / ATM10 8.6収録",
+    "desc": "鉱石・採掘・資源集めを拡張するMOD",
     "modId": "allthemodium",
     "version": "3.2.1",
     "modrinthHash": "9e21df08231fe3c2075b5c5f4151f662dd9e22d2",
@@ -182,7 +182,7 @@ window.ATM10_MODS=[
   {
     "name": "AllTheOres",
     "cat": "資源・採掘",
-    "desc": "v3.2.0 / ATM10 8.6収録",
+    "desc": "鉱石・採掘・資源集めを拡張するMOD",
     "modId": "alltheores",
     "version": "3.2.0",
     "modrinthHash": "e13ba7f0ba43043cbe8723de7533e39accc87ad1",
@@ -191,7 +191,7 @@ window.ATM10_MODS=[
   {
     "name": "AllTheTweaks",
     "cat": "UI・便利",
-    "desc": "v2.12.1 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "allthetweaks",
     "version": "2.12.1",
     "modrinthHash": "9674aa1d15dd96cbebdaee853d120aa686928923",
@@ -200,7 +200,7 @@ window.ATM10_MODS=[
   {
     "name": "AlmostUnified",
     "cat": "UI・便利",
-    "desc": "v1.21.1-1.4.2 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "almostunified",
     "version": "1.21.1-1.4.2",
     "modrinthHash": "f9a58fa95780f4b045d30559c1fdaedaa7f0fba3",
@@ -209,7 +209,7 @@ window.ATM10_MODS=[
   {
     "name": "Amendments",
     "cat": "建築・装飾",
-    "desc": "v1.21-2.2.7 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "amendments",
     "version": "1.21-2.2.7",
     "modrinthHash": "f8db6e9b5610fab90a7c545c374feb9140fc7832",
@@ -218,7 +218,7 @@ window.ATM10_MODS=[
   {
     "name": "Apotheosis",
     "cat": "装備・戦闘",
-    "desc": "装備厳選・Gem・強化",
+    "desc": "装備厳選・強化・エンチャントを大幅に拡張するMOD",
     "modId": "apotheosis",
     "version": "8.9.0",
     "modrinthHash": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
@@ -227,7 +227,7 @@ window.ATM10_MODS=[
   {
     "name": "Apothic Attributes",
     "cat": "アドオン・連携",
-    "desc": "v2.11.0 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "apothic_attributes",
     "version": "2.11.0",
     "modrinthHash": "7ff0e452e10cb582c188626a413037e63db9ca04",
@@ -236,7 +236,7 @@ window.ATM10_MODS=[
   {
     "name": "Apothic Enchanting",
     "cat": "魔法",
-    "desc": "v1.6.4 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "apothic_enchanting",
     "version": "1.6.4",
     "modrinthHash": "d88e75b60e97dae8054ee10f3a92aa2bb812b8b9",
@@ -245,7 +245,7 @@ window.ATM10_MODS=[
   {
     "name": "Apothic Spawners",
     "cat": "アドオン・連携",
-    "desc": "v1.4.0 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "apothic_spawners",
     "version": "1.4.0",
     "modrinthHash": "b3be29751daea738e691db8949cce079e5aae3be",
@@ -254,7 +254,7 @@ window.ATM10_MODS=[
   {
     "name": "AppleSkin",
     "cat": "UI・便利",
-    "desc": "満腹度表示",
+    "desc": "満腹度や隠し満腹度を分かりやすく表示するMOD",
     "modId": "appleskin",
     "version": "3.0.9+mc1.21",
     "modrinthHash": "81cf0e668f991f83ac8820c386fbd6c9c3602246",
@@ -263,7 +263,7 @@ window.ATM10_MODS=[
   {
     "name": "Applied Energistics 2",
     "cat": "収納・物流",
-    "desc": "ME倉庫・自動クラフト",
+    "desc": "大量アイテムをデジタル収納・自動クラフトできるMOD",
     "modId": "ae2",
     "version": "19.2.19",
     "modrinthHash": "aa28d9d98d400fa9a191456bb14a433a3a2f6bfc",
@@ -272,7 +272,7 @@ window.ATM10_MODS=[
   {
     "name": "Applied Mekanistics",
     "cat": "収納・物流",
-    "desc": "AE2とMekanism連携",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "appmek",
     "version": "1.6.3",
     "modrinthHash": "bec4a47269ec23bca2329742e13409bfde69c5c3",
@@ -281,7 +281,7 @@ window.ATM10_MODS=[
   {
     "name": "AppliedFlux",
     "cat": "アドオン・連携",
-    "desc": "v1.21-2.1.7-neoforge / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "appflux",
     "version": "1.21-2.1.7-neoforge",
     "modrinthHash": "46080cef7d9cbf6d2bf6356d97838df03ff1e40c",
@@ -290,7 +290,7 @@ window.ATM10_MODS=[
   {
     "name": "Aquaculture 2",
     "cat": "モブ・ペット・NPC",
-    "desc": "v2.7.22 / ATM10 8.6収録",
+    "desc": "魚・釣り竿・釣り報酬を大幅に拡張するMOD",
     "modId": "aquaculture",
     "version": "2.7.22",
     "modrinthHash": "972b0ab7f0f07f4dbcb00af80c1addf5325d0683",
@@ -299,7 +299,7 @@ window.ATM10_MODS=[
   {
     "name": "Architectury",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v13.0.12 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "architectury",
     "version": "13.0.12",
     "modrinthHash": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
@@ -308,7 +308,7 @@ window.ATM10_MODS=[
   {
     "name": "Ars Additions",
     "cat": "アドオン・連携",
-    "desc": "v1.21.1-21.3.0 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "ars_additions",
     "version": "1.21.1-21.3.0",
     "modrinthHash": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
@@ -317,7 +317,7 @@ window.ATM10_MODS=[
   {
     "name": "Ars Controle",
     "cat": "アドオン・連携",
-    "desc": "v1.21.1-1.6.16 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "ars_controle",
     "version": "1.21.1-1.6.16",
     "modrinthHash": "795567371450debec83fe634fd0114c295f7da5a",
@@ -326,7 +326,7 @@ window.ATM10_MODS=[
   {
     "name": "Ars Creo",
     "cat": "アドオン・連携",
-    "desc": "v5.4.0 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "ars_creo",
     "version": "5.4.0",
     "modrinthHash": "22a6afd4fbe76354acc9c1ba076c89a94d120d94",
@@ -335,7 +335,7 @@ window.ATM10_MODS=[
   {
     "name": "Ars Elemancy",
     "cat": "アドオン・連携",
-    "desc": "v1.18.3 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "ars_elemancy",
     "version": "1.18.3",
     "modrinthHash": "f7e01437c86fc74e2abb2ad93554dc20c30b214b",
@@ -344,7 +344,7 @@ window.ATM10_MODS=[
   {
     "name": "Ars Elemental",
     "cat": "アドオン・連携",
-    "desc": "v0.7.10.4 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "ars_elemental",
     "version": "0.7.10.4",
     "modrinthHash": "562f640916aa6f5c83b3b3ee2384ca828b870e01",
@@ -353,7 +353,7 @@ window.ATM10_MODS=[
   {
     "name": "Ars Énergistique",
     "cat": "アドオン・連携",
-    "desc": "v2.1.1-beta / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "arseng",
     "version": "2.1.1-beta",
     "modrinthHash": "e46e7cf5c4fc5f48d1b1ea025eb59c484811b2c6",
@@ -362,7 +362,7 @@ window.ATM10_MODS=[
   {
     "name": "Ars Nouveau",
     "cat": "魔法",
-    "desc": "自作スペル・魔法遊び",
+    "desc": "自分で魔法を組み立てて使える本格魔法MOD",
     "modId": "ars_nouveau",
     "version": "5.13.5",
     "modrinthHash": "cdc946c63e1eb676f0e29e4640335c0ce68d7de3",
@@ -371,7 +371,7 @@ window.ATM10_MODS=[
   {
     "name": "Ars Ocultas",
     "cat": "アドオン・連携",
-    "desc": "v2.6.2 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "ars_ocultas",
     "version": "2.6.2",
     "modrinthHash": "de39ec2ee0503e3f938bb167565414d16314d26c",
@@ -380,7 +380,7 @@ window.ATM10_MODS=[
   {
     "name": "Ars Technica",
     "cat": "アドオン・連携",
-    "desc": "v2.7.6 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "ars_technica",
     "version": "2.7.6",
     "modrinthHash": "adb2641d538375f6eff6a22f0196bb330ab0b171",
@@ -389,7 +389,7 @@ window.ATM10_MODS=[
   {
     "name": "Ars Unification",
     "cat": "アドオン・連携",
-    "desc": "v1.2.23 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "ars_unification",
     "version": "1.2.23",
     "modrinthHash": "494102634cbf2ba8738075e21334232bc7202b0d",
@@ -398,7 +398,7 @@ window.ATM10_MODS=[
   {
     "name": "Artifacts",
     "cat": "冒険・探索",
-    "desc": "特殊アクセサリー・装備",
+    "desc": "探索で入手できる特殊アクセサリーを追加するMOD",
     "modId": "artifacts",
     "version": "13.2.5",
     "modrinthHash": "fb6cd3be2d034dde369ffd7558c95c6daa44189e",
@@ -407,7 +407,7 @@ window.ATM10_MODS=[
   {
     "name": "Astral Sorcery",
     "cat": "魔法",
-    "desc": "v2.0.3 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "astralsorcery",
     "version": "2.0.3",
     "modrinthHash": "66f36655eae7cb404c9c16da6f33db31dff6ed9a",
@@ -416,7 +416,7 @@ window.ATM10_MODS=[
   {
     "name": "Athena",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v4.0.6 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "athena",
     "version": "4.0.6",
     "modrinthHash": "4bcbdf388bd5e387beca7c627224aac33584b55b",
@@ -425,7 +425,7 @@ window.ATM10_MODS=[
   {
     "name": "Atlas API",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.21.1-1.2.0 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "atlas_api",
     "version": "1.21.1-1.2.0",
     "modrinthHash": "79487e97bd6dbbd6cfbdbcd4fbf1a7ac34fb8998",
@@ -434,7 +434,7 @@ window.ATM10_MODS=[
   {
     "name": "ATM: Compat",
     "cat": "アドオン・連携",
-    "desc": "v1.21.1-1.0.0 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "atmcompat",
     "version": "1.21.1-1.0.0",
     "modrinthHash": "bd82494d7abfc5db3a404fb75b0cb956d56a52af",
@@ -443,7 +443,7 @@ window.ATM10_MODS=[
   {
     "name": "AttributeFix",
     "cat": "軽量化・管理",
-    "desc": "v21.1.3 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "attributefix",
     "version": "21.1.3",
     "modrinthHash": "7aae849f6d2a6cb1368227407ea5deb552e100ba",
@@ -452,7 +452,7 @@ window.ATM10_MODS=[
   {
     "name": "Auroral",
     "cat": "魔法",
-    "desc": "v1.21.1-1.1.5 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "auroral",
     "version": "1.21.1-1.1.5",
     "modrinthHash": "359acd210989c8e3b2d9c71d5794249a3f54dda2",
@@ -461,7 +461,7 @@ window.ATM10_MODS=[
   {
     "name": "Auroras",
     "cat": "見た目・演出",
-    "desc": "v1.6.2 / ATM10 8.6収録",
+    "desc": "見た目やアニメーション・演出を改善するMOD",
     "modId": "auroras",
     "version": "1.6.2",
     "modrinthHash": "2a27027b3c95823e4bf7e0aa635b92742ca407e0",
@@ -470,7 +470,7 @@ window.ATM10_MODS=[
   {
     "name": "Bad Wither No Cookie Reloaded",
     "cat": "モブ・ペット・NPC",
-    "desc": "v3.20.4 / ATM10 8.6収録",
+    "desc": "新しいモブ・ペット・NPC要素を追加するMOD",
     "modId": "bwncr",
     "version": "3.20.4",
     "modrinthHash": "dd7920e114fbd066986ea1028aa201a5e0742875",
@@ -479,7 +479,7 @@ window.ATM10_MODS=[
   {
     "name": "Balm",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v21.0.67 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "balm",
     "version": "21.0.67",
     "modrinthHash": "68c95ca8a6a87d26199d43ff6978bc94949329e3",
@@ -488,7 +488,7 @@ window.ATM10_MODS=[
   {
     "name": "Baubley Heart Canisters",
     "cat": "装備・戦闘",
-    "desc": "v1.21.1-1.6.0 / ATM10 8.6収録",
+    "desc": "武器・防具・戦闘要素を拡張するMOD",
     "modId": "bhc",
     "version": "1.21.1-1.6.0",
     "modrinthHash": "d48d76ecca9f28eb808a2a5eea9a807c4605f3a8",
@@ -497,7 +497,7 @@ window.ATM10_MODS=[
   {
     "name": "Better Advanced Tooltips",
     "cat": "UI・便利",
-    "desc": "v2101.1.0-build.5 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "betteradvancedtooltips",
     "version": "2101.1.0-build.5",
     "modrinthHash": "5b73537b908764f2d3fd593a0f56a8b1b034bc50",
@@ -506,7 +506,7 @@ window.ATM10_MODS=[
   {
     "name": "Better Advancements",
     "cat": "UI・便利",
-    "desc": "v0.4.3.21 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "betteradvancements",
     "version": "0.4.3.21",
     "modrinthHash": "870521cfaa1a4cb6c830e2409e8b9e4cf179aff2",
@@ -515,7 +515,7 @@ window.ATM10_MODS=[
   {
     "name": "Better Compatibility Checker",
     "cat": "アドオン・連携",
-    "desc": "v21.1.8 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "bcc",
     "version": "21.1.8",
     "modrinthHash": "186ba3fbacacb0ce93b9c5a5ddca28799c1577cb",
@@ -524,7 +524,7 @@ window.ATM10_MODS=[
   {
     "name": "Bibliobiomes Legacy",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.6.1 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "bibliobiomes",
     "version": "1.6.1",
     "modrinthHash": "9a895a17fdfb2efbd44f3b19098dc42cf7f77926",
@@ -533,7 +533,7 @@ window.ATM10_MODS=[
   {
     "name": "Bibliocraft Legacy",
     "cat": "建築・装飾",
-    "desc": "v1.6.5 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "bibliocraft",
     "version": "1.6.5",
     "modrinthHash": "efb35984af1950ead43dc3d2827b3817df277725",
@@ -542,7 +542,7 @@ window.ATM10_MODS=[
   {
     "name": "Bibliowoods Legacy",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.6.2 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "bibliowoods",
     "version": "1.6.2",
     "modrinthHash": "793fc1b9c21a8eb902cf881616e589337013a392",
@@ -551,7 +551,7 @@ window.ATM10_MODS=[
   {
     "name": "Blue Flame Burning",
     "cat": "見た目・演出",
-    "desc": "v1.21.1-1.1.1 / ATM10 8.6収録",
+    "desc": "見た目やアニメーション・演出を改善するMOD",
     "modId": "blueflame",
     "version": "1.21.1-1.1.1",
     "modrinthHash": "0e78defafd6cf08759c656a54f8a33315e3ab924",
@@ -560,7 +560,7 @@ window.ATM10_MODS=[
   {
     "name": "Bookshelf",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v21.1.81 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "bookshelf",
     "version": "21.1.81",
     "modrinthHash": "efc4cda6da4dd879f24d057ed0a6413764c9ba40",
@@ -569,7 +569,7 @@ window.ATM10_MODS=[
   {
     "name": "Borderless Window",
     "cat": "UI・便利",
-    "desc": "v1.21.1-1.7.5_1 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "borderlesswindow",
     "version": "1.21.1-1.7.5_1",
     "modrinthHash": "7a5bf5a47b4587cc24e9eedef0964bfdddc0679f",
@@ -578,7 +578,7 @@ window.ATM10_MODS=[
   {
     "name": "BotanyPots",
     "cat": "農業・料理",
-    "desc": "v21.1.44 / ATM10 8.6収録",
+    "desc": "農業・食材・料理要素を追加するMOD",
     "modId": "botanypots",
     "version": "21.1.44",
     "modrinthHash": "fcb58dfa5f52819c85da40025fa50d0ddccbbb47",
@@ -587,7 +587,7 @@ window.ATM10_MODS=[
   {
     "name": "BotanyPots-Mystical",
     "cat": "アドオン・連携",
-    "desc": "v21.1.12 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "botanypotsmystical",
     "version": "21.1.12",
     "modrinthHash": "73ee9e944ddca5d70b9224d96d8208bd43cc4531",
@@ -596,7 +596,7 @@ window.ATM10_MODS=[
   {
     "name": "BotanyTrees",
     "cat": "農業・料理",
-    "desc": "v21.1.7 / ATM10 8.6収録",
+    "desc": "農業・食材・料理要素を追加するMOD",
     "modId": "botanytrees",
     "version": "21.1.7",
     "modrinthHash": "9ed861d8a2405cfa75a9ef677f9d99eb5deed73f",
@@ -605,7 +605,7 @@ window.ATM10_MODS=[
   {
     "name": "Brandon's Core",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v3.2.1.309 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "brandonscore",
     "version": "3.2.1.309",
     "modrinthHash": "ef00bdaaca4e469cc3925d573434d2f84b9d8a14",
@@ -614,7 +614,7 @@ window.ATM10_MODS=[
   {
     "name": "Bridging Mod",
     "cat": "UI・便利",
-    "desc": "v2.6.2+1.21.1 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "bridgingmod",
     "version": "2.6.2+1.21.1",
     "modrinthHash": "18c4fdadf7d1b4632ae0e0914e4075847306b52f",
@@ -623,7 +623,7 @@ window.ATM10_MODS=[
   {
     "name": "Building Gadgets 2",
     "cat": "工業・自動化",
-    "desc": "v21.1.1 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "buildinggadgets2",
     "version": "21.1.1",
     "modrinthHash": "85512ea14d1b7cfd9709649568cda158f5bcdac8",
@@ -632,7 +632,7 @@ window.ATM10_MODS=[
   {
     "name": "Byzantine",
     "cat": "アドオン・連携",
-    "desc": "v51.1 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "byzantine",
     "version": "51.1",
     "modrinthHash": "88cc489d75b7e6447b34cdd84e66df5f533cd196",
@@ -641,7 +641,7 @@ window.ATM10_MODS=[
   {
     "name": "Cable Tiers",
     "cat": "アドオン・連携",
-    "desc": "v1.21.1-0.6.15 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "cabletiers",
     "version": "1.21.1-0.6.15",
     "modrinthHash": "c64c94a4cc4ef48aa51b13c31ca4b3afbebecd30",
@@ -650,7 +650,7 @@ window.ATM10_MODS=[
   {
     "name": "Caelus API",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v7.0.1+1.21.1 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "caelus",
     "version": "7.0.1+1.21.1",
     "modrinthHash": "e4c2e1af4e3082d68f7df75f7c8ce30116d71515",
@@ -659,7 +659,7 @@ window.ATM10_MODS=[
   {
     "name": "Camol",
     "cat": "建築・装飾",
-    "desc": "v1.21.1-0.4.0 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "camol",
     "version": "1.21.1-0.4.0",
     "modrinthHash": "97f13ee93b8946b70807ca7da69598daf083c67d",
@@ -668,7 +668,7 @@ window.ATM10_MODS=[
   {
     "name": "CatJammies",
     "cat": "モブ・ペット・NPC",
-    "desc": "v1.21-1.7.1 / ATM10 8.6収録",
+    "desc": "新しいモブ・ペット・NPC要素を追加するMOD",
     "modId": "catjammies",
     "version": "1.21-1.7.1",
     "modrinthHash": "9ce39347637e6209e031402e054d7cc93b1e1a03",
@@ -677,7 +677,7 @@ window.ATM10_MODS=[
   {
     "name": "CC: Tweaked",
     "cat": "工業・自動化",
-    "desc": "v1.113.1 / ATM10 8.6収録",
+    "desc": "ゲーム内コンピューターをLuaでプログラムできるMOD",
     "modId": "computercraft",
     "version": "1.113.1",
     "modrinthHash": "cc857f01404a0b57bb1246e79dea9f66b96bfa76",
@@ -686,7 +686,7 @@ window.ATM10_MODS=[
   {
     "name": "Charging Gadgets",
     "cat": "工業・自動化",
-    "desc": "v1.14.1 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "charginggadgets",
     "version": "1.14.1",
     "modrinthHash": "3208ea2ca10d786895d03c2cd3a124d14393b357",
@@ -695,7 +695,7 @@ window.ATM10_MODS=[
   {
     "name": "Chipped",
     "cat": "建築・装飾",
-    "desc": "大量の装飾ブロック",
+    "desc": "大量の装飾ブロックの見た目バリエーションを追加するMOD",
     "modId": "chipped",
     "version": "4.0.2",
     "modrinthHash": "6f5395f58139802edfde7cb9170279f92f291971",
@@ -704,7 +704,7 @@ window.ATM10_MODS=[
   {
     "name": "Chisel Reborn",
     "cat": "建築・装飾",
-    "desc": "v2.0.1+mc1.21.1 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "chisel",
     "version": "2.0.1+mc1.21.1",
     "modrinthHash": "def703bf88cb3bb2960260418e8b36fe47a53dfd",
@@ -713,7 +713,7 @@ window.ATM10_MODS=[
   {
     "name": "ChoiceTheorem's Overhauled Village",
     "cat": "ワールド生成・構造物",
-    "desc": "v3.6.4 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "ctov",
     "version": "3.6.4",
     "modrinthHash": "753b631f6cb258a448ac12b858e9a1cacbfefb6b",
@@ -722,7 +722,7 @@ window.ATM10_MODS=[
   {
     "name": "Chroma Carvings",
     "cat": "建築・装飾",
-    "desc": "v1.21.1-0.2.0 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "chromacarvings",
     "version": "1.21.1-0.2.0",
     "modrinthHash": "b791809827bfd4e3d28fc208815d92bfed92c602",
@@ -731,7 +731,7 @@ window.ATM10_MODS=[
   {
     "name": "Clean Swing",
     "cat": "UI・便利",
-    "desc": "v1.10 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "cleanswing",
     "version": "1.10",
     "modrinthHash": "1df3892b57ad00a75c5bb4a6f6b2749aa126e548",
@@ -740,7 +740,7 @@ window.ATM10_MODS=[
   {
     "name": "Cloth Config v15 API",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v15.0.140 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "cloth_config",
     "version": "15.0.140",
     "modrinthHash": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
@@ -749,7 +749,7 @@ window.ATM10_MODS=[
   {
     "name": "Cloud Glass",
     "cat": "建築・装飾",
-    "desc": "v1.1.0 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "cloudglass",
     "version": "1.1.0",
     "modrinthHash": "daff2e9a14200ba553fb10f4dce50401df34d401",
@@ -758,7 +758,7 @@ window.ATM10_MODS=[
   {
     "name": "Clumps",
     "cat": "軽量化・管理",
-    "desc": "v19.0.0.1 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "clumps",
     "version": "19.0.0.1",
     "modrinthHash": "fa2576297c7bd12b28aa7070e8141792bd66da4c",
@@ -767,7 +767,7 @@ window.ATM10_MODS=[
   {
     "name": "Cobblegen Galore",
     "cat": "資源・採掘",
-    "desc": "v1.21.1-0.2.9 / ATM10 8.6収録",
+    "desc": "鉱石・採掘・資源集めを拡張するMOD",
     "modId": "cobblegengalore",
     "version": "1.21.1-0.2.9",
     "modrinthHash": "d08c1d93e7918eebed6e405d0680d11d33c80bf6",
@@ -776,7 +776,7 @@ window.ATM10_MODS=[
   {
     "name": "Cobweb",
     "cat": "UI・便利",
-    "desc": "v1.4.0 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "cobweb",
     "version": "1.4.0",
     "modrinthHash": "5ae5dbf4184a62b9ff5bd31f6f8ba62943dd197d",
@@ -785,7 +785,7 @@ window.ATM10_MODS=[
   {
     "name": "CodeChicken Lib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v4.6.1.529 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "codechickenlib",
     "version": "4.6.1.529",
     "modrinthHash": "354d850ca72568b88d67e3c903efced7e62dc90f",
@@ -794,7 +794,7 @@ window.ATM10_MODS=[
   {
     "name": "Colorful Hearts",
     "cat": "UI・便利",
-    "desc": "v10.5.9 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "colorfulhearts",
     "version": "10.5.9",
     "modrinthHash": "ec63110d126cf95dabe220116bd394e701265de7",
@@ -803,7 +803,7 @@ window.ATM10_MODS=[
   {
     "name": "Colorwheel",
     "cat": "建築・装飾",
-    "desc": "v1.3.2+mc1.21.1 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "colorwheel",
     "version": "1.3.2+mc1.21.1",
     "modrinthHash": "d4d5681fb5f5b1d95a843b7e752ad746a56c4093",
@@ -812,7 +812,7 @@ window.ATM10_MODS=[
   {
     "name": "Colorwheel Patcher",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.0.5+mc1.21.1 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "colorwheel_patcher",
     "version": "1.0.5+mc1.21.1",
     "modrinthHash": "0e63780e5b8af294bf58609ac866b9866ab9537b",
@@ -821,7 +821,7 @@ window.ATM10_MODS=[
   {
     "name": "Comforts",
     "cat": "UI・便利",
-    "desc": "v9.0.5+1.21.1 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "comforts",
     "version": "9.0.5+1.21.1",
     "modrinthHash": "21d6bee3821d62fe3356c51fb1d697871a3087ff",
@@ -830,7 +830,7 @@ window.ATM10_MODS=[
   {
     "name": "Common Storage Lib: Core",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v0.0.10 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "common_storage_lib",
     "version": "0.0.10",
     "modrinthHash": "e0ba85038480d50a3816d5920014bfcccdbe7329",
@@ -839,7 +839,7 @@ window.ATM10_MODS=[
   {
     "name": "CommonCapabilities",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v2.11.6 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "commoncapabilities",
     "version": "2.11.6",
     "modrinthHash": "a4e18057d0a67ad1f4456b3fb8fc5e953f59a1f8",
@@ -848,7 +848,7 @@ window.ATM10_MODS=[
   {
     "name": "Compact Machines",
     "cat": "工業・自動化",
-    "desc": "v7.0.81 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "compactmachines",
     "version": "7.0.81",
     "modrinthHash": "dcffc21e62a82c5d870ab13dc5c92687430d65b5",
@@ -857,7 +857,7 @@ window.ATM10_MODS=[
   {
     "name": "Connected Glass",
     "cat": "建築・装飾",
-    "desc": "v1.1.14 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "connectedglass",
     "version": "1.1.14",
     "modrinthHash": "0a44c13d6744e0eeec5bf38f58756a8e86e96f55",
@@ -866,7 +866,7 @@ window.ATM10_MODS=[
   {
     "name": "ConnectedTexturesMod",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.21-1.2.1+3 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "ctm",
     "version": "1.21-1.2.1+3",
     "modrinthHash": "284232c08d3b999f05417761a3efba9b08ba20a7",
@@ -875,7 +875,7 @@ window.ATM10_MODS=[
   {
     "name": "Connectivity Mod",
     "cat": "軽量化・管理",
-    "desc": "v7.7 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "connectivity",
     "version": "7.7",
     "modrinthHash": "b4900c9a46123e2c7d6bfd653abbced92aab560b",
@@ -884,7 +884,7 @@ window.ATM10_MODS=[
   {
     "name": "Construction Sticks",
     "cat": "軽量化・管理",
-    "desc": "v1.5.0 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "constructionstick",
     "version": "1.5.0",
     "modrinthHash": "acd28b0d7147f55ec8590cef3d58add764543498",
@@ -893,7 +893,7 @@ window.ATM10_MODS=[
   {
     "name": "Controlling",
     "cat": "UI・便利",
-    "desc": "v19.0.5 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "controlling",
     "version": "19.0.5",
     "modrinthHash": "8a34424fc1428778be2fdbfa4da67b21b70bcbfe",
@@ -902,7 +902,7 @@ window.ATM10_MODS=[
   {
     "name": "Cooking for Blockheads",
     "cat": "農業・料理",
-    "desc": "v21.1.24 / ATM10 8.6収録",
+    "desc": "料理用キッチン設備や便利な調理機能を追加するMOD",
     "modId": "cookingforblockheads",
     "version": "21.1.24",
     "modrinthHash": "ddc2b4d7b2d5cc48283c251d39aa03897318be7f",
@@ -911,7 +911,7 @@ window.ATM10_MODS=[
   {
     "name": "Corail Tombstone",
     "cat": "UI・便利",
-    "desc": "死亡時のお墓・アイテム保護",
+    "desc": "死亡時にお墓を作り、アイテム回収を楽にするMOD",
     "modId": "tombstone",
     "version": "9.5.6",
     "modrinthHash": "d830d16caa20b0d23a44ed6b1d339bc22afc2460",
@@ -920,7 +920,7 @@ window.ATM10_MODS=[
   {
     "name": "CorgiLib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v5.0.0.10 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "corgilib",
     "version": "5.0.0.10",
     "modrinthHash": "78a1b2f0b4e2b816aeffb0e6a2cc0062aa343e46",
@@ -929,7 +929,7 @@ window.ATM10_MODS=[
   {
     "name": "CosmeticArmorReworked",
     "cat": "装備・戦闘",
-    "desc": "v1.21.1-v1-neoforge / ATM10 8.6収録",
+    "desc": "武器・防具・戦闘要素を拡張するMOD",
     "modId": "cosmeticarmorreworked",
     "version": "1.21.1-v1-neoforge",
     "modrinthHash": "5f1e699cd0888b857ec63f01adaeb3571848bfea",
@@ -938,7 +938,7 @@ window.ATM10_MODS=[
   {
     "name": "Crafting On A Stick",
     "cat": "UI・便利",
-    "desc": "v1.21.0.6 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "crafting_on_a_stick",
     "version": "1.21.0.6",
     "modrinthHash": "1ba14315b4d13e3720d6317b399426343f9b05cd",
@@ -947,7 +947,7 @@ window.ATM10_MODS=[
   {
     "name": "Crafting Tweaks",
     "cat": "UI・便利",
-    "desc": "v21.1.11 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "craftingtweaks",
     "version": "21.1.11",
     "modrinthHash": "b6252039445978a742f439fc398f2a198b86bd4e",
@@ -956,7 +956,7 @@ window.ATM10_MODS=[
   {
     "name": "Crash Assistant",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.11.12 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "crash_assistant",
     "version": "1.11.12",
     "modrinthHash": "ec9e35065ce3a49ecec6bd6ff7fec6992476f7bb",
@@ -965,7 +965,7 @@ window.ATM10_MODS=[
   {
     "name": "Crash Utilities",
     "cat": "軽量化・管理",
-    "desc": "v9.0.4 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "crashutilities",
     "version": "9.0.4",
     "modrinthHash": "5117a448b0611f60fbe743a4a631e431dd31740e",
@@ -974,7 +974,7 @@ window.ATM10_MODS=[
   {
     "name": "Create",
     "cat": "工業・自動化",
-    "desc": "歯車・装置・列車",
+    "desc": "歯車やベルトを使って機械・自動化装置を作る工業MOD",
     "modId": "create",
     "version": "6.0.10",
     "modrinthHash": "0e97e49837bed766e6f28a4c95b04885d6acc353",
@@ -983,7 +983,7 @@ window.ATM10_MODS=[
   {
     "name": "Create Aquatic Ambitions",
     "cat": "アドオン・連携",
-    "desc": "v2.0.4 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "create_aquatic_ambitions",
     "version": "2.0.4",
     "modrinthHash": "a02ce8ffc8395566c4fbe7907e721e82fd1b590b",
@@ -992,7 +992,7 @@ window.ATM10_MODS=[
   {
     "name": "Create Crafts & Additions",
     "cat": "工業・自動化",
-    "desc": "Createの動力とFE連携",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "createaddition",
     "version": "1.7.2",
     "modrinthHash": "8e7158d3144b1ee97e58092fe006675b0e09f6d8",
@@ -1001,7 +1001,7 @@ window.ATM10_MODS=[
   {
     "name": "Create Hypertube",
     "cat": "アドオン・連携",
-    "desc": "v0.6.0 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "create_hypertube",
     "version": "0.6.0",
     "modrinthHash": "8004b4b3959364609906ea4d7bf409add879a222",
@@ -1010,7 +1010,7 @@ window.ATM10_MODS=[
   {
     "name": "Create: Bells & Whistles",
     "cat": "アドオン・連携",
-    "desc": "v0.4.7-1.21.1 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "bellsandwhistles",
     "version": "0.4.7-1.21.1",
     "modrinthHash": "85944080f8bd47dad64a8193a70662cd9ddbb200",
@@ -1019,7 +1019,7 @@ window.ATM10_MODS=[
   {
     "name": "Create: Copycats+",
     "cat": "アドオン・連携",
-    "desc": "v3.0.11+mc.1.21.1-neoforge / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "copycats",
     "version": "3.0.11+mc.1.21.1-neoforge",
     "modrinthHash": "020a921b43794bb2172d48a5e6ec4a4f56a681b9",
@@ -1028,7 +1028,7 @@ window.ATM10_MODS=[
   {
     "name": "Create: Dragons Plus",
     "cat": "アドオン・連携",
-    "desc": "v1.11.9 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "create_dragons_plus",
     "version": "1.11.9",
     "modrinthHash": "67ffcb61207a7dbc6b1e70f0473ddbacb19d44eb",
@@ -1037,7 +1037,7 @@ window.ATM10_MODS=[
   {
     "name": "Create: Enchantment Industry",
     "cat": "アドオン・連携",
-    "desc": "v2.5.4b / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "create_enchantment_industry",
     "version": "2.5.4b",
     "modrinthHash": "48be078caf6be2b3e43787418625618dc39b7ae1",
@@ -1046,7 +1046,7 @@ window.ATM10_MODS=[
   {
     "name": "Creeper Overhaul",
     "cat": "モブ・ペット・NPC",
-    "desc": "v4.0.6 / ATM10 8.6収録",
+    "desc": "新しいモブ・ペット・NPC要素を追加するMOD",
     "modId": "creeperoverhaul",
     "version": "4.0.6",
     "modrinthHash": "5a07cc032df790e7d110ad3dedb7a76253ffd565",
@@ -1055,7 +1055,7 @@ window.ATM10_MODS=[
   {
     "name": "Cristel Lib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v3.1.7 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "cristellib",
     "version": "3.1.7",
     "modrinthHash": "d250804b7ecea365bc736ec36ec6fc3f933917f1",
@@ -1064,7 +1064,7 @@ window.ATM10_MODS=[
   {
     "name": "Cryonic Config",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.0.0+mc1.21.11 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "cryonicconfig",
     "version": "1.0.0+mc1.21.11",
     "modrinthHash": "45b7240ad5cd561511ae3f80eea4cbfc110dae70",
@@ -1073,7 +1073,7 @@ window.ATM10_MODS=[
   {
     "name": "Crystalix",
     "cat": "建築・装飾",
-    "desc": "v3.0.3 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "crystalix",
     "version": "3.0.3",
     "modrinthHash": "07f07243f846573dfb4deb6b0ce2481809303caf",
@@ -1082,7 +1082,7 @@ window.ATM10_MODS=[
   {
     "name": "Cucumber Library",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v8.0.16 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "cucumber",
     "version": "8.0.16",
     "modrinthHash": "0e97553af44d39d1976fe6feb4baf1c30c6b2f06",
@@ -1091,7 +1091,7 @@ window.ATM10_MODS=[
   {
     "name": "Cupboard mod",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v4.2 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "cupboard",
     "version": "4.2",
     "modrinthHash": "6c2d786a161f49470dad92b2edaefdac38a1e79b",
@@ -1100,7 +1100,7 @@ window.ATM10_MODS=[
   {
     "name": "Curios API",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v9.5.1+1.21.1 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "curios",
     "version": "9.5.1+1.21.1",
     "modrinthHash": "418fcd42e3a7844c9bdc71c9b6401fdb3894e0c4",
@@ -1109,7 +1109,7 @@ window.ATM10_MODS=[
   {
     "name": "Cyclops Core",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.30.1 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "cyclopscore",
     "version": "1.30.1",
     "modrinthHash": "e6241bbce9c59cfd46602b35a435cba1267aa13b",
@@ -1118,7 +1118,7 @@ window.ATM10_MODS=[
   {
     "name": "Dark Mode Everywhere",
     "cat": "UI・便利",
-    "desc": "v1.21.1-1.4.0 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "darkmodeeverywhere",
     "version": "1.21.1-1.4.0",
     "modrinthHash": "bd9ec6b4cfac259a24748e02e0215b2e72a65968",
@@ -1127,7 +1127,7 @@ window.ATM10_MODS=[
   {
     "name": "Deeper and Darker",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "v1.4.1 / ATM10 8.6収録",
+    "desc": "新しいダンジョン・ボス・冒険要素を追加するMOD",
     "modId": "deeperdarker",
     "version": "1.4.1",
     "modrinthHash": "b6094adde68bd4b909bc75c64901e1f3fb99ad8f",
@@ -1136,7 +1136,7 @@ window.ATM10_MODS=[
   {
     "name": "Deimos",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v2.8 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "deimos",
     "version": "2.8",
     "modrinthHash": "94be9c3177d47bf03c80160938f09d511bf85195",
@@ -1145,7 +1145,7 @@ window.ATM10_MODS=[
   {
     "name": "DimStorage",
     "cat": "工業・自動化",
-    "desc": "v9.1.1 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "dimstorage",
     "version": "9.1.1",
     "modrinthHash": "b2b89b7ce8f44c957935e26399cbdafc186b6b9b",
@@ -1154,7 +1154,7 @@ window.ATM10_MODS=[
   {
     "name": "Dis-Enchanting Table",
     "cat": "魔法",
-    "desc": "v5.0.2 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "disenchanting_table",
     "version": "5.0.2",
     "modrinthHash": "c054a8bef63addff4d4a9520ec4c7a915c3fc1d1",
@@ -1163,7 +1163,7 @@ window.ATM10_MODS=[
   {
     "name": "Domum Ornamentum",
     "cat": "建築・装飾",
-    "desc": "v1.0.237-snapshot / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "domum_ornamentum",
     "version": "1.0.237-snapshot",
     "modrinthHash": "49b92eb1f5b20fb127406fb848a62cb6afdcfea3",
@@ -1172,7 +1172,7 @@ window.ATM10_MODS=[
   {
     "name": "Draconic Evolution",
     "cat": "工業・自動化",
-    "desc": "v3.1.4.633 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "draconicevolution",
     "version": "3.1.4.633",
     "modrinthHash": "42ccf634a2a167db9cda533507909dd0524f2798",
@@ -1181,7 +1181,7 @@ window.ATM10_MODS=[
   {
     "name": "Drippy Loading Screen",
     "cat": "見た目・演出",
-    "desc": "v3.1.5 / ATM10 8.6収録",
+    "desc": "見た目やアニメーション・演出を改善するMOD",
     "modId": "drippyloadingscreen",
     "version": "3.1.5",
     "modrinthHash": "9d27991a7f5a551265692abf8ed40ece10ea1958",
@@ -1190,7 +1190,7 @@ window.ATM10_MODS=[
   {
     "name": "Dungeon Crawl",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "v2.3.17 / ATM10 8.6収録",
+    "desc": "新しいダンジョン・ボス・冒険要素を追加するMOD",
     "modId": "dungeoncrawl",
     "version": "2.3.17",
     "modrinthHash": "3abb84c4fcf1229fced0cc5e88fa6e9baa0aa4a7",
@@ -1199,7 +1199,7 @@ window.ATM10_MODS=[
   {
     "name": "Dyenamics",
     "cat": "建築・装飾",
-    "desc": "v1.21.1-3.5.0 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "dyenamics",
     "version": "1.21.1-3.5.0",
     "modrinthHash": "2052d5df6ece75baa40539e1c87bc63ead3019e7",
@@ -1208,7 +1208,7 @@ window.ATM10_MODS=[
   {
     "name": "Dyenamics and Friends",
     "cat": "アドオン・連携",
-    "desc": "v1.21.1-2.2.2 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "dyenamicsandfriends",
     "version": "1.21.1-2.2.2",
     "modrinthHash": "cc43cabf3d36c33d51bc923f21f819766d3ce75d",
@@ -1217,7 +1217,7 @@ window.ATM10_MODS=[
   {
     "name": "Dyson Cube Project",
     "cat": "工業・自動化",
-    "desc": "v1.0.5 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "dysoncubeproject",
     "version": "1.0.5",
     "modrinthHash": "d44cd95808bfb583990829da776b69da95b97e6a",
@@ -1226,7 +1226,7 @@ window.ATM10_MODS=[
   {
     "name": "Easy Villagers",
     "cat": "UI・便利",
-    "desc": "村人運搬・管理",
+    "desc": "村人を簡単に持ち運び・管理できる便利MOD",
     "modId": "easy_villagers",
     "version": "1.21.1-1.1.49",
     "modrinthHash": "bb021918037fb2ceba03456948eaa966c7f28d53",
@@ -1235,7 +1235,7 @@ window.ATM10_MODS=[
   {
     "name": "EdivadLib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v3.0.0 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "edivadlib",
     "version": "3.0.0",
     "modrinthHash": "99de3c473aa0120514a27d5a959a81c058e3fbb9",
@@ -1244,7 +1244,7 @@ window.ATM10_MODS=[
   {
     "name": "ElevatorMod",
     "cat": "移動・ワープ",
-    "desc": "v1.21.1-1.11.4 / ATM10 8.6収録",
+    "desc": "移動やワープを便利にするMOD",
     "modId": "elevatorid",
     "version": "1.21.1-1.11.4",
     "modrinthHash": "87a5504efcd51de55cd4215a103cbfcf717fa022",
@@ -1253,7 +1253,7 @@ window.ATM10_MODS=[
   {
     "name": "EnchantmentDescriptions",
     "cat": "魔法",
-    "desc": "v21.1.11 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "enchdesc",
     "version": "21.1.11",
     "modrinthHash": "4d453df785ac21e0e7389cba949f4fa460c3e267",
@@ -1262,7 +1262,7 @@ window.ATM10_MODS=[
   {
     "name": "Ender Drives",
     "cat": "工業・自動化",
-    "desc": "v1.5.23 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "enderdrives",
     "version": "1.5.23",
     "modrinthHash": "a7a3f86be844c5acbbc502099cad41347c770c55",
@@ -1271,7 +1271,7 @@ window.ATM10_MODS=[
   {
     "name": "Ender IO",
     "cat": "工業・自動化",
-    "desc": "v8.2.13-beta / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "enderio",
     "version": "8.2.13-beta",
     "modrinthHash": "2a2657c7e2119a033b7a867c6ccf07425ad677df",
@@ -1280,7 +1280,7 @@ window.ATM10_MODS=[
   {
     "name": "Enderman Overhaul",
     "cat": "モブ・ペット・NPC",
-    "desc": "v2.0.3 / ATM10 8.6収録",
+    "desc": "新しいモブ・ペット・NPC要素を追加するMOD",
     "modId": "endermanoverhaul",
     "version": "2.0.3",
     "modrinthHash": "f71aa503738f2e23a8d939b7ea9f96f2fe203f11",
@@ -1289,7 +1289,7 @@ window.ATM10_MODS=[
   {
     "name": "EnderStorage",
     "cat": "工業・自動化",
-    "desc": "v2.13.0.191 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "enderstorage",
     "version": "2.13.0.191",
     "modrinthHash": "5b5fc717242a9eb2d8b4a5e57ea1a38446722864",
@@ -1298,7 +1298,7 @@ window.ATM10_MODS=[
   {
     "name": "Energy Meter",
     "cat": "工業・自動化",
-    "desc": "v1.21.1-0.6.0 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "energymeter",
     "version": "1.21.1-0.6.0",
     "modrinthHash": "9bc13968746081d1af99ea213ac485ecf58daf30",
@@ -1307,7 +1307,7 @@ window.ATM10_MODS=[
   {
     "name": "Entangled",
     "cat": "工業・自動化",
-    "desc": "v1.3.21 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "entangled",
     "version": "1.3.21",
     "modrinthHash": "72d63d64ee774b89302e0d6b220757ba11b6ec4f",
@@ -1316,7 +1316,7 @@ window.ATM10_MODS=[
   {
     "name": "Eternal Starlight",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "異世界探索",
+    "desc": "独自の異世界・地形・敵・探索要素を追加するMOD",
     "modId": "eternal_starlight",
     "version": "0.9.1+1.21.1+neoforge",
     "modrinthHash": "5b9235c764787242085de386aaeb02372b1ab03c",
@@ -1325,7 +1325,7 @@ window.ATM10_MODS=[
   {
     "name": "Euphoria Patcher",
     "cat": "アドオン・連携",
-    "desc": "v1.10.5-r5.9.3-neoforge / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "euphoria_patcher",
     "version": "1.10.5-r5.9.3-neoforge",
     "modrinthHash": "2b3f92878d6867fa0199937da25ba882b9db7902",
@@ -1334,7 +1334,7 @@ window.ATM10_MODS=[
   {
     "name": "Everything is Copper",
     "cat": "建築・装飾",
-    "desc": "v1.21.1-2.4.5 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "everythingcopper",
     "version": "1.21.1-2.4.5",
     "modrinthHash": "b1e47814467032ed8d24f5a2ce3f466e44be9239",
@@ -1343,7 +1343,7 @@ window.ATM10_MODS=[
   {
     "name": "EvilCraft",
     "cat": "魔法",
-    "desc": "v1.2.100 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "evilcraft",
     "version": "1.2.100",
     "modrinthHash": "3e67af2628581388a52f03e3ccd6d638d8902640",
@@ -1352,7 +1352,7 @@ window.ATM10_MODS=[
   {
     "name": "Expanded AE",
     "cat": "アドオン・連携",
-    "desc": "v2.1.4 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "expandedae",
     "version": "2.1.4",
     "modrinthHash": "de3fc5d0de3d37e8907ed0dea4ceadb5fafd5098",
@@ -1361,7 +1361,7 @@ window.ATM10_MODS=[
   {
     "name": "ExperienceLib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.2.1 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "experiencelib",
     "version": "1.2.1",
     "modrinthHash": "82a964a6a68519ade986760e964bb3309933671a",
@@ -1370,7 +1370,7 @@ window.ATM10_MODS=[
   {
     "name": "Explorer's Compass",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "v1.21.1-3.4.0-neoforge / ATM10 8.6収録",
+    "desc": "近くの構造物を検索して探せるコンパスMOD",
     "modId": "explorerscompass",
     "version": "1.21.1-3.4.0-neoforge",
     "modrinthHash": "9f62af344988a6e2d855b113e61cf0e1611c7e0f",
@@ -1379,7 +1379,7 @@ window.ATM10_MODS=[
   {
     "name": "Explorify",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.6.6 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "explorify",
     "version": "1.6.6",
     "modrinthHash": "d7b21626ad33d898536634764cec6c9a8cd55063",
@@ -1388,7 +1388,7 @@ window.ATM10_MODS=[
   {
     "name": "Extended Industrialization",
     "cat": "工業・自動化",
-    "desc": "v1.16.5-1.21.1 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "extended_industrialization",
     "version": "1.16.5-1.21.1",
     "modrinthHash": "5c270f4674b769b713fd78da08640bb1f605065a",
@@ -1397,7 +1397,7 @@ window.ATM10_MODS=[
   {
     "name": "ExtendedAE",
     "cat": "アドオン・連携",
-    "desc": "v1.21-2.2.43-neoforge / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "extendedae",
     "version": "1.21-2.2.43-neoforge",
     "modrinthHash": "fa23f057d44cd66c49271f7f0e503e5c9dd5bf14",
@@ -1406,7 +1406,7 @@ window.ATM10_MODS=[
   {
     "name": "Extra Disks",
     "cat": "収納・物流",
-    "desc": "v1.21.1-4.0.15 / ATM10 8.6収録",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "extradisks",
     "version": "1.21.1-4.0.15",
     "modrinthHash": "d2b4a80b1770e8cae2bc233774ed7ed4abd81510",
@@ -1415,7 +1415,7 @@ window.ATM10_MODS=[
   {
     "name": "ExtraStorage",
     "cat": "収納・物流",
-    "desc": "v5.1.0 / ATM10 8.6収録",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "extrastorage",
     "version": "5.1.0",
     "modrinthHash": "369c689c5d1cc93df1462edd9f523d474d298874",
@@ -1424,7 +1424,7 @@ window.ATM10_MODS=[
   {
     "name": "Extreme Reactors",
     "cat": "工業・自動化",
-    "desc": "v1.21.1-2.4.28 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "bigreactors",
     "version": "1.21.1-2.4.28",
     "modrinthHash": "b017d5d0cf5d5ab5ad5826e3e89f2d861f31d15a",
@@ -1433,7 +1433,7 @@ window.ATM10_MODS=[
   {
     "name": "Extreme Sound Muffler",
     "cat": "UI・便利",
-    "desc": "v3.57 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "extremesoundmuffler",
     "version": "3.57",
     "modrinthHash": "c9f51a7a057230ae06ca1e830cad2752dcbfd08b",
@@ -1442,7 +1442,7 @@ window.ATM10_MODS=[
   {
     "name": "Factory Blocks",
     "cat": "工業・自動化",
-    "desc": "v1.4.0+mc1.21.1 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "factory_blocks",
     "version": "1.4.0+mc1.21.1",
     "modrinthHash": "51fa93c3b0978f4f7e3b801bea6822ec72522e50",
@@ -1451,7 +1451,7 @@ window.ATM10_MODS=[
   {
     "name": "FancyMenu",
     "cat": "UI・便利",
-    "desc": "v3.10.0 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "fancymenu",
     "version": "3.10.0",
     "modrinthHash": "28e99ab7458e3782d29e6e85120a3d9de3c2f93c",
@@ -1460,7 +1460,7 @@ window.ATM10_MODS=[
   {
     "name": "Farmer's Delight",
     "cat": "農業・料理",
-    "desc": "農業・料理拡張",
+    "desc": "料理・調理器具・農業要素を増やす人気料理MOD",
     "modId": "farmersdelight",
     "version": "1.3.4",
     "modrinthHash": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657",
@@ -1469,7 +1469,7 @@ window.ATM10_MODS=[
   {
     "name": "Farming for Blockheads",
     "cat": "農業・料理",
-    "desc": "v21.1.14 / ATM10 8.6収録",
+    "desc": "農業・食材・料理要素を追加するMOD",
     "modId": "farmingforblockheads",
     "version": "21.1.14",
     "modrinthHash": "82f5f635cc73610d34a493ec067e28cd4659cbbb",
@@ -1478,7 +1478,7 @@ window.ATM10_MODS=[
   {
     "name": "Fast Suite",
     "cat": "軽量化・管理",
-    "desc": "v6.0.7 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "fastsuite",
     "version": "6.0.7",
     "modrinthHash": "664e62684311f727f1fac18f0de28e5317874b7e",
@@ -1487,7 +1487,7 @@ window.ATM10_MODS=[
   {
     "name": "Fast Workbench",
     "cat": "軽量化・管理",
-    "desc": "v9.1.3 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "fastbench",
     "version": "9.1.3",
     "modrinthHash": "7343b63ded70c0546811c768118d16d3a86418ee",
@@ -1496,7 +1496,7 @@ window.ATM10_MODS=[
   {
     "name": "FastFurnace",
     "cat": "軽量化・管理",
-    "desc": "v9.0.1 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "fastfurnace",
     "version": "9.0.1",
     "modrinthHash": "acdcdc7c61b49b3b04490fce9843dcf8b531dfc3",
@@ -1505,7 +1505,7 @@ window.ATM10_MODS=[
   {
     "name": "FerriteCore",
     "cat": "軽量化・管理",
-    "desc": "メモリ使用量の最適化",
+    "desc": "メモリ使用量を減らす軽量化MOD",
     "modId": "ferritecore",
     "version": "7.0.3",
     "modrinthHash": "9563692efb708b6b568df27a01ec52f6311928ef",
@@ -1514,7 +1514,7 @@ window.ATM10_MODS=[
   {
     "name": "Fireproof Boats",
     "cat": "移動・ワープ",
-    "desc": "v1.21.1-1.0.4 / ATM10 8.6収録",
+    "desc": "移動やワープを便利にするMOD",
     "modId": "fireproofboats",
     "version": "1.21.1-1.0.4",
     "modrinthHash": "9c1990abe5bcdc9a16cbfb9a9de3b0ac35dc752b",
@@ -1523,7 +1523,7 @@ window.ATM10_MODS=[
   {
     "name": "FlickerFix",
     "cat": "軽量化・管理",
-    "desc": "v6.1.0 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "flickerfix",
     "version": "6.1.0",
     "modrinthHash": "3eadf069d9eeb7fb4e2295828a8aaefe6691d96d",
@@ -1532,7 +1532,7 @@ window.ATM10_MODS=[
   {
     "name": "Flux Networks",
     "cat": "工業・自動化",
-    "desc": "無線送電",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "fluxnetworks",
     "version": "8.0.0",
     "modrinthHash": "183342f454428084748f2784c8efd748664a9f9c",
@@ -1541,7 +1541,7 @@ window.ATM10_MODS=[
   {
     "name": "Forbidden Arcanus",
     "cat": "魔法",
-    "desc": "v2.6.2 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "forbidden_arcanus",
     "version": "2.6.2",
     "modrinthHash": "7abec512fc48cf996f54444a0af6f740ef209856",
@@ -1550,7 +1550,7 @@ window.ATM10_MODS=[
   {
     "name": "Formations",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.0.4 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "formations",
     "version": "1.0.4",
     "modrinthHash": "3845f96c9304f6956688f7a35205e9354bf411b0",
@@ -1559,7 +1559,7 @@ window.ATM10_MODS=[
   {
     "name": "Formations Nether",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.0.5+b / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "formationsnether",
     "version": "1.0.5+b",
     "modrinthHash": "6b0e0f58399fc0ba3a69fd1ddda860a534e469c6",
@@ -1568,7 +1568,7 @@ window.ATM10_MODS=[
   {
     "name": "Formations Overworld",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.0.5+c / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "formationsoverworld",
     "version": "1.0.5+c",
     "modrinthHash": "717033f8239062de6eeac77d9664258fc6c657bc",
@@ -1577,7 +1577,7 @@ window.ATM10_MODS=[
   {
     "name": "FramedBlocks",
     "cat": "建築・装飾",
-    "desc": "自由形状の建築ブロック",
+    "desc": "形や見た目を自由に変えられる建築ブロックを追加するMOD",
     "modId": "framedblocks",
     "version": "10.6.3",
     "modrinthHash": "4e3d28804fdc2c0be4d71d444f18b85d2c863b01",
@@ -1586,7 +1586,7 @@ window.ATM10_MODS=[
   {
     "name": "Framework",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v0.13.11 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "framework",
     "version": "0.13.11",
     "modrinthHash": "e46eb138fbb13a12f37154fb4ec407d64b326475",
@@ -1595,7 +1595,7 @@ window.ATM10_MODS=[
   {
     "name": "FTB Chunks",
     "cat": "軽量化・管理",
-    "desc": "領地保護・チャンクロード",
+    "desc": "チャンク保護やチャンクロードを管理できるMOD",
     "modId": "ftbchunks",
     "version": "2101.1.24",
     "modrinthHash": "f0d48143cc80918cf632a4c14c3ca3e974ed0457",
@@ -1604,7 +1604,7 @@ window.ATM10_MODS=[
   {
     "name": "FTB Essentials",
     "cat": "UI・便利",
-    "desc": "v2101.1.10 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "ftbessentials",
     "version": "2101.1.10",
     "modrinthHash": "fa7b3d1b06c0285dcbe8e53a27d44cd7f8d15726",
@@ -1613,7 +1613,7 @@ window.ATM10_MODS=[
   {
     "name": "FTB Filter System",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v21.1.4 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "ftbfiltersystem",
     "version": "21.1.4",
     "modrinthHash": "a48e54edeacc59aaba29a1b627799c052112ee0b",
@@ -1622,7 +1622,7 @@ window.ATM10_MODS=[
   {
     "name": "FTB Jei Extras",
     "cat": "アドオン・連携",
-    "desc": "v21.1.7 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "ftbjeiextras",
     "version": "21.1.7",
     "modrinthHash": "ef01126201a805991bbfe5351cff7d0a9e3a077b",
@@ -1631,7 +1631,7 @@ window.ATM10_MODS=[
   {
     "name": "FTB Library",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v2101.1.39 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "ftblibrary",
     "version": "2101.1.39",
     "modrinthHash": "ff852d99ade215fb892369687d0634ecf0bca6ae",
@@ -1640,7 +1640,7 @@ window.ATM10_MODS=[
   {
     "name": "FTB Quests",
     "cat": "UI・便利",
-    "desc": "v2101.1.38 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "ftbquests",
     "version": "2101.1.38",
     "modrinthHash": "389fb269d338ed4c7f14f945a07759b6d444af40",
@@ -1649,7 +1649,7 @@ window.ATM10_MODS=[
   {
     "name": "FTB Quests Lang Splitter",
     "cat": "UI・便利",
-    "desc": "v1.0.7 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "ftbquestslangsplitter",
     "version": "1.0.7",
     "modrinthHash": "699598541f3aaa301060fe093fba2f0d69f95fe8",
@@ -1658,7 +1658,7 @@ window.ATM10_MODS=[
   {
     "name": "FTB Ranks",
     "cat": "UI・便利",
-    "desc": "v2101.1.5 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "ftbranks",
     "version": "2101.1.5",
     "modrinthHash": "04fc76654d3818e658e35b597a056265b09920c2",
@@ -1667,7 +1667,7 @@ window.ATM10_MODS=[
   {
     "name": "FTB Teams",
     "cat": "農業・料理",
-    "desc": "v2101.1.12 / ATM10 8.6収録",
+    "desc": "農業・食材・料理要素を追加するMOD",
     "modId": "ftbteams",
     "version": "2101.1.12",
     "modrinthHash": "9c831fbbbccf2178827c3ccf278b2f2a0ce57306",
@@ -1676,7 +1676,7 @@ window.ATM10_MODS=[
   {
     "name": "FTB Ultimine",
     "cat": "資源・採掘",
-    "desc": "一括採掘・一括伐採",
+    "desc": "つながった鉱石や木をまとめて一括採掘・伐採できるMOD",
     "modId": "ftbultimine",
     "version": "2101.1.15",
     "modrinthHash": "c96a7cc0b52bf919660ea61c1536cebd9d5773b3",
@@ -1685,7 +1685,7 @@ window.ATM10_MODS=[
   {
     "name": "FTB XMod Compat",
     "cat": "アドオン・連携",
-    "desc": "v21.1.14 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "ftbxmodcompat",
     "version": "21.1.14",
     "modrinthHash": "8dc3db7b8aa93eabac54237c5d53bfea15f92ba5",
@@ -1694,7 +1694,7 @@ window.ATM10_MODS=[
   {
     "name": "Fuel Goes Here",
     "cat": "UI・便利",
-    "desc": "v1.21.1-1.2.0 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "fuelgoeshere",
     "version": "1.21.1-1.2.0",
     "modrinthHash": "8b5f1c77adb52641189961896e10aa47399eccde",
@@ -1703,7 +1703,7 @@ window.ATM10_MODS=[
   {
     "name": "Functional Storage",
     "cat": "収納・物流",
-    "desc": "大量素材向けドロワー",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "functionalstorage",
     "version": "1.21.1-1.5.8",
     "modrinthHash": "f5978bb49b71e94d7063502c0fad0202ebbefbcc",
@@ -1712,7 +1712,7 @@ window.ATM10_MODS=[
   {
     "name": "Fusion",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.3.16 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "fusion",
     "version": "1.3.16",
     "modrinthHash": "c3cd7c2718583aa5a12e8502c6b92e050bad0c19",
@@ -1721,7 +1721,7 @@ window.ATM10_MODS=[
   {
     "name": "Fzzy Config",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v0.7.7+fix1+1.21+neoforge / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "fzzy_config",
     "version": "0.7.7+fix1+1.21+neoforge",
     "modrinthHash": "aa04a2ddbce2f50b21d667d2f3e589f9e043e472",
@@ -1730,7 +1730,7 @@ window.ATM10_MODS=[
   {
     "name": "Gateways To Eternity",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "v5.1.0 / ATM10 8.6収録",
+    "desc": "新しいダンジョン・ボス・冒険要素を追加するMOD",
     "modId": "gateways",
     "version": "5.1.0",
     "modrinthHash": "f91a593378209f527fe81e731ca60fe8f8da2319",
@@ -1739,7 +1739,7 @@ window.ATM10_MODS=[
   {
     "name": "GeckoLib 4",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v4.9.3 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "geckolib",
     "version": "4.9.3",
     "modrinthHash": "5cfe835472a5c5457ae9ac192d9d7b317454d5ac",
@@ -1748,7 +1748,7 @@ window.ATM10_MODS=[
   {
     "name": "Generator Galore",
     "cat": "工業・自動化",
-    "desc": "v1.21.1-1.7.0 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "generatorgalore",
     "version": "1.21.1-1.7.0",
     "modrinthHash": "65864a573723023ad2d86941a1baa00efb7eb756",
@@ -1757,7 +1757,7 @@ window.ATM10_MODS=[
   {
     "name": "Get It Together, Drops!",
     "cat": "UI・便利",
-    "desc": "v1.4 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "getittogetherdrops",
     "version": "1.4",
     "modrinthHash": "ead940a50f69313802960c497e252acd3956334f",
@@ -1766,7 +1766,7 @@ window.ATM10_MODS=[
   {
     "name": "Glassential-renewed",
     "cat": "建築・装飾",
-    "desc": "v3.4.7 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "glassential",
     "version": "3.4.7",
     "modrinthHash": "ec55e7198dedf12105430a602180a6fbcb226451",
@@ -1775,7 +1775,7 @@ window.ATM10_MODS=[
   {
     "name": "Glodium",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.21-2.2-neoforge / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "glodium",
     "version": "1.21-2.2-neoforge",
     "modrinthHash": "9f61a3162665ad0b37f6f268339ac98097af1a87",
@@ -1784,7 +1784,7 @@ window.ATM10_MODS=[
   {
     "name": "Gravitational Modulating Additional Unit",
     "cat": "アドオン・連携",
-    "desc": "v6.4 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "gmut",
     "version": "6.4",
     "modrinthHash": "244d8b57aa7d34e247f3dd09cacf647a9ba1cfab",
@@ -1793,7 +1793,7 @@ window.ATM10_MODS=[
   {
     "name": "GuideME",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v21.1.22 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "guideme",
     "version": "21.1.22",
     "modrinthHash": "eb2f531c91566a0f119b4b3a3acd927b48b6b27e",
@@ -1802,7 +1802,7 @@ window.ATM10_MODS=[
   {
     "name": "Handcrafted",
     "cat": "建築・装飾",
-    "desc": "v4.0.3 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "handcrafted",
     "version": "4.0.3",
     "modrinthHash": "8ecd27f1d66f9b742cfae3c8ffa773765f574b52",
@@ -1811,7 +1811,7 @@ window.ATM10_MODS=[
   {
     "name": "Hardened Armadillos",
     "cat": "モブ・ペット・NPC",
-    "desc": "v1.21.1-0.2.0 / ATM10 8.6収録",
+    "desc": "新しいモブ・ペット・NPC要素を追加するMOD",
     "modId": "hardenedarmadillos",
     "version": "1.21.1-0.2.0",
     "modrinthHash": "1c9a37d6fe172580af5142c66b9157d21aa6c5f7",
@@ -1820,7 +1820,7 @@ window.ATM10_MODS=[
   {
     "name": "Hellish Trials",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "v1.0.5 / ATM10 8.6収録",
+    "desc": "新しいダンジョン・ボス・冒険要素を追加するMOD",
     "modId": "hellish_trials",
     "version": "1.0.5",
     "modrinthHash": "0c03bf04e99b3e8a310c9f5b6f3e7613e3b69528",
@@ -1829,7 +1829,7 @@ window.ATM10_MODS=[
   {
     "name": "Hey Berry! SHUT UP",
     "cat": "UI・便利",
-    "desc": "v1.21.0-2.0.4 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "heyberryshutup",
     "version": "1.21.0-2.0.4",
     "modrinthHash": "a897b4ac33d0fc5a2a533d56381c272f1e49520b",
@@ -1838,7 +1838,7 @@ window.ATM10_MODS=[
   {
     "name": "Hostile Neural Networks",
     "cat": "工業・自動化",
-    "desc": "モブ素材の自動化",
+    "desc": "敵モブ素材を機械で自動生産できるようにするMOD",
     "modId": "hostilenetworks",
     "version": "6.5.1",
     "modrinthHash": "5e5db7d37f1b0244183613cf7e594bd69a1b31b4",
@@ -1847,7 +1847,7 @@ window.ATM10_MODS=[
   {
     "name": "I'm Fast",
     "cat": "軽量化・管理",
-    "desc": "v1.0.3 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "imfast",
     "version": "1.0.3",
     "modrinthHash": "f8e92ef61de3751f619238eed5ae9952b5a049d0",
@@ -1856,7 +1856,7 @@ window.ATM10_MODS=[
   {
     "name": "Ice and Fire",
     "cat": "モブ・ペット・NPC",
-    "desc": "ドラゴン・強敵",
+    "desc": "ドラゴンなどの強力なモブや装備を追加する冒険MOD",
     "modId": "iceandfire",
     "version": "2.0-beta.17",
     "modrinthHash": "a14c9ca16da7a108bb454000e560a0f8495ff0fe",
@@ -1865,7 +1865,7 @@ window.ATM10_MODS=[
   {
     "name": "Iceberg",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.3.2 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "iceberg",
     "version": "1.3.2",
     "modrinthHash": "f6014d198be9503573cd9cb41cc789d282768ad8",
@@ -1874,7 +1874,7 @@ window.ATM10_MODS=[
   {
     "name": "Illager-Warship",
     "cat": "モブ・ペット・NPC",
-    "desc": "v1.0.1 / ATM10 8.6収録",
+    "desc": "新しいモブ・ペット・NPC要素を追加するMOD",
     "modId": "illagerwarship",
     "version": "1.0.1",
     "modrinthHash": "538db7de4264f6d07ca2a5e7a947777ad8216225",
@@ -1883,7 +1883,7 @@ window.ATM10_MODS=[
   {
     "name": "ImmediatelyFast",
     "cat": "軽量化・管理",
-    "desc": "v1.6.15+1.21.1 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "immediatelyfast",
     "version": "1.6.15+1.21.1",
     "modrinthHash": "f991166f7c82b493481c876e3c83c9fac4159671",
@@ -1892,7 +1892,7 @@ window.ATM10_MODS=[
   {
     "name": "Immersive Energistics",
     "cat": "アドオン・連携",
-    "desc": "v1.1.0-beta / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "immeng",
     "version": "1.1.0-beta",
     "modrinthHash": "05aac40c5c9570946db540fabbb702898ca294d4",
@@ -1901,7 +1901,7 @@ window.ATM10_MODS=[
   {
     "name": "Immersive Engineering",
     "cat": "工業・自動化",
-    "desc": "大型工業",
+    "desc": "リアル寄りの大型機械・配線・工業設備を追加するMOD",
     "modId": "immersiveengineering",
     "version": "12.4.2-194",
     "modrinthHash": "a4e90c2df8009040f6d022433c5d76635944dd59",
@@ -1910,7 +1910,7 @@ window.ATM10_MODS=[
   {
     "name": "InControl",
     "cat": "軽量化・管理",
-    "desc": "v1.21-10.3.1 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "incontrol",
     "version": "1.21-10.3.1",
     "modrinthHash": "38c9f98088c926fce07901251963a75c3b101491",
@@ -1919,7 +1919,7 @@ window.ATM10_MODS=[
   {
     "name": "Industrial Foregoing",
     "cat": "工業・自動化",
-    "desc": "v1.21-3.6.39 / ATM10 8.6収録",
+    "desc": "農業・モブ処理・資源生産を自動化する工業MOD",
     "modId": "industrialforegoing",
     "version": "1.21-3.6.39",
     "modrinthHash": "a653f5c2b56f51c82d008b473f2b89aeff5747fd",
@@ -1928,7 +1928,7 @@ window.ATM10_MODS=[
   {
     "name": "Industrial Foregoing Souls",
     "cat": "アドオン・連携",
-    "desc": "v1.10.7 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "industrialforegoingsouls",
     "version": "1.10.7",
     "modrinthHash": "ff5def0fd52ac755103a4871aafcf0b80f5a1a51",
@@ -1937,7 +1937,7 @@ window.ATM10_MODS=[
   {
     "name": "Industrialization Overdrive",
     "cat": "アドオン・連携",
-    "desc": "v1.15.1+1.21.1 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "industrialization_overdrive",
     "version": "1.15.1+1.21.1",
     "modrinthHash": "f16686629b0bf96f2a152602c9480ecd0ae9b3ad",
@@ -1946,7 +1946,7 @@ window.ATM10_MODS=[
   {
     "name": "IntegratedCrafting",
     "cat": "工業・自動化",
-    "desc": "v1.8.1 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "integratedcrafting",
     "version": "1.8.1",
     "modrinthHash": "6aa31c305dcc6f0f6c2ccef1ad2eec62646a4fc8",
@@ -1955,7 +1955,7 @@ window.ATM10_MODS=[
   {
     "name": "IntegratedDynamics",
     "cat": "工業・自動化",
-    "desc": "v1.39.0 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "integrateddynamics",
     "version": "1.39.0",
     "modrinthHash": "5aaaa79700dbcc2d0352f6db1eaeecfb431fdccd",
@@ -1964,7 +1964,7 @@ window.ATM10_MODS=[
   {
     "name": "IntegratedScripting",
     "cat": "工業・自動化",
-    "desc": "v1.1.0 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "integratedscripting",
     "version": "1.1.0",
     "modrinthHash": "1d3bbfa5165b800aa9f9ed5f67e781f974bdd5ad",
@@ -1973,7 +1973,7 @@ window.ATM10_MODS=[
   {
     "name": "IntegratedTerminals",
     "cat": "アドオン・連携",
-    "desc": "v1.11.1 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "integratedterminals",
     "version": "1.11.1",
     "modrinthHash": "e67203486e3c749d231bb3ba04e0147d1d54c359",
@@ -1982,7 +1982,7 @@ window.ATM10_MODS=[
   {
     "name": "IntegratedTunnels",
     "cat": "工業・自動化",
-    "desc": "v1.13.1 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "integratedtunnels",
     "version": "1.13.1",
     "modrinthHash": "37c61731e4aedf7344b0957e1dfab7e38d214328",
@@ -1991,7 +1991,7 @@ window.ATM10_MODS=[
   {
     "name": "Interdimensional Wireless Transmitter",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "v1.21.1-0.1.5 / ATM10 8.6収録",
+    "desc": "新しいダンジョン・ボス・冒険要素を追加するMOD",
     "modId": "interdimensionalwirelesstransmitter",
     "version": "1.21.1-0.1.5",
     "modrinthHash": "a276ff4472856fc1cd5fca1b94abbe401fd2ed05",
@@ -2000,7 +2000,7 @@ window.ATM10_MODS=[
   {
     "name": "Invasive Optimizations",
     "cat": "軽量化・管理",
-    "desc": "v1.0.26 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "invasiveopts",
     "version": "1.0.26",
     "modrinthHash": "5d86d01e60c499fdd53298450c3276a6e19fbe23",
@@ -2009,7 +2009,7 @@ window.ATM10_MODS=[
   {
     "name": "Inventory Tweaks Refoxed",
     "cat": "収納・物流",
-    "desc": "v1.21.1-1.4.0 / ATM10 8.6収録",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "invtweaks",
     "version": "1.21.1-1.4.0",
     "modrinthHash": "26104f9735ead0d4defd09aa26110eca852d1610",
@@ -2018,7 +2018,7 @@ window.ATM10_MODS=[
   {
     "name": "Iris",
     "cat": "見た目・演出",
-    "desc": "v1.8.14-beta.1+mc1.21.1 / ATM10 8.6収録",
+    "desc": "見た目やアニメーション・演出を改善するMOD",
     "modId": "iris",
     "version": "1.8.14-beta.1+mc1.21.1",
     "modrinthHash": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
@@ -2027,7 +2027,7 @@ window.ATM10_MODS=[
   {
     "name": "IrisSearch",
     "cat": "見た目・演出",
-    "desc": "v1.8.4-neoforge / ATM10 8.6収録",
+    "desc": "見た目やアニメーション・演出を改善するMOD",
     "modId": "iris_search",
     "version": "1.8.4-neoforge",
     "modrinthHash": "9db118b12f4bf1a20221d054b8ed57bd1603993b",
@@ -2036,7 +2036,7 @@ window.ATM10_MODS=[
   {
     "name": "Iron Furnaces",
     "cat": "工業・自動化",
-    "desc": "v4.3.2 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "ironfurnaces",
     "version": "4.3.2",
     "modrinthHash": "9a40f949ec9794cdef79bdabb61a12a918613194",
@@ -2045,7 +2045,7 @@ window.ATM10_MODS=[
   {
     "name": "Iron Jetpacks",
     "cat": "移動・ワープ",
-    "desc": "v8.0.11 / ATM10 8.6収録",
+    "desc": "装備して空を飛べるジェットパックを追加するMOD",
     "modId": "ironjetpacks",
     "version": "8.0.11",
     "modrinthHash": "96bdaf7fa57b73a3c157edfc5d1afbfc2e23a65d",
@@ -2054,7 +2054,7 @@ window.ATM10_MODS=[
   {
     "name": "Iron's Gems 'n Jewelry",
     "cat": "装備・戦闘",
-    "desc": "v1.21.1-2.0.2 / ATM10 8.6収録",
+    "desc": "武器・防具・戦闘要素を拡張するMOD",
     "modId": "irons_jewelry",
     "version": "1.21.1-2.0.2",
     "modrinthHash": "2f8d934d04111037dcf3fe7b04c96aec892da744",
@@ -2063,7 +2063,7 @@ window.ATM10_MODS=[
   {
     "name": "Iron's Lib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.21.1-2.3.0 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "irons_lib",
     "version": "1.21.1-2.3.0",
     "modrinthHash": "539b49b1a3988d4084a80470f0cfa404258bf0d0",
@@ -2072,7 +2072,7 @@ window.ATM10_MODS=[
   {
     "name": "Iron's Spells 'n Spellbooks",
     "cat": "魔法",
-    "desc": "戦闘魔法・召喚",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "irons_spellbooks",
     "version": "1.21.1-3.16.3",
     "modrinthHash": "017fd8140c477f9ae602cf95594f1c23bef1d6e3",
@@ -2081,7 +2081,7 @@ window.ATM10_MODS=[
   {
     "name": "Item Collectors",
     "cat": "収納・物流",
-    "desc": "v1.1.10 / ATM10 8.6収録",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "itemcollectors",
     "version": "1.1.10",
     "modrinthHash": "2019bdbb89da0f61ce40448164bdd9a5b13cb2d7",
@@ -2090,7 +2090,7 @@ window.ATM10_MODS=[
   {
     "name": "Jade",
     "cat": "UI・便利",
-    "desc": "見ているブロック情報表示",
+    "desc": "見ているブロックやモブの情報を画面に表示するMOD",
     "modId": "jade",
     "version": "15.10.6+neoforge",
     "modrinthHash": "88ee316e68900080b017f60c12162e2731924cf8",
@@ -2099,7 +2099,7 @@ window.ATM10_MODS=[
   {
     "name": "JEI",
     "cat": "UI・便利",
-    "desc": "レシピ・用途検索",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "jei",
     "version": "19.70.0.469",
     "modrinthHash": "363f10ce1d8918381a125cc1e8d800caf1bcb40e",
@@ -2108,7 +2108,7 @@ window.ATM10_MODS=[
   {
     "name": "Jonn's Trophies",
     "cat": "魔法",
-    "desc": "v1.21.1-3.0.0 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "trophymanager",
     "version": "1.21.1-3.0.0",
     "modrinthHash": "a2ba03bcd77e413525f96f3a097e0d8338727675",
@@ -2117,7 +2117,7 @@ window.ATM10_MODS=[
   {
     "name": "JourneyMap",
     "cat": "UI・便利",
-    "desc": "ミニマップ＋全体マップ",
+    "desc": "ミニマップと全体マップを表示できる地図MOD",
     "modId": "journeymap",
     "version": "1.21.1-6.0.9",
     "modrinthHash": "3a5c86e620a7d5aa53b6e42ca4a1577bbba1d332",
@@ -2126,7 +2126,7 @@ window.ATM10_MODS=[
   {
     "name": "Jumpy Boats",
     "cat": "移動・ワープ",
-    "desc": "v1.21.0-1.0.5 / ATM10 8.6収録",
+    "desc": "移動やワープを便利にするMOD",
     "modId": "jumpboat",
     "version": "1.21.0-1.0.5",
     "modrinthHash": "8fa562264f3ffd030773b2744ff6b42c52080ce6",
@@ -2135,7 +2135,7 @@ window.ATM10_MODS=[
   {
     "name": "Jupiter",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v2.3.7 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "jupiter",
     "version": "2.3.7",
     "modrinthHash": "569fb484ea5c8e8d690945ad4cd132131a719751",
@@ -2144,7 +2144,7 @@ window.ATM10_MODS=[
   {
     "name": "Just Dire Things",
     "cat": "UI・便利",
-    "desc": "便利ツール・時間加速など",
+    "desc": "便利ツール・装置・時間操作など多機能な要素を追加するMOD",
     "modId": "justdirethings",
     "version": "1.5.7",
     "modrinthHash": "f0327d7d2f389020063849200a4128ac9dcb52da",
@@ -2153,7 +2153,7 @@ window.ATM10_MODS=[
   {
     "name": "Just Enough Archaeology",
     "cat": "アドオン・連携",
-    "desc": "v1.21.1-1.2.0 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "jearchaeology",
     "version": "1.21.1-1.2.0",
     "modrinthHash": "385e4937144b20c6cbf103945a73066f8dc1bc74",
@@ -2162,7 +2162,7 @@ window.ATM10_MODS=[
   {
     "name": "Just Enough Breeding",
     "cat": "アドオン・連携",
-    "desc": "v3.3.1 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "justenoughbreeding",
     "version": "3.3.1",
     "modrinthHash": "f75b1bc60dcdc6045b01e1f37746320a8c8ade67",
@@ -2171,7 +2171,7 @@ window.ATM10_MODS=[
   {
     "name": "Just Enough Mekanism Multiblocks",
     "cat": "アドオン・連携",
-    "desc": "v7.23 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "jei_mekanism_multiblocks",
     "version": "7.23",
     "modrinthHash": "b991df7554af8532d507eeccdef3797bec78f958",
@@ -2180,7 +2180,7 @@ window.ATM10_MODS=[
   {
     "name": "Just Enough Professions (JEP)",
     "cat": "アドオン・連携",
-    "desc": "v4.0.5 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "justenoughprofessions",
     "version": "4.0.5",
     "modrinthHash": "439ea1baa5e3065e36e0e57422f22403918bb59f",
@@ -2189,7 +2189,7 @@ window.ATM10_MODS=[
   {
     "name": "Just Enough Stuff",
     "cat": "アドオン・連携",
-    "desc": "v1.21.1-1.4.0 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "jeistuff",
     "version": "1.21.1-1.4.0",
     "modrinthHash": "b82df5cb3d805af4a4f27d38e30750f0ae48d09d",
@@ -2198,7 +2198,7 @@ window.ATM10_MODS=[
   {
     "name": "Just Zoom",
     "cat": "UI・便利",
-    "desc": "v3.1.0 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "justzoom",
     "version": "3.1.0",
     "modrinthHash": "e8eb95e2ff3730a9cf0491b1221745e4b6eb4d45",
@@ -2207,7 +2207,7 @@ window.ATM10_MODS=[
   {
     "name": "KeyBind Bundles",
     "cat": "UI・便利",
-    "desc": "v1.5.0 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "keybindbundles",
     "version": "1.5.0",
     "modrinthHash": "afa2e96a75ade331588528ddf63983951f788e87",
@@ -2216,7 +2216,7 @@ window.ATM10_MODS=[
   {
     "name": "KeybindsPurger",
     "cat": "UI・便利",
-    "desc": "v1.4.0 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "keybindspurger",
     "version": "1.4.0",
     "modrinthHash": "8e1baa9ab8aa4b2efaefd39df54b241bd64533df",
@@ -2225,7 +2225,7 @@ window.ATM10_MODS=[
   {
     "name": "Konkrete",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.9.9 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "konkrete",
     "version": "1.9.9",
     "modrinthHash": "97771eb287d5ac7fe667d1df9493d5e54c8ca1fa",
@@ -2234,7 +2234,7 @@ window.ATM10_MODS=[
   {
     "name": "kotlinforforge-5.12.0-all",
     "cat": "前提MOD・ライブラリ",
-    "desc": " ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "",
     "version": "",
     "modrinthHash": "a2032c921e93a0ccb0db5d742167e3139c2de01b",
@@ -2243,7 +2243,7 @@ window.ATM10_MODS=[
   {
     "name": "KubeJS",
     "cat": "アドオン・連携",
-    "desc": "v2101.7.2-build.381 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "kubejs",
     "version": "2101.7.2-build.381",
     "modrinthHash": "c795402c73988ed0c03ce61767f9606aa1d606d8",
@@ -2252,7 +2252,7 @@ window.ATM10_MODS=[
   {
     "name": "KubeJS Tweaks",
     "cat": "アドオン・連携",
-    "desc": "v1.0.7 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "kubejstweaks",
     "version": "1.0.7",
     "modrinthHash": "c5d664b4c1e109c1e1c8c3a74c950acba14c059f",
@@ -2261,7 +2261,7 @@ window.ATM10_MODS=[
   {
     "name": "L_Ender's Cataclysm",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "大型ボス・伝説武器",
+    "desc": "大型ボスや高難度ダンジョンを追加する冒険MOD",
     "modId": "cataclysm",
     "version": "3.33",
     "modrinthHash": "f0310277167c82fd16a5c2bab220b5c5c262f133",
@@ -2270,7 +2270,7 @@ window.ATM10_MODS=[
   {
     "name": "Laser Bridges",
     "cat": "アドオン・連携",
-    "desc": "v6.3 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "laserbridges",
     "version": "6.3",
     "modrinthHash": "6f3ec7b8e77450ed0a0865e3ca646ab41464adf3",
@@ -2279,7 +2279,7 @@ window.ATM10_MODS=[
   {
     "name": "LaserIO",
     "cat": "工業・自動化",
-    "desc": "v1.9.11 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "laserio",
     "version": "1.9.11",
     "modrinthHash": "0545bff65926346c9663fe3c397029561a87400f",
@@ -2288,7 +2288,7 @@ window.ATM10_MODS=[
   {
     "name": "lionfishapi",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v3.1 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "lionfishapi",
     "version": "3.1",
     "modrinthHash": "353ca00ed118eb67cf11085abbbd699884722326",
@@ -2297,7 +2297,7 @@ window.ATM10_MODS=[
   {
     "name": "Lithostitched",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.8.1 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "lithostitched",
     "version": "1.8.1",
     "modrinthHash": "88cdded5b617e19b4d2676948b5550699de23578",
@@ -2306,7 +2306,7 @@ window.ATM10_MODS=[
   {
     "name": "Little Big Redstone",
     "cat": "工業・自動化",
-    "desc": "v1.9.13-1.21.1 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "little_big_redstone",
     "version": "1.9.13-1.21.1",
     "modrinthHash": "989fba9ee7f8ccf984a043a1018ed7ecb7b22d4a",
@@ -2315,7 +2315,7 @@ window.ATM10_MODS=[
   {
     "name": "Living Things",
     "cat": "モブ・ペット・NPC",
-    "desc": "v1.21.1-2.3.2 / ATM10 8.6収録",
+    "desc": "新しいモブ・ペット・NPC要素を追加するMOD",
     "modId": "livingthings",
     "version": "1.21.1-2.3.2",
     "modrinthHash": "5469c65df44ac30303f300988e5e78adc3a4476a",
@@ -2324,7 +2324,7 @@ window.ATM10_MODS=[
   {
     "name": "Load My F***ing Tags",
     "cat": "UI・便利",
-    "desc": "v1.1.1+1.21.9 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "lmft",
     "version": "1.1.1+1.21.9",
     "modrinthHash": "492d597ca216f9d099be112e77a9a5c7ed138770",
@@ -2333,7 +2333,7 @@ window.ATM10_MODS=[
   {
     "name": "LogisticsNetworks",
     "cat": "収納・物流",
-    "desc": "v1.18.0 / ATM10 8.6収録",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "logisticsnetworks",
     "version": "1.18.0",
     "modrinthHash": "04c209b145fad94ffd6a8355ba4fb7b2705307d9",
@@ -2342,7 +2342,7 @@ window.ATM10_MODS=[
   {
     "name": "Lootr",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "v1.21.1-1.11.38.127 / ATM10 8.6収録",
+    "desc": "新しいダンジョン・ボス・冒険要素を追加するMOD",
     "modId": "lootr",
     "version": "1.21.1-1.11.38.127",
     "modrinthHash": "7a305b581abd90e1a8b7c1bb5eb4511d2653aa58",
@@ -2351,7 +2351,7 @@ window.ATM10_MODS=[
   {
     "name": "Luminax",
     "cat": "建築・装飾",
-    "desc": "v1.3.1 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "luminax",
     "version": "1.3.1",
     "modrinthHash": "8ec996b9783d05d4c107a3ea727ff9c7d52ce452",
@@ -2360,7 +2360,7 @@ window.ATM10_MODS=[
   {
     "name": "Macaw's Bridges",
     "cat": "アドオン・連携",
-    "desc": "v3.1.2 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "mcwbridges",
     "version": "3.1.2",
     "modrinthHash": "71ece28129789a2123cf07e79938f488d8675bb2",
@@ -2369,7 +2369,7 @@ window.ATM10_MODS=[
   {
     "name": "Macaw's Doors",
     "cat": "建築・装飾",
-    "desc": "v1.1.5 / ATM10 8.6収録",
+    "desc": "多彩なドアを追加する建築MOD",
     "modId": "mcwdoors",
     "version": "1.1.5",
     "modrinthHash": "c127904f23db1a641dd9e065ec51c5c177cb4cd7",
@@ -2378,7 +2378,7 @@ window.ATM10_MODS=[
   {
     "name": "Macaw's Fences and Walls",
     "cat": "建築・装飾",
-    "desc": "v1.2.1 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "mcwfences",
     "version": "1.2.1",
     "modrinthHash": "b5580c3fc521ed8bf4db3e407bd590efc317f74d",
@@ -2387,7 +2387,7 @@ window.ATM10_MODS=[
   {
     "name": "Macaw's Furniture",
     "cat": "建築・装飾",
-    "desc": "v3.4.1 / ATM10 8.6収録",
+    "desc": "家具を多数追加する建築・装飾MOD",
     "modId": "mcwfurnitures",
     "version": "3.4.1",
     "modrinthHash": "3dccc819f14bcc60b3683edd82ca8c5e64964229",
@@ -2396,7 +2396,7 @@ window.ATM10_MODS=[
   {
     "name": "Macaw's Holidays",
     "cat": "建築・装飾",
-    "desc": "v1.1.2 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "mcwholidays",
     "version": "1.1.2",
     "modrinthHash": "fbe2d2239fdab916120357ca3c45f582ca34f71d",
@@ -2405,7 +2405,7 @@ window.ATM10_MODS=[
   {
     "name": "Macaw's Lights and Lamps",
     "cat": "建築・装飾",
-    "desc": "v1.1.5 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "mcwlights",
     "version": "1.1.5",
     "modrinthHash": "13c1107caf26b2c60d8626b3658b26cc7f634b38",
@@ -2414,7 +2414,7 @@ window.ATM10_MODS=[
   {
     "name": "Macaw's Paths and Pavings",
     "cat": "建築・装飾",
-    "desc": "v1.1.1 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "mcwpaths",
     "version": "1.1.1",
     "modrinthHash": "4bb7e1d28eef19f87438881b0f582a15297b95ae",
@@ -2423,7 +2423,7 @@ window.ATM10_MODS=[
   {
     "name": "Macaw's Roofs",
     "cat": "建築・装飾",
-    "desc": "v2.3.2 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "mcwroofs",
     "version": "2.3.2",
     "modrinthHash": "05806ff152fab56f7c1b4b215d772ea73611283d",
@@ -2432,7 +2432,7 @@ window.ATM10_MODS=[
   {
     "name": "Macaw's Stairs and Balconies",
     "cat": "建築・装飾",
-    "desc": "v1.0.2 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "mcwstairs",
     "version": "1.0.2",
     "modrinthHash": "1ee43d693c821efc955a74e551f94372af90a140",
@@ -2441,7 +2441,7 @@ window.ATM10_MODS=[
   {
     "name": "Macaw's Trapdoors",
     "cat": "建築・装飾",
-    "desc": "v1.1.5 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "mcwtrpdoors",
     "version": "1.1.5",
     "modrinthHash": "1f8b59e31f889f53b6296b42ee09d447e7e56620",
@@ -2450,7 +2450,7 @@ window.ATM10_MODS=[
   {
     "name": "Macaw's Windows",
     "cat": "建築・装飾",
-    "desc": "v2.4.2 / ATM10 8.6収録",
+    "desc": "多彩な窓を追加する建築MOD",
     "modId": "mcwwindows",
     "version": "2.4.2",
     "modrinthHash": "eb1d3c118acb450cc2fe14c2ce7ce247a1bca60c",
@@ -2459,7 +2459,7 @@ window.ATM10_MODS=[
   {
     "name": "Mahou Tsukai",
     "cat": "魔法",
-    "desc": "v1.21.1-v1.36.31 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "mahoutsukai",
     "version": "1.21.1-v1.36.31",
     "modrinthHash": "f08478d0a4ca206b9ca7c298910567515440bcb7",
@@ -2468,7 +2468,7 @@ window.ATM10_MODS=[
   {
     "name": "Mama's Herbs and Harvest",
     "cat": "農業・料理",
-    "desc": "v1.21.1-24 / ATM10 8.6収録",
+    "desc": "農業・食材・料理要素を追加するMOD",
     "modId": "herbsandharvest",
     "version": "1.21.1-24",
     "modrinthHash": "03f02b6164d800307f4afe0592a38a29c568be59",
@@ -2477,7 +2477,7 @@ window.ATM10_MODS=[
   {
     "name": "Mama's MerryMaking",
     "cat": "建築・装飾",
-    "desc": "v1.21.1-17 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "merrymaking",
     "version": "1.21.1-17",
     "modrinthHash": "fa0158ce772b0032509f63ebd0ece4e943bb3831",
@@ -2486,7 +2486,7 @@ window.ATM10_MODS=[
   {
     "name": "McJtyLib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.21-9.0.22 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "mcjtylib",
     "version": "1.21-9.0.22",
     "modrinthHash": "d4c3e722916c573eed03dcc9d9dc31c3e23b3037",
@@ -2495,7 +2495,7 @@ window.ATM10_MODS=[
   {
     "name": "ME Requester",
     "cat": "収納・物流",
-    "desc": "v1.21.1-1.5.0 / ATM10 8.6収録",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "merequester",
     "version": "1.21.1-1.5.0",
     "modrinthHash": "4c651fa3934775bb4f3e2e8768d39b543f4a3cae",
@@ -2504,7 +2504,7 @@ window.ATM10_MODS=[
   {
     "name": "Measurements",
     "cat": "建築・装飾",
-    "desc": "v3.0.3 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "measurements",
     "version": "3.0.3",
     "modrinthHash": "4c415df21ffe02b6619c204b84d20dbe94b5f3b1",
@@ -2513,7 +2513,7 @@ window.ATM10_MODS=[
   {
     "name": "MEGA Cells",
     "cat": "収納・物流",
-    "desc": "v4.11.0 / ATM10 8.6収録",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "megacells",
     "version": "4.11.0",
     "modrinthHash": "f0b1a44bf30c8a9e14e2fa7fce37360191aa55e8",
@@ -2522,7 +2522,7 @@ window.ATM10_MODS=[
   {
     "name": "Mekanism",
     "cat": "工業・自動化",
-    "desc": "鉱石処理・機械・QIO",
+    "desc": "機械・発電・鉱石処理などを追加する大型工業MOD",
     "modId": "mekanism",
     "version": "10.7.19",
     "modrinthHash": "b78945c40cfe7640408f3fd1e44da385a8c8b805",
@@ -2531,7 +2531,7 @@ window.ATM10_MODS=[
   {
     "name": "Mekanism Covers",
     "cat": "アドオン・連携",
-    "desc": "v1.3-BETA+1.21 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "mekanismcovers",
     "version": "1.3-BETA+1.21",
     "modrinthHash": "1cfb68fcc9b833af7b992024943dc1e8d45799af",
@@ -2540,7 +2540,7 @@ window.ATM10_MODS=[
   {
     "name": "Mekanism: Generators",
     "cat": "工業・自動化",
-    "desc": "発電系",
+    "desc": "Mekanism向けの発電設備を追加するアドオン",
     "modId": "mekanismgenerators",
     "version": "10.7.19",
     "modrinthHash": "44c4d8006597580ff7e4101b5a22f7b426cdcaf6",
@@ -2549,7 +2549,7 @@ window.ATM10_MODS=[
   {
     "name": "Mekanism: MoreMachine",
     "cat": "アドオン・連携",
-    "desc": "v1.4.2 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "mekmm",
     "version": "1.4.2",
     "modrinthHash": "7f5ad79707022186dfc5ffd0120150cabd3d333e",
@@ -2558,7 +2558,7 @@ window.ATM10_MODS=[
   {
     "name": "Mekanism: Tools",
     "cat": "装備・戦闘",
-    "desc": "Paxel・装備・武器",
+    "desc": "Mekanism素材の武器・防具・ツールを追加するアドオン",
     "modId": "mekanismtools",
     "version": "10.7.19",
     "modrinthHash": "4433b3eec0a5a0bf415d873e710a1cecea5850bc",
@@ -2567,7 +2567,7 @@ window.ATM10_MODS=[
   {
     "name": "Mekanistic Routers",
     "cat": "工業・自動化",
-    "desc": "v1.2.0 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "mekanisticrouters",
     "version": "1.2.0",
     "modrinthHash": "a3506c0c37f92a390f021affa752cf55cc0a0b12",
@@ -2576,7 +2576,7 @@ window.ATM10_MODS=[
   {
     "name": "Melody",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.0.10 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "melody",
     "version": "1.0.10",
     "modrinthHash": "e83052a92c4ca0016bcfe7f0207273983dc84698",
@@ -2585,7 +2585,7 @@ window.ATM10_MODS=[
   {
     "name": "memorysettings mod",
     "cat": "軽量化・管理",
-    "desc": "v6.0 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "memorysettings",
     "version": "6.0",
     "modrinthHash": "cf94148dab1e03ee5c737657efe0371f1132a145",
@@ -2594,7 +2594,7 @@ window.ATM10_MODS=[
   {
     "name": "mezz_config-1.21.1-neoforge-0.7.1-standalone",
     "cat": "前提MOD・ライブラリ",
-    "desc": " ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "",
     "version": "",
     "modrinthHash": "2382e29c9a0f44d4f4b9baa4cb3f6a356e048e60",
@@ -2603,7 +2603,7 @@ window.ATM10_MODS=[
   {
     "name": "MineColonies",
     "cat": "モブ・ペット・NPC",
-    "desc": "コロニー運営",
+    "desc": "NPCに街づくりや仕事をさせてコロニー運営を楽しむMOD",
     "modId": "minecolonies",
     "version": "1.1.1420-1.21.1-snapshot",
     "modrinthHash": "374f7095c4664e1b93bd306d08d222b34c419790",
@@ -2612,7 +2612,7 @@ window.ATM10_MODS=[
   {
     "name": "Mining Gadgets",
     "cat": "工業・自動化",
-    "desc": "v1.18.8 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "mininggadgets",
     "version": "1.18.8",
     "modrinthHash": "2f97c2d52b384a59d54ec68bd6271608a775ad30",
@@ -2621,7 +2621,7 @@ window.ATM10_MODS=[
   {
     "name": "MmmMmmMmmMmm",
     "cat": "UI・便利",
-    "desc": "v1.21-2.1.2 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "dummmmmmy",
     "version": "1.21-2.1.2",
     "modrinthHash": "87fb529cbb220a33fedf45a4a6f2269b8e00fffe",
@@ -2630,7 +2630,7 @@ window.ATM10_MODS=[
   {
     "name": "Mo' Structures",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.6.0+1.21.1 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "mostructures",
     "version": "1.6.0+1.21.1",
     "modrinthHash": "f374bd80196e5dfe1f3fc8f4703ce9c20334ff02",
@@ -2639,7 +2639,7 @@ window.ATM10_MODS=[
   {
     "name": "Mob Grinding Utils",
     "cat": "モブ・ペット・NPC",
-    "desc": "v1.1.10+mc1.21.1 / ATM10 8.6収録",
+    "desc": "新しいモブ・ペット・NPC要素を追加するMOD",
     "modId": "mob_grinding_utils",
     "version": "1.1.10+mc1.21.1",
     "modrinthHash": "3dffde016ec61eb3961453e7142c85d11a4f4127",
@@ -2648,7 +2648,7 @@ window.ATM10_MODS=[
   {
     "name": "Model Gap Fix",
     "cat": "見た目・演出",
-    "desc": "v1.21-1.10 / ATM10 8.6収録",
+    "desc": "見た目やアニメーション・演出を改善するMOD",
     "modId": "modelfix",
     "version": "1.21-1.10",
     "modrinthHash": "9608b1bff92e075ad8c2feb07f7ef095f6887117",
@@ -2657,7 +2657,7 @@ window.ATM10_MODS=[
   {
     "name": "Modern Dynamics",
     "cat": "工業・自動化",
-    "desc": "v0.9.6 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "moderndynamics",
     "version": "0.9.6",
     "modrinthHash": "3f206d55dc002f217a2a4e5b1cce9327fd67bfa6",
@@ -2666,7 +2666,7 @@ window.ATM10_MODS=[
   {
     "name": "Modern Industrialization",
     "cat": "工業・自動化",
-    "desc": "大型工業",
+    "desc": "複雑な生産ラインを構築する大型工業MOD",
     "modId": "modern_industrialization",
     "version": "2.5.12",
     "modrinthHash": "20be5747c0c7f175f691f77de6df055be86d1a7a",
@@ -2675,7 +2675,7 @@ window.ATM10_MODS=[
   {
     "name": "ModernFix",
     "cat": "軽量化・管理",
-    "desc": "メモリ・起動時間の最適化",
+    "desc": "メモリ使用や読み込みを改善する総合軽量化MOD",
     "modId": "modernfix",
     "version": "5.27.27+mc1.21.1",
     "modrinthHash": "52c008540c7dc2cc451f7e939a885d7462c9ae72",
@@ -2684,7 +2684,7 @@ window.ATM10_MODS=[
   {
     "name": "Modonomicon",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.123.0 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "modonomicon",
     "version": "1.123.0",
     "modrinthHash": "3971a5ade2595bfcb8a93f4baa2e6e834691e3cf",
@@ -2693,7 +2693,7 @@ window.ATM10_MODS=[
   {
     "name": "Modular Force Field System",
     "cat": "工業・自動化",
-    "desc": "v5.4.44 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "mffs",
     "version": "5.4.44",
     "modrinthHash": "b53874c0a6c4454ebd9ede32c8a27d2d42924f93",
@@ -2702,7 +2702,7 @@ window.ATM10_MODS=[
   {
     "name": "Modular Routers",
     "cat": "工業・自動化",
-    "desc": "v13.2.7 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "modularrouters",
     "version": "13.2.7",
     "modrinthHash": "d67d3df00b08ea5135326cf1a063ae3032a53114",
@@ -2711,7 +2711,7 @@ window.ATM10_MODS=[
   {
     "name": "ModularBees",
     "cat": "モブ・ペット・NPC",
-    "desc": "v1.21.1-3.4-neoforge / ATM10 8.6収録",
+    "desc": "新しいモブ・ペット・NPC要素を追加するMOD",
     "modId": "modularbees",
     "version": "1.21.1-3.4-neoforge",
     "modrinthHash": "22751f006a5608cd03b52a3b5faab992880e18fd",
@@ -2720,7 +2720,7 @@ window.ATM10_MODS=[
   {
     "name": "MonoLib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v4.1.2 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "monolib",
     "version": "4.1.2",
     "modrinthHash": "0bb1eb02b787cbf4a7caab91a8999cedc6ea4085",
@@ -2729,7 +2729,7 @@ window.ATM10_MODS=[
   {
     "name": "Moog's Structure Lib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v3.4.2 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "moogs_structures",
     "version": "3.4.2",
     "modrinthHash": "c379b8d5dc1a4b1e8987da1052d6b4de81354d72",
@@ -2738,7 +2738,7 @@ window.ATM10_MODS=[
   {
     "name": "MoogsEndStructures",
     "cat": "ワールド生成・構造物",
-    "desc": "v2.1.1 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "mes",
     "version": "2.1.1",
     "modrinthHash": "ef5f57f0e5d06a2f8bec5c073e01ddb061ad477a",
@@ -2747,7 +2747,7 @@ window.ATM10_MODS=[
   {
     "name": "MoogsNetherStructures",
     "cat": "ワールド生成・構造物",
-    "desc": "v3.1.1 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "mns",
     "version": "3.1.1",
     "modrinthHash": "78845cb7bccaa7812bacce4efdd5481b81b8c347",
@@ -2756,7 +2756,7 @@ window.ATM10_MODS=[
   {
     "name": "MoogsSoaringStructures",
     "cat": "ワールド生成・構造物",
-    "desc": "v2.2.0 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "mss",
     "version": "2.2.0",
     "modrinthHash": "1284c673b46a50b0557c2c018f677323484665f6",
@@ -2765,7 +2765,7 @@ window.ATM10_MODS=[
   {
     "name": "MoogsVoyagerStructures",
     "cat": "ワールド生成・構造物",
-    "desc": "v5.1.3 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "mvs",
     "version": "5.1.3",
     "modrinthHash": "6759fa57891f731e54f865c13ffa0601a829b76a",
@@ -2774,7 +2774,7 @@ window.ATM10_MODS=[
   {
     "name": "Moonlight Lib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.21.1-3.8.3 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "moonlight",
     "version": "1.21.1-3.8.3",
     "modrinthHash": "046821d548a1269164c792bab46d55798085c285",
@@ -2783,7 +2783,7 @@ window.ATM10_MODS=[
   {
     "name": "More Dragon Eggs",
     "cat": "モブ・ペット・NPC",
-    "desc": "v5.0 / ATM10 8.6収録",
+    "desc": "新しいモブ・ペット・NPC要素を追加するMOD",
     "modId": "moredragoneggs",
     "version": "5.0",
     "modrinthHash": "c9b26ad977aaa6c2d1bd1ad681edd77cf466537d",
@@ -2792,7 +2792,7 @@ window.ATM10_MODS=[
   {
     "name": "More Industrial Foregoing Addons",
     "cat": "アドオン・連携",
-    "desc": "v2.1.0 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "mifa",
     "version": "2.1.0",
     "modrinthHash": "b59f8679cae16ee38254cd30c2fa4977e4830661",
@@ -2801,7 +2801,7 @@ window.ATM10_MODS=[
   {
     "name": "More Overlays Updated",
     "cat": "UI・便利",
-    "desc": "v1.24.2 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "moreoverlays",
     "version": "1.24.2",
     "modrinthHash": "21e8bd61c5e146a9574266015d3f64621c2d9e18",
@@ -2810,7 +2810,7 @@ window.ATM10_MODS=[
   {
     "name": "More Red",
     "cat": "工業・自動化",
-    "desc": "v6.0.0.3 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "morered",
     "version": "6.0.0.3",
     "modrinthHash": "a69f18365301470c0fc2b07125c9ba3c10f270f6",
@@ -2819,7 +2819,7 @@ window.ATM10_MODS=[
   {
     "name": "More Red x CC:Tweaked Compat",
     "cat": "アドオン・連携",
-    "desc": "v1.21.1-1.3.0 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "moreredxcctcompat",
     "version": "1.21.1-1.3.0",
     "modrinthHash": "534c64c86798ca691f0565bbf3fe09c9795a12df",
@@ -2828,7 +2828,7 @@ window.ATM10_MODS=[
   {
     "name": "Mouse Tweaks",
     "cat": "UI・便利",
-    "desc": "インベントリ操作改善",
+    "desc": "インベントリ内のマウス操作を便利にするMOD",
     "modId": "mousetweaks",
     "version": "2.26.1",
     "modrinthHash": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
@@ -2837,7 +2837,7 @@ window.ATM10_MODS=[
   {
     "name": "MrCrayfish's Furniture Mod: Refurbished",
     "cat": "モブ・ペット・NPC",
-    "desc": "v1.0.22 / ATM10 8.6収録",
+    "desc": "新しいモブ・ペット・NPC要素を追加するMOD",
     "modId": "refurbished_furniture",
     "version": "1.0.22",
     "modrinthHash": "6c209e6b755ff26218efd55aedf2dea49183d29b",
@@ -2846,7 +2846,7 @@ window.ATM10_MODS=[
   {
     "name": "Multi-Piston",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.2.58-1.21.1 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "multipiston",
     "version": "1.2.58-1.21.1",
     "modrinthHash": "2b63be739da24247328e4052ec91c928230d0390",
@@ -2855,7 +2855,7 @@ window.ATM10_MODS=[
   {
     "name": "Mystical Agradditions",
     "cat": "アドオン・連携",
-    "desc": "v8.0.15 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "mysticalagradditions",
     "version": "8.0.15",
     "modrinthHash": "be6e652de107065342aa3f98945cc5b0b3fa000c",
@@ -2864,7 +2864,7 @@ window.ATM10_MODS=[
   {
     "name": "Mystical Agriculture",
     "cat": "農業・料理",
-    "desc": "v8.0.29 / ATM10 8.6収録",
+    "desc": "作物を育てて鉱石や素材を生産できるMOD",
     "modId": "mysticalagriculture",
     "version": "8.0.29",
     "modrinthHash": "4a774506f65899683aa40b92fec972ddcc4fdc4f",
@@ -2873,7 +2873,7 @@ window.ATM10_MODS=[
   {
     "name": "Mystical Customization",
     "cat": "アドオン・連携",
-    "desc": "v6.0.2 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "mysticalcustomization",
     "version": "6.0.2",
     "modrinthHash": "483c44e51b8f4c8dd24c239f945a819da766d219",
@@ -2882,7 +2882,7 @@ window.ATM10_MODS=[
   {
     "name": "Nature's Compass",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "v1.21.1-3.4.0-neoforge / ATM10 8.6収録",
+    "desc": "指定したバイオームを探せるコンパスMOD",
     "modId": "naturescompass",
     "version": "1.21.1-3.4.0-neoforge",
     "modrinthHash": "e19721873bebc4dbc1674bb101af39d0ea406b95",
@@ -2891,7 +2891,7 @@ window.ATM10_MODS=[
   {
     "name": "NaturesAura",
     "cat": "魔法",
-    "desc": "v41.10 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "naturesaura",
     "version": "41.10",
     "modrinthHash": "58e4f9a07e5320432d11aaa3d876337edeeeb8db",
@@ -2900,7 +2900,7 @@ window.ATM10_MODS=[
   {
     "name": "Neo Vitae",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "v1.1.53 / ATM10 8.6収録",
+    "desc": "新しいダンジョン・ボス・冒険要素を追加するMOD",
     "modId": "neovitae",
     "version": "1.1.53",
     "modrinthHash": "ab81374801ba4d9ac87133516d8c5dbd5d29ad97",
@@ -2909,7 +2909,7 @@ window.ATM10_MODS=[
   {
     "name": "NeoAuth",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.0.1 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "neo_auth",
     "version": "1.0.1",
     "modrinthHash": "1eeb2aad79e2d9bac1b1d793768eb0d3483358fe",
@@ -2918,7 +2918,7 @@ window.ATM10_MODS=[
   {
     "name": "NetherPortalFix",
     "cat": "移動・ワープ",
-    "desc": "v21.1.1 / ATM10 8.6収録",
+    "desc": "移動やワープを便利にするMOD",
     "modId": "netherportalfix",
     "version": "21.1.1",
     "modrinthHash": "7cf40ec774392823e709da7659a6d4a5a04c8c9d",
@@ -2927,7 +2927,7 @@ window.ATM10_MODS=[
   {
     "name": "No Chat Reports",
     "cat": "UI・便利",
-    "desc": "v1.21.1-v2.9.1 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "nochatreports",
     "version": "1.21.1-v2.9.1",
     "modrinthHash": "9edfc7861277ff661141304dc8216f83eacdd9af",
@@ -2936,7 +2936,7 @@ window.ATM10_MODS=[
   {
     "name": "No Villager Death Messages",
     "cat": "ワールド生成・構造物",
-    "desc": "v6.0.0 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "novillagerdm",
     "version": "6.0.0",
     "modrinthHash": "284694712ae9c5a17dfff4c0830048574996a229",
@@ -2945,7 +2945,7 @@ window.ATM10_MODS=[
   {
     "name": "Not Enough Glyphs",
     "cat": "アドオン・連携",
-    "desc": "v4.6.2 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "not_enough_glyphs",
     "version": "4.6.2",
     "modrinthHash": "32eea2c478a346ee7499f6a0db156241116f73e9",
@@ -2954,7 +2954,7 @@ window.ATM10_MODS=[
   {
     "name": "NotEnoughAnimations",
     "cat": "見た目・演出",
-    "desc": "v1.12.7 / ATM10 8.6収録",
+    "desc": "見た目やアニメーション・演出を改善するMOD",
     "modId": "notenoughanimations",
     "version": "1.12.7",
     "modrinthHash": "137a878ed276a3dfab2715df1864d14f60bd3237",
@@ -2963,7 +2963,7 @@ window.ATM10_MODS=[
   {
     "name": "Nullscape",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.2.14 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "nullscape",
     "version": "1.2.14",
     "modrinthHash": "ae8e1cbd5de6cf6f450bb44cd69cd284dad690dd",
@@ -2972,7 +2972,7 @@ window.ATM10_MODS=[
   {
     "name": "Observable",
     "cat": "軽量化・管理",
-    "desc": "v5.4.4 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "observable",
     "version": "5.4.4",
     "modrinthHash": "e17417eee213aac8291ff8bad1c6a5f710636b72",
@@ -2981,7 +2981,7 @@ window.ATM10_MODS=[
   {
     "name": "ObserverLib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.10.3 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "observerlib",
     "version": "1.10.3",
     "modrinthHash": "f8b357513c22b62f0cdbe0259305620541a45fa2",
@@ -2990,7 +2990,7 @@ window.ATM10_MODS=[
   {
     "name": "Occultism",
     "cat": "魔法",
-    "desc": "v1.227.0 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "occultism",
     "version": "1.227.0",
     "modrinthHash": "ac94231b96a6dcf96bfea789099a59ea11ef25db",
@@ -2999,7 +2999,7 @@ window.ATM10_MODS=[
   {
     "name": "Occultism KubeJS",
     "cat": "アドオン・連携",
-    "desc": "v1.11.0 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "occultism_kubejs",
     "version": "1.11.0",
     "modrinthHash": "d48b97b0cc58c9c75292a1d8eab2b7c1469ed8f7",
@@ -3008,7 +3008,7 @@ window.ATM10_MODS=[
   {
     "name": "OctoLib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v0.6.3.2 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "octolib",
     "version": "0.6.3.2",
     "modrinthHash": "8d6fb9f6702dbba1e6143ac36c571f54c981b005",
@@ -3017,7 +3017,7 @@ window.ATM10_MODS=[
   {
     "name": "Oh The Biomes We've Gone",
     "cat": "ワールド生成・構造物",
-    "desc": "v2.6.3 / ATM10 8.6収録",
+    "desc": "大量の新バイオームや植物を追加するMOD",
     "modId": "biomeswevegone",
     "version": "2.6.3",
     "modrinthHash": "693292b80590ea4cf3b4d3e180a6532eac71f546",
@@ -3026,7 +3026,7 @@ window.ATM10_MODS=[
   {
     "name": "Oh The Trees You'll Grow",
     "cat": "ワールド生成・構造物",
-    "desc": "v5.3.6 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "ohthetreesyoullgrow",
     "version": "5.3.6",
     "modrinthHash": "634fb85dd22dea5d2d5dc358ffc776ccc4a581a7",
@@ -3035,7 +3035,7 @@ window.ATM10_MODS=[
   {
     "name": "Omega Config Architectury",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.5.1 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "omegaconfig",
     "version": "1.5.1",
     "modrinthHash": "0840af96e66e88d4322ce4bb5c11c1b05a28ea56",
@@ -3044,7 +3044,7 @@ window.ATM10_MODS=[
   {
     "name": "OpenLoader",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v21.1.5 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "openloader",
     "version": "21.1.5",
     "modrinthHash": "b4b49fa0bbefcecd41aaba60aca38c3658ac2c46",
@@ -3053,7 +3053,7 @@ window.ATM10_MODS=[
   {
     "name": "Oracle Index",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.4.1 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "oracle_index",
     "version": "1.4.1",
     "modrinthHash": "2fabcb36b40c8b4ab363c4c26f5306a4d129abb5",
@@ -3062,7 +3062,7 @@ window.ATM10_MODS=[
   {
     "name": "Oritech",
     "cat": "工業・自動化",
-    "desc": "v1.2.13 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "oritech",
     "version": "1.2.13",
     "modrinthHash": "12515c78b29976bd25077deb7427852f63879ddc",
@@ -3071,7 +3071,7 @@ window.ATM10_MODS=[
   {
     "name": "Overlapless",
     "cat": "UI・便利",
-    "desc": "v1.21.1-1.2.0 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "overlapless",
     "version": "1.21.1-1.2.0",
     "modrinthHash": "972d00883bde994b3adc05614acd0f251fdb86ce",
@@ -3080,7 +3080,7 @@ window.ATM10_MODS=[
   {
     "name": "OverloadedArmorBar",
     "cat": "装備・戦闘",
-    "desc": "v2 / ATM10 8.6収録",
+    "desc": "武器・防具・戦闘要素を拡張するMOD",
     "modId": "overloadedarmorbar",
     "version": "2",
     "modrinthHash": "250b3f1a34bcaee383545761f102834475e86819",
@@ -3089,7 +3089,7 @@ window.ATM10_MODS=[
   {
     "name": "oωo",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v0.12.15.6-beta.1+1.21 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "owo",
     "version": "0.12.15.6-beta.1+1.21",
     "modrinthHash": "3a7f843ce3a4d24f8765a74bc5dde914b316b992",
@@ -3098,7 +3098,7 @@ window.ATM10_MODS=[
   {
     "name": "Pam's HarvestCraft - Crops",
     "cat": "農業・料理",
-    "desc": "v1.0.9 / ATM10 8.6収録",
+    "desc": "農業・食材・料理要素を追加するMOD",
     "modId": "pamhc2crops",
     "version": "1.0.9",
     "modrinthHash": "2a735b24c61a0007fe98de6cc2dc5d5fff4915a2",
@@ -3107,7 +3107,7 @@ window.ATM10_MODS=[
   {
     "name": "Pam's HarvestCraft - Food Core",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.0.4 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "大量の食材や料理レシピの基盤を追加するMOD ⚠単体削除は要確認",
     "modId": "pamhc2foodcore",
     "version": "1.0.4",
     "modrinthHash": "dc2b5671914879d4731034668028f4d8cbcd775c",
@@ -3116,7 +3116,7 @@ window.ATM10_MODS=[
   {
     "name": "Pam's HarvestCraft - Food Extended",
     "cat": "農業・料理",
-    "desc": "v1.0.0 / ATM10 8.6収録",
+    "desc": "農業・食材・料理要素を追加するMOD",
     "modId": "pamhc2foodextended",
     "version": "1.0.0",
     "modrinthHash": "0cf7f668fdedef93446f33215484913991185102",
@@ -3125,7 +3125,7 @@ window.ATM10_MODS=[
   {
     "name": "Pam's HarvestCraft - Trees",
     "cat": "農業・料理",
-    "desc": "v1.0.9 / ATM10 8.6収録",
+    "desc": "農業・食材・料理要素を追加するMOD",
     "modId": "pamhc2trees",
     "version": "1.0.9",
     "modrinthHash": "85d54e1d4d32f669d3f183945dc813360263ca91",
@@ -3134,7 +3134,7 @@ window.ATM10_MODS=[
   {
     "name": "Patchouli",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.21.1-93-NEOFORGE / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "patchouli",
     "version": "1.21.1-93-NEOFORGE",
     "modrinthHash": "5413bb9b8fc35ebe46b06b48bf9afafbd8471140",
@@ -3143,7 +3143,7 @@ window.ATM10_MODS=[
   {
     "name": "Pipez",
     "cat": "収納・物流",
-    "desc": "v1.21.1-1.2.31 / ATM10 8.6収録",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "pipez",
     "version": "1.21.1-1.2.31",
     "modrinthHash": "a5671f7e8d38dfc092ace4091250e8f9e1245e1e",
@@ -3152,7 +3152,7 @@ window.ATM10_MODS=[
   {
     "name": "Placebo",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v9.9.4 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "placebo",
     "version": "9.9.4",
     "modrinthHash": "007d52a42020a331d5272495f6d676e0ad1a2c13",
@@ -3161,7 +3161,7 @@ window.ATM10_MODS=[
   {
     "name": "Player Animator",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v2.0.4+1.21.1 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "playeranimator",
     "version": "2.0.4+1.21.1",
     "modrinthHash": "05be8ddcc78532b9a5520c718edc6c971cd0057c",
@@ -3170,7 +3170,7 @@ window.ATM10_MODS=[
   {
     "name": "PneumaticCraft: Repressurized",
     "cat": "工業・自動化",
-    "desc": "v8.2.24 / ATM10 8.6収録",
+    "desc": "圧縮空気を使った機械や自動化を追加する工業MOD",
     "modId": "pneumaticcraft",
     "version": "8.2.24",
     "modrinthHash": "bced402c1224d948554b1e8fcca2aa002c00864f",
@@ -3179,7 +3179,7 @@ window.ATM10_MODS=[
   {
     "name": "Pocket Storage",
     "cat": "収納・物流",
-    "desc": "v1.2.5 / ATM10 8.6収録",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "pocketstorage",
     "version": "1.2.5",
     "modrinthHash": "5240b7df92f0ec542947acf17a0bfc6b10bbe0f3",
@@ -3188,7 +3188,7 @@ window.ATM10_MODS=[
   {
     "name": "PolyLib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v2100.1.0-build.183 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "polylib",
     "version": "2100.1.0-build.183",
     "modrinthHash": "2e77cd8a795c3171d8327e6b1f1b6413565c8da1",
@@ -3197,7 +3197,7 @@ window.ATM10_MODS=[
   {
     "name": "Polymorph",
     "cat": "UI・便利",
-    "desc": "v1.2.0+1.21.1 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "polymorph",
     "version": "1.2.0+1.21.1",
     "modrinthHash": "fa6c5fa8a21229c85d564b47c73df7160b3bd4df",
@@ -3206,7 +3206,7 @@ window.ATM10_MODS=[
   {
     "name": "Polymorphic Energistics",
     "cat": "アドオン・連携",
-    "desc": "v0.4.1 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "polyeng",
     "version": "0.4.1",
     "modrinthHash": "4add4d9e854807ed2b10c0cabf972244f862b21f",
@@ -3215,7 +3215,7 @@ window.ATM10_MODS=[
   {
     "name": "PonderJS",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.21.1-2.4.0 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "ponderjs",
     "version": "1.21.1-2.4.0",
     "modrinthHash": "9c35c5c31a613d58fc06e591e455bccfc3de6022",
@@ -3224,7 +3224,7 @@ window.ATM10_MODS=[
   {
     "name": "PotionsMaster",
     "cat": "魔法",
-    "desc": "v1.0.1 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "potionsmaster",
     "version": "1.0.1",
     "modrinthHash": "3ccdba6e6e63f22dc67c18e309415b31846e94d6",
@@ -3233,7 +3233,7 @@ window.ATM10_MODS=[
   {
     "name": "Powah",
     "cat": "工業・自動化",
-    "desc": "v6.2.10 / ATM10 8.6収録",
+    "desc": "発電機・蓄電池・無線給電などを追加する電力MOD",
     "modId": "powah",
     "version": "6.2.10",
     "modrinthHash": "f134ab3e0ace3793abf93129e318eb817898a4e1",
@@ -3242,7 +3242,7 @@ window.ATM10_MODS=[
   {
     "name": "PrickleMC",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v21.1.11 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "prickle",
     "version": "21.1.11",
     "modrinthHash": "5174059ecf97340a0de5ef211b938de26c4eaa36",
@@ -3251,7 +3251,7 @@ window.ATM10_MODS=[
   {
     "name": "Prism",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.0.11 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "prism",
     "version": "1.0.11",
     "modrinthHash": "1ae6f7be2ba8f963344dbf27e552920a7bc7a35f",
@@ -3260,7 +3260,7 @@ window.ATM10_MODS=[
   {
     "name": "Productive Bees",
     "cat": "モブ・ペット・NPC",
-    "desc": "v1.21.1-13.14.0 / ATM10 8.6収録",
+    "desc": "さまざまな資源を生産する特殊な蜂を追加するMOD",
     "modId": "productivebees",
     "version": "1.21.1-13.14.0",
     "modrinthHash": "55cd26599e128242da4863c7396116ae7eadbfaa",
@@ -3269,7 +3269,7 @@ window.ATM10_MODS=[
   {
     "name": "Productive Metalworks",
     "cat": "工業・自動化",
-    "desc": "v1.21.1-1.15.1 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "productivemetalworks",
     "version": "1.21.1-1.15.1",
     "modrinthHash": "56fb61c28d5a1d053ae26abb3042bbfd75110c79",
@@ -3278,7 +3278,7 @@ window.ATM10_MODS=[
   {
     "name": "Productive Trees",
     "cat": "農業・料理",
-    "desc": "v1.21.1-1.1.1 / ATM10 8.6収録",
+    "desc": "農業・食材・料理要素を追加するMOD",
     "modId": "productivetrees",
     "version": "1.21.1-1.1.1",
     "modrinthHash": "33b7f304e4e13297fdbbef4822f8b178d73868cc",
@@ -3287,7 +3287,7 @@ window.ATM10_MODS=[
   {
     "name": "Pylons",
     "cat": "工業・自動化",
-    "desc": "v5.4.2 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "pylons",
     "version": "5.4.2",
     "modrinthHash": "7a17b8fda2557c9466bc871403ba3b6ea5990e58",
@@ -3296,7 +3296,7 @@ window.ATM10_MODS=[
   {
     "name": "QuarryPlus",
     "cat": "工業・自動化",
-    "desc": "v21.1.170 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "quarryplus",
     "version": "21.1.170",
     "modrinthHash": "9b99d31fe49f0286b41753d80d78f461d62d80af",
@@ -3305,7 +3305,7 @@ window.ATM10_MODS=[
   {
     "name": "Railcraft Reborn",
     "cat": "工業・自動化",
-    "desc": "v1.2.17 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "railcraft",
     "version": "1.2.17",
     "modrinthHash": "16ab615044f77dfda29c91395b89a91fe9489c9c",
@@ -3314,7 +3314,7 @@ window.ATM10_MODS=[
   {
     "name": "Ranged Pumps",
     "cat": "工業・自動化",
-    "desc": "v1.3.0 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "rangedpumps",
     "version": "1.3.0",
     "modrinthHash": "b2430e501d0c03d0464ec351e3e839cb2a56a06a",
@@ -3323,7 +3323,7 @@ window.ATM10_MODS=[
   {
     "name": "Rebind Narrator",
     "cat": "UI・便利",
-    "desc": "v2026.08.31 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "rebind_narrator",
     "version": "2026.08.31",
     "modrinthHash": "bcc4f0b32cd9c3619b82c65fb7eb47e1d95b2bfa",
@@ -3332,7 +3332,7 @@ window.ATM10_MODS=[
   {
     "name": "Rechiseled",
     "cat": "建築・装飾",
-    "desc": "v1.2.6 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "rechiseled",
     "version": "1.2.6",
     "modrinthHash": "a7ca83d2f99520233bfa9ce769a157fe05201639",
@@ -3341,7 +3341,7 @@ window.ATM10_MODS=[
   {
     "name": "Rechiseled: Chipped",
     "cat": "建築・装飾",
-    "desc": "v1.3 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "rechiseled_chipped",
     "version": "1.3",
     "modrinthHash": "bed4eb5415d67251ba6b0eca5d56eb0f5963a265",
@@ -3350,7 +3350,7 @@ window.ATM10_MODS=[
   {
     "name": "Rechiseled: Create",
     "cat": "建築・装飾",
-    "desc": "v1.1.1 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "rechiseledcreate",
     "version": "1.1.1",
     "modrinthHash": "6f7e53f39eb477d7cee8e21af215cd3db698deda",
@@ -3359,7 +3359,7 @@ window.ATM10_MODS=[
   {
     "name": "Redstone Pen",
     "cat": "工業・自動化",
-    "desc": "v1.11.42 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "redstonepen",
     "version": "1.11.42",
     "modrinthHash": "4c9a706061c0e303a02431905a4fbb63c28d14be",
@@ -3368,7 +3368,7 @@ window.ATM10_MODS=[
   {
     "name": "Refined Fluid Substitution",
     "cat": "アドオン・連携",
-    "desc": "v1.21.1-2.0.0 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "refinedfluidsubstitution",
     "version": "1.21.1-2.0.0",
     "modrinthHash": "085096029bd3e193cbca080b9af543ecbb651fa5",
@@ -3377,7 +3377,7 @@ window.ATM10_MODS=[
   {
     "name": "Refined Storage",
     "cat": "収納・物流",
-    "desc": "v2.0.9 / ATM10 8.6収録",
+    "desc": "アイテムをネットワークで一括管理できる収納MOD",
     "modId": "refinedstorage",
     "version": "2.0.9",
     "modrinthHash": "bf05b983968e75b5466a270c68d1fdc7ba2a5e77",
@@ -3386,7 +3386,7 @@ window.ATM10_MODS=[
   {
     "name": "Refined Storage - Curios Integration",
     "cat": "アドオン・連携",
-    "desc": "v1.0.0 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "refinedstorage_curios_integration",
     "version": "1.0.0",
     "modrinthHash": "410fcfeb37917eca553ef4db6ba3c5a239161268",
@@ -3395,7 +3395,7 @@ window.ATM10_MODS=[
   {
     "name": "Refined Storage - JEI Integration",
     "cat": "アドオン・連携",
-    "desc": "v1.0.0 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "refinedstorage_jei_integration",
     "version": "1.0.0",
     "modrinthHash": "c9c7f27cd0a7d33eefd56edfad2a033898af9e3d",
@@ -3404,7 +3404,7 @@ window.ATM10_MODS=[
   {
     "name": "Refined Storage - Mekanism Integration",
     "cat": "アドオン・連携",
-    "desc": "v1.2.0 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "refinedstorage_mekanism_integration",
     "version": "1.2.0",
     "modrinthHash": "2f153a2fe42a72897d114903dd38f654c2ba73f9",
@@ -3413,7 +3413,7 @@ window.ATM10_MODS=[
   {
     "name": "Refined Storage - Quartz Arsenal",
     "cat": "収納・物流",
-    "desc": "v1.0.8 / ATM10 8.6収録",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "refinedstorage_quartz_arsenal",
     "version": "1.0.8",
     "modrinthHash": "9cef673570c599ef6ab37934285e79f93e8640c4",
@@ -3422,7 +3422,7 @@ window.ATM10_MODS=[
   {
     "name": "Refined Types",
     "cat": "アドオン・連携",
-    "desc": "v1.21.1-0.3.2 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "refinedtypes",
     "version": "1.21.1-0.3.2",
     "modrinthHash": "ce9421742b454f0dbfc43bb99f315ac05e3d6ec0",
@@ -3431,7 +3431,7 @@ window.ATM10_MODS=[
   {
     "name": "Refined Wireless Upgrades",
     "cat": "アドオン・連携",
-    "desc": "v1.21.1-2.1.3 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "rsinsertexportupgrade",
     "version": "1.21.1-2.1.3",
     "modrinthHash": "7918225e65fb94b33b21054bd578fa16f624dc3b",
@@ -3440,7 +3440,7 @@ window.ATM10_MODS=[
   {
     "name": "Regions Unexplored",
     "cat": "ワールド生成・構造物",
-    "desc": "v0.5.9 / ATM10 8.6収録",
+    "desc": "多数の新しいバイオームを追加するワールド生成MOD",
     "modId": "regions_unexplored",
     "version": "0.5.9",
     "modrinthHash": "064c2da020731fadd07e095707320431df12288d",
@@ -3449,7 +3449,7 @@ window.ATM10_MODS=[
   {
     "name": "Relics",
     "cat": "装備・戦闘",
-    "desc": "v0.12.11 / ATM10 8.6収録",
+    "desc": "探索で入手できる特殊能力付きレリックを追加するMOD",
     "modId": "relics",
     "version": "0.12.11",
     "modrinthHash": "2a21b9d771375f8dca1dd43cc78f9ce05f804461",
@@ -3458,7 +3458,7 @@ window.ATM10_MODS=[
   {
     "name": "Reliquary Reincarnations",
     "cat": "魔法",
-    "desc": "v2.0.85 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "reliquary",
     "version": "2.0.85",
     "modrinthHash": "98a0992eb4f5e287af0e60caba8eaa85f8e50969",
@@ -3467,7 +3467,7 @@ window.ATM10_MODS=[
   {
     "name": "reliquified_artifacts",
     "cat": "アドオン・連携",
-    "desc": "v1.0.9 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "reliquified_artifacts",
     "version": "1.0.9",
     "modrinthHash": "3e194dd75e0431ef475576d2ab8948dc4359f8c0",
@@ -3476,7 +3476,7 @@ window.ATM10_MODS=[
   {
     "name": "Repeatable Trial Vaults",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "v1.0.3 / ATM10 8.6収録",
+    "desc": "新しいダンジョン・ボス・冒険要素を追加するMOD",
     "modId": "repeatable_trial_vaults",
     "version": "1.0.3",
     "modrinthHash": "8bee28857eef39ca7b9c101ecbe361d52c46c308",
@@ -3485,7 +3485,7 @@ window.ATM10_MODS=[
   {
     "name": "Repurposed Structures",
     "cat": "ワールド生成・構造物",
-    "desc": "v7.5.22+1.21.1-neoforge / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "repurposed_structures",
     "version": "7.5.22+1.21.1-neoforge",
     "modrinthHash": "a64f6b2d331d5c3a5feefcd18d23f4585a42b097",
@@ -3494,7 +3494,7 @@ window.ATM10_MODS=[
   {
     "name": "Resourceful Lib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v3.0.12 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "resourcefullib",
     "version": "3.0.12",
     "modrinthHash": "24389c8e48ff0e8594e4686b750c494c66a5f8df",
@@ -3503,7 +3503,7 @@ window.ATM10_MODS=[
   {
     "name": "Resourcefulconfig",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v3.0.11 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "resourcefulconfig",
     "version": "3.0.11",
     "modrinthHash": "6bf2b6ea9c071c00a2abcdc552667fb6f7d21031",
@@ -3512,7 +3512,7 @@ window.ATM10_MODS=[
   {
     "name": "Restrictions",
     "cat": "UI・便利",
-    "desc": "v1.21-7.0.3 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "restrictions",
     "version": "1.21-7.0.3",
     "modrinthHash": "168de074e62aee003f2eac2c15c42b896e1f589d",
@@ -3521,7 +3521,7 @@ window.ATM10_MODS=[
   {
     "name": "RFToolsBase",
     "cat": "工業・自動化",
-    "desc": "v1.21-6.0.11 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "rftoolsbase",
     "version": "1.21-6.0.11",
     "modrinthHash": "9614bdc12d6c633801b254a983d30dd4cbeb5aee",
@@ -3530,7 +3530,7 @@ window.ATM10_MODS=[
   {
     "name": "RFToolsBuilder",
     "cat": "工業・自動化",
-    "desc": "v1.21-7.0.8 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "rftoolsbuilder",
     "version": "1.21-7.0.8",
     "modrinthHash": "3e125cd4f1e2b489406ba8fb23cbba98376f66d8",
@@ -3539,7 +3539,7 @@ window.ATM10_MODS=[
   {
     "name": "RFToolsPower",
     "cat": "工業・自動化",
-    "desc": "v1.21-7.0.6 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "rftoolspower",
     "version": "1.21-7.0.6",
     "modrinthHash": "d32e54b4ee0e3fe176dd720772a8a5e20036147e",
@@ -3548,7 +3548,7 @@ window.ATM10_MODS=[
   {
     "name": "RFToolsStorage",
     "cat": "工業・自動化",
-    "desc": "v1.21-6.0.5 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "rftoolsstorage",
     "version": "1.21-6.0.5",
     "modrinthHash": "90334692c4f7efb1c17b5492bf00421100222b80",
@@ -3557,7 +3557,7 @@ window.ATM10_MODS=[
   {
     "name": "RFToolsUtility",
     "cat": "工業・自動化",
-    "desc": "v1.21-7.0.13 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "rftoolsutility",
     "version": "1.21-7.0.13",
     "modrinthHash": "6dfa91b68d741947780ef98844e20506c0916591",
@@ -3566,7 +3566,7 @@ window.ATM10_MODS=[
   {
     "name": "Rhino",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v2101.2.8-build.91 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "rhino",
     "version": "2101.2.8-build.91",
     "modrinthHash": "56eab1d464ed0811c64040c64bd047df5cbc3aad",
@@ -3575,7 +3575,7 @@ window.ATM10_MODS=[
   {
     "name": "Roots Classic",
     "cat": "魔法",
-    "desc": "v1.21.1-1.5.10 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "rootsclassic",
     "version": "1.21.1-1.5.10",
     "modrinthHash": "7d02ec46e4d276ebf556cdd529a75108b4724efd",
@@ -3584,7 +3584,7 @@ window.ATM10_MODS=[
   {
     "name": "ScalableCatsForce-NeoForge-3.7.1-build-11-with-library",
     "cat": "前提MOD・ライブラリ",
-    "desc": " ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "",
     "version": "",
     "modrinthHash": "b96d133a016dde480458d6102d66353c7eeacf6a",
@@ -3593,7 +3593,7 @@ window.ATM10_MODS=[
   {
     "name": "Searchables",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.0.2 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "searchables",
     "version": "1.0.2",
     "modrinthHash": "5b8a0b43a474c066371b2e16f9bfb88622552a74",
@@ -3602,7 +3602,7 @@ window.ATM10_MODS=[
   {
     "name": "SecurityCraft",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "v1.10.2.1 / ATM10 8.6収録",
+    "desc": "鍵・監視・防犯ブロックなどを追加するセキュリティMOD",
     "modId": "securitycraft",
     "version": "1.10.2.1",
     "modrinthHash": "8760079e80039f982f1a92d3ee9d60a2bcab3251",
@@ -3611,7 +3611,7 @@ window.ATM10_MODS=[
   {
     "name": "Shiny!",
     "cat": "装備・戦闘",
-    "desc": "v1.21.1-1.3.0 / ATM10 8.6収録",
+    "desc": "武器・防具・戦闘要素を拡張するMOD",
     "modId": "shiny",
     "version": "1.21.1-1.3.0",
     "modrinthHash": "fb0f224f2021a4661297b0b6caef703904a6371b",
@@ -3620,7 +3620,7 @@ window.ATM10_MODS=[
   {
     "name": "Shrink",
     "cat": "UI・便利",
-    "desc": "v2.0.1.47 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "shrink",
     "version": "2.0.1.47",
     "modrinthHash": "17407b525c0c70a0f6f03a08024a14058f645d01",
@@ -3629,7 +3629,7 @@ window.ATM10_MODS=[
   {
     "name": "Silent Gear",
     "cat": "装備・戦闘",
-    "desc": "v4.2.1.1 / ATM10 8.6収録",
+    "desc": "素材を組み合わせて自分好みの武器・道具を作るMOD",
     "modId": "silentgear",
     "version": "4.2.1.1",
     "modrinthHash": "928064b09748d6e963077c114d65f5ce79aff581",
@@ -3638,7 +3638,7 @@ window.ATM10_MODS=[
   {
     "name": "Silent Gear Metalworks",
     "cat": "装備・戦闘",
-    "desc": "v1.21.1-1.5.0 / ATM10 8.6収録",
+    "desc": "武器・防具・戦闘要素を拡張するMOD",
     "modId": "sgearmetalworks",
     "version": "1.21.1-1.5.0",
     "modrinthHash": "9685bfa855032fe52b06f992a1070fae94487e76",
@@ -3647,7 +3647,7 @@ window.ATM10_MODS=[
   {
     "name": "Silent Lib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v10.6.0 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "silentlib",
     "version": "10.6.0",
     "modrinthHash": "991055113a165bef7d0b620c091165d55f7dbb24",
@@ -3656,7 +3656,7 @@ window.ATM10_MODS=[
   {
     "name": "Silent's Gems",
     "cat": "資源・採掘",
-    "desc": "v5.1.3 / ATM10 8.6収録",
+    "desc": "鉱石・採掘・資源集めを拡張するMOD",
     "modId": "silentgems",
     "version": "5.1.3",
     "modrinthHash": "a296507e45f2a71cfc1e6cfcc6692340c4c4d913",
@@ -3665,7 +3665,7 @@ window.ATM10_MODS=[
   {
     "name": "Simple Backups",
     "cat": "軽量化・管理",
-    "desc": "v1.21-4.0.30 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "simplebackups",
     "version": "1.21-4.0.30",
     "modrinthHash": "fd9c1374463d2802b119fb5865e43f280573cb4c",
@@ -3674,7 +3674,7 @@ window.ATM10_MODS=[
   {
     "name": "Simple Magnets",
     "cat": "UI・便利",
-    "desc": "v1.1.12+c / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "simplemagnets",
     "version": "1.1.12+c",
     "modrinthHash": "abba7efcee3ae31bd3512147053279422e866ebf",
@@ -3683,7 +3683,7 @@ window.ATM10_MODS=[
   {
     "name": "Simple Weather",
     "cat": "見た目・演出",
-    "desc": "v1.0.13-hotfix / ATM10 8.6収録",
+    "desc": "見た目やアニメーション・演出を改善するMOD",
     "modId": "simple_weather",
     "version": "1.0.13-hotfix",
     "modrinthHash": "45ee8e8bb49c599bb3d7db7cdf6c91f90d13bb0c",
@@ -3692,7 +3692,7 @@ window.ATM10_MODS=[
   {
     "name": "Simply Light",
     "cat": "建築・装飾",
-    "desc": "v1.5.3 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "simplylight",
     "version": "1.5.3",
     "modrinthHash": "d85bfed3824cb66d258acf11c73edaf11d583223",
@@ -3701,7 +3701,7 @@ window.ATM10_MODS=[
   {
     "name": "SmartBrainLib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.16.11 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "smartbrainlib",
     "version": "1.16.11",
     "modrinthHash": "0310135a01eeceefbc7f1ab017498a65f3ad6836",
@@ -3710,7 +3710,7 @@ window.ATM10_MODS=[
   {
     "name": "SmithingTemplateViewer",
     "cat": "装備・戦闘",
-    "desc": "v1.0.4 / ATM10 8.6収録",
+    "desc": "武器・防具・戦闘要素を拡張するMOD",
     "modId": "smithingtemplateviewer",
     "version": "1.0.4",
     "modrinthHash": "4fea33926fafbd59f7434d1e4e64938ddee5d5db",
@@ -3719,7 +3719,7 @@ window.ATM10_MODS=[
   {
     "name": "Sodium",
     "cat": "軽量化・管理",
-    "desc": "v0.8.13+mc1.21.1 / ATM10 8.6収録",
+    "desc": "描画処理を軽量化してFPS改善を狙うパフォーマンスMOD",
     "modId": "sodium",
     "version": "0.8.13+mc1.21.1",
     "modrinthHash": "1757289be21ed18db5b0d90703fa3db1b2de5693",
@@ -3728,7 +3728,7 @@ window.ATM10_MODS=[
   {
     "name": "Sodium Extra",
     "cat": "アドオン・連携",
-    "desc": "v0.9.5+mc1.21.1 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "sodium_extra",
     "version": "0.9.5+mc1.21.1",
     "modrinthHash": "6ca433df0ad08ce8413582e75dcae7619414a068",
@@ -3737,7 +3737,7 @@ window.ATM10_MODS=[
   {
     "name": "Sophisticated Backpacks",
     "cat": "UI・便利",
-    "desc": "高機能バックパック",
+    "desc": "大容量でアップグレード可能な高機能バックパックMOD",
     "modId": "sophisticatedbackpacks",
     "version": "3.26.21",
     "modrinthHash": "d8858c4135c4be4b8f9db7454bb0086b40ddae9f",
@@ -3746,7 +3746,7 @@ window.ATM10_MODS=[
   {
     "name": "Sophisticated Backpacks Create Integration",
     "cat": "アドオン・連携",
-    "desc": "v0.2.3 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "sophisticatedbackpackscreateintegration",
     "version": "0.2.3",
     "modrinthHash": "6519e78e8aff212826d650b8d803f9a23e1dc1be",
@@ -3755,7 +3755,7 @@ window.ATM10_MODS=[
   {
     "name": "Sophisticated Core",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.5.35 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "sophisticatedcore",
     "version": "1.5.35",
     "modrinthHash": "a881afeeadfa9f0078dad6bc77dce3f0b422b954",
@@ -3764,7 +3764,7 @@ window.ATM10_MODS=[
   {
     "name": "Sophisticated Storage",
     "cat": "収納・物流",
-    "desc": "高機能ストレージ",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "sophisticatedstorage",
     "version": "1.6.18",
     "modrinthHash": "7b6b98482d8f1f7d1f586c601eb4eae652b63bed",
@@ -3773,7 +3773,7 @@ window.ATM10_MODS=[
   {
     "name": "Sophisticated Storage Create Integration",
     "cat": "アドオン・連携",
-    "desc": "v0.1.23 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "sophisticatedstoragecreateintegration",
     "version": "0.1.23",
     "modrinthHash": "f5ecb7f95b7a915f047e10ab016edba1c1ee703c",
@@ -3782,7 +3782,7 @@ window.ATM10_MODS=[
   {
     "name": "Sophisticated Storage In Motion",
     "cat": "収納・物流",
-    "desc": "v0.10.38 / ATM10 8.6収録",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "sophisticatedstorageinmotion",
     "version": "0.10.38",
     "modrinthHash": "0de98b31356c155f812082f57d4d49bebf6c5ff8",
@@ -3791,7 +3791,7 @@ window.ATM10_MODS=[
   {
     "name": "Soulplied Energistics",
     "cat": "アドオン・連携",
-    "desc": "v1.0.3 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "soulplied_energistics",
     "version": "1.0.3",
     "modrinthHash": "07f60de4a84fea4f5c37f956016e46ac13a0bf66",
@@ -3800,7 +3800,7 @@ window.ATM10_MODS=[
   {
     "name": "Spark",
     "cat": "軽量化・管理",
-    "desc": "TPS・負荷原因の確認",
+    "desc": "ATM10に収録されているMOD",
     "modId": "spark",
     "version": "1.10.124",
     "modrinthHash": "9430cc2ab64ff89d698be593769fb9f9ee4efae6",
@@ -3809,7 +3809,7 @@ window.ATM10_MODS=[
   {
     "name": "Spice of Life: Carrot Edition",
     "cat": "農業・料理",
-    "desc": "v1.16.6 / ATM10 8.6収録",
+    "desc": "農業・食材・料理要素を追加するMOD",
     "modId": "solcarrot",
     "version": "1.16.6",
     "modrinthHash": "32e9bbe18ae1f2f7f672ce08af51ec1928599182",
@@ -3818,7 +3818,7 @@ window.ATM10_MODS=[
   {
     "name": "Starbunclemania",
     "cat": "アドオン・連携",
-    "desc": "v1.5.9 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "starbunclemania",
     "version": "1.5.9",
     "modrinthHash": "20c56011923ca409da8ad11e2fd9b284f28d8009",
@@ -3827,7 +3827,7 @@ window.ATM10_MODS=[
   {
     "name": "Step Crafter",
     "cat": "工業・自動化",
-    "desc": "v1.21.1-0.1.10 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "stepcrafter",
     "version": "1.21.1-0.1.10",
     "modrinthHash": "d837ffac46c60fa788929ef0ef1bd2fe6c1bf6db",
@@ -3836,7 +3836,7 @@ window.ATM10_MODS=[
   {
     "name": "StevesCarts2",
     "cat": "工業・自動化",
-    "desc": "v1.2.18 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "stevescarts",
     "version": "1.2.18",
     "modrinthHash": "c613e2a17f012fd735ca72e8c726c5b9f108fb09",
@@ -3845,7 +3845,7 @@ window.ATM10_MODS=[
   {
     "name": "Storage Delight",
     "cat": "収納・物流",
-    "desc": "v26.09.17-1.21-neoforge / ATM10 8.6収録",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "storagedelight",
     "version": "26.09.17-1.21-neoforge",
     "modrinthHash": "1efd4c49d6f285001dae886c69fee72cd97f9945",
@@ -3854,7 +3854,7 @@ window.ATM10_MODS=[
   {
     "name": "Structory",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.3.17 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "structory",
     "version": "1.3.17",
     "modrinthHash": "8a9a1a1b3f74398310420b6fbe2c26ef142bed42",
@@ -3863,7 +3863,7 @@ window.ATM10_MODS=[
   {
     "name": "Structory: Towers",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.0.16 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "structory_towers",
     "version": "1.0.16",
     "modrinthHash": "ed22fe659cb3020f2e86b7619ce721714b9546be",
@@ -3872,7 +3872,7 @@ window.ATM10_MODS=[
   {
     "name": "Structurize",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.0.839-1.21.1 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "structurize",
     "version": "1.0.839-1.21.1",
     "modrinthHash": "2959f37afb78e987dcf7b7279ce7322baff308e1",
@@ -3881,7 +3881,7 @@ window.ATM10_MODS=[
   {
     "name": "Stylecolonies",
     "cat": "モブ・ペット・NPC",
-    "desc": "v1.15.68-1.21.1 / ATM10 8.6収録",
+    "desc": "新しいモブ・ペット・NPC要素を追加するMOD",
     "modId": "stylecolonies",
     "version": "1.15.68-1.21.1",
     "modrinthHash": "75c72f38afc02958a80c958555283e657d13c811",
@@ -3890,7 +3890,7 @@ window.ATM10_MODS=[
   {
     "name": "Super Factory Manager (SFM)",
     "cat": "魔法",
-    "desc": "v4.34.0 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "sfm",
     "version": "4.34.0",
     "modrinthHash": "1c170062c486bd25a1161571b6c3cf9e6371611b",
@@ -3899,7 +3899,7 @@ window.ATM10_MODS=[
   {
     "name": "SuperMartijn642's Config Library",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.1.8 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "supermartijn642configlib",
     "version": "1.1.8",
     "modrinthHash": "07452242e389975e8a88b97066f4bae6a4ebe574",
@@ -3908,7 +3908,7 @@ window.ATM10_MODS=[
   {
     "name": "SuperMartijn642's Core Lib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.1.26+a / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "supermartijn642corelib",
     "version": "1.1.26+a",
     "modrinthHash": "519506ced4c9126e1fbb2c7999636eec7d417e39",
@@ -3917,7 +3917,7 @@ window.ATM10_MODS=[
   {
     "name": "Supplementaries",
     "cat": "建築・装飾",
-    "desc": "v1.21.1-4.1.1 / ATM10 8.6収録",
+    "desc": "バニラ風の便利アイテムや装飾を大量に追加するMOD",
     "modId": "supplementaries",
     "version": "1.21.1-4.1.1",
     "modrinthHash": "b1e0c795341f98ce4980ef2d606f3b9f9ef38021",
@@ -3926,7 +3926,7 @@ window.ATM10_MODS=[
   {
     "name": "Sushi Go Crafting",
     "cat": "農業・料理",
-    "desc": "v0.6.7 / ATM10 8.6収録",
+    "desc": "農業・食材・料理要素を追加するMOD",
     "modId": "sushigocrafting",
     "version": "0.6.7",
     "modrinthHash": "a020812b02c09637948b26fed4f02d8ba366074e",
@@ -3935,7 +3935,7 @@ window.ATM10_MODS=[
   {
     "name": "Sussy Sniffers",
     "cat": "モブ・ペット・NPC",
-    "desc": "v1.21.1-0.1.3 / ATM10 8.6収録",
+    "desc": "新しいモブ・ペット・NPC要素を追加するMOD",
     "modId": "sussysniffers",
     "version": "1.21.1-0.1.3",
     "modrinthHash": "c7c838abeb62f6dc6b1c22336f2a96c592bc5948",
@@ -3944,7 +3944,7 @@ window.ATM10_MODS=[
   {
     "name": "Tempad",
     "cat": "移動・ワープ",
-    "desc": "v3.0.4 / ATM10 8.6収録",
+    "desc": "登録地点へ瞬間移動できるSF風ワープMOD",
     "modId": "tempad",
     "version": "3.0.4",
     "modrinthHash": "7a4d6837c6f7a4c9a8f4e7054952df25c148033e",
@@ -3953,7 +3953,7 @@ window.ATM10_MODS=[
   {
     "name": "TerraBlender",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v4.1.0.8 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "terrablender",
     "version": "4.1.0.8",
     "modrinthHash": "2016eed89eac0eb0510d2190c3b0b80bf4346191",
@@ -3962,7 +3962,7 @@ window.ATM10_MODS=[
   {
     "name": "Tesseract API",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.12.20-1.21.1 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "tesseract_api",
     "version": "1.12.20-1.21.1",
     "modrinthHash": "25ed2de62a32c7fba35701663f2c169ed368f942",
@@ -3971,7 +3971,7 @@ window.ATM10_MODS=[
   {
     "name": "The Aether",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "空の異世界・探索",
+    "desc": "空に広がる新ディメンションと冒険要素を追加するMOD",
     "modId": "aether",
     "version": "1.5.10",
     "modrinthHash": "5b5592989c6d2aabf80a9f100e18c258813db497",
@@ -3980,7 +3980,7 @@ window.ATM10_MODS=[
   {
     "name": "The Bumblezone",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "蜂の異世界",
+    "desc": "巨大な蜂の巣をテーマにした異世界を追加するMOD",
     "modId": "the_bumblezone",
     "version": "7.17.3+1.21.1-neoforge",
     "modrinthHash": "7d79d1c61a1c90ee622773bfe4b2311c29519783",
@@ -3989,7 +3989,7 @@ window.ATM10_MODS=[
   {
     "name": "The Undergarden",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "地下系異世界",
+    "desc": "地下世界をテーマにした新ディメンションを追加するMOD",
     "modId": "undergarden",
     "version": "0.9.6",
     "modrinthHash": "75f1753eefa0b7b8e3afd7377deaf9fe71392476",
@@ -3998,7 +3998,7 @@ window.ATM10_MODS=[
   {
     "name": "Theurgy",
     "cat": "魔法",
-    "desc": "v1.79.0 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "theurgy",
     "version": "1.79.0",
     "modrinthHash": "a4e4707a5396b15d1d51eaf44fb4765114adfb26",
@@ -4007,7 +4007,7 @@ window.ATM10_MODS=[
   {
     "name": "Theurgy KubeJS",
     "cat": "アドオン・連携",
-    "desc": "v1.6.0 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "theurgy_kubejs",
     "version": "1.6.0",
     "modrinthHash": "c1aff07b124b56aa8f45e746e76d48697b7147ee",
@@ -4016,7 +4016,7 @@ window.ATM10_MODS=[
   {
     "name": "Time In A Bottle",
     "cat": "UI・便利",
-    "desc": "v6.5.4 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "tiab",
     "version": "6.5.4",
     "modrinthHash": "3e6beaac5dbc48627263fee0a864db16eda53529",
@@ -4025,7 +4025,7 @@ window.ATM10_MODS=[
   {
     "name": "Titanium",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v4.0.52 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "titanium",
     "version": "4.0.52",
     "modrinthHash": "b46f625333c9c570eed9962a355f37687d39e731",
@@ -4034,7 +4034,7 @@ window.ATM10_MODS=[
   {
     "name": "Toast Control",
     "cat": "UI・便利",
-    "desc": "v9.0.1 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "toastcontrol",
     "version": "9.0.1",
     "modrinthHash": "33477c2db0479c9be33d1ca3b2fa47cf6c97988c",
@@ -4043,7 +4043,7 @@ window.ATM10_MODS=[
   {
     "name": "Tool Belt",
     "cat": "装備・戦闘",
-    "desc": "v2.2.10 / ATM10 8.6収録",
+    "desc": "武器・防具・戦闘要素を拡張するMOD",
     "modId": "toolbelt",
     "version": "2.2.10",
     "modrinthHash": "96862e5d8df67d63b749fc15d18262f3736d1828",
@@ -4052,7 +4052,7 @@ window.ATM10_MODS=[
   {
     "name": "Torchmaster",
     "cat": "UI・便利",
-    "desc": "v21.1.13 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "torchmaster",
     "version": "21.1.13",
     "modrinthHash": "b139713195dc65bbe66dcdbde87a0d84aa407b5a",
@@ -4061,7 +4061,7 @@ window.ATM10_MODS=[
   {
     "name": "Towns and Towers",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.13.11 / ATM10 8.6収録",
+    "desc": "村や前哨基地の種類を増やすワールド生成MOD",
     "modId": "t_and_t",
     "version": "1.13.11",
     "modrinthHash": "8f00e36a11568c0b66bbdf5c0e9ee492e511b303",
@@ -4070,7 +4070,7 @@ window.ATM10_MODS=[
   {
     "name": "Towntalk",
     "cat": "モブ・ペット・NPC",
-    "desc": "v1.2.0 / ATM10 8.6収録",
+    "desc": "新しいモブ・ペット・NPC要素を追加するMOD",
     "modId": "towntalk",
     "version": "1.2.0",
     "modrinthHash": "6866d898938bdde1a17fadee16983c0c6071eac6",
@@ -4079,7 +4079,7 @@ window.ATM10_MODS=[
   {
     "name": "Transfer Labels",
     "cat": "収納・物流",
-    "desc": "v0.1.9 / ATM10 8.6収録",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "transfer_labels",
     "version": "0.1.9",
     "modrinthHash": "b25faa4331f7f3e9f1fa133aa96f1e0a9a14ba52",
@@ -4088,7 +4088,7 @@ window.ATM10_MODS=[
   {
     "name": "Trash Cans",
     "cat": "収納・物流",
-    "desc": "v1.1.2 / ATM10 8.6収録",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "trashcans",
     "version": "1.1.2",
     "modrinthHash": "f165900a2a9de539da47ea0609a5c303e4625679",
@@ -4097,7 +4097,7 @@ window.ATM10_MODS=[
   {
     "name": "TrashSlot",
     "cat": "収納・物流",
-    "desc": "v21.1.11 / ATM10 8.6収録",
+    "desc": "収納・アイテム管理・物流を便利にするMOD",
     "modId": "trashslot",
     "version": "21.1.11",
     "modrinthHash": "7343e4b563feb79122c8373a0d5416182ca436a8",
@@ -4106,7 +4106,7 @@ window.ATM10_MODS=[
   {
     "name": "Tree Tap",
     "cat": "農業・料理",
-    "desc": "v1.21.1-0.4.6 / ATM10 8.6収録",
+    "desc": "農業・食材・料理要素を追加するMOD",
     "modId": "treetap",
     "version": "1.21.1-0.4.6",
     "modrinthHash": "d7423d6ac17c8298546261e6e210cafa2fb5ff79",
@@ -4115,7 +4115,7 @@ window.ATM10_MODS=[
   {
     "name": "Twilight Forest",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "黄昏の森・ダンジョン・ボス",
+    "desc": "黄昏の森ディメンションとダンジョン・ボスを追加するMOD",
     "modId": "twilightforest",
     "version": "4.8.3345",
     "modrinthHash": "9cfd4154928433e2f1f6cfc3deb48c284debb580",
@@ -4124,7 +4124,7 @@ window.ATM10_MODS=[
   {
     "name": "UI Library Mod",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.0.212-1.21.1-snapshot / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "blockui",
     "version": "1.0.212-1.21.1-snapshot",
     "modrinthHash": "985b739fb0e01ad0bc559c5cd41be45de5cfe2bf",
@@ -4133,7 +4133,7 @@ window.ATM10_MODS=[
   {
     "name": "Underground Villages Mod",
     "cat": "ワールド生成・構造物",
-    "desc": "v4.0.3 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "underground_villages",
     "version": "4.0.3",
     "modrinthHash": "7eb055cfadf940882aac57dcc4a7162774a53a95",
@@ -4142,7 +4142,7 @@ window.ATM10_MODS=[
   {
     "name": "Universal Grid",
     "cat": "工業・自動化",
-    "desc": "v1.21.1-0.3.3 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "universalgrid",
     "version": "1.21.1-0.3.3",
     "modrinthHash": "9c4a5d46f7e6f7cc00d63fa42e0db8f50ecc0e8c",
@@ -4151,7 +4151,7 @@ window.ATM10_MODS=[
   {
     "name": "Universal Sawmill",
     "cat": "建築・装飾",
-    "desc": "v1.21-1.9.0 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "sawmill",
     "version": "1.21-1.9.0",
     "modrinthHash": "fb13c5e2b0303bb162348dcce6754e8ad9d58d1d",
@@ -4160,7 +4160,7 @@ window.ATM10_MODS=[
   {
     "name": "Uranus",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v2.4.1-bugfix / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "uranus",
     "version": "2.4.1-bugfix",
     "modrinthHash": "ccdb021d6eb0f0699a7113c814d3886eac458874",
@@ -4169,7 +4169,7 @@ window.ATM10_MODS=[
   {
     "name": "Utilitarian",
     "cat": "UI・便利",
-    "desc": "v1.21.1-0.19.2 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "utilitarian",
     "version": "1.21.1-0.19.2",
     "modrinthHash": "b7727fad292c86085b10c5fd3ef89d2d48ac9f29",
@@ -4178,7 +4178,7 @@ window.ATM10_MODS=[
   {
     "name": "Utility vest",
     "cat": "装備・戦闘",
-    "desc": "v1.3.1 / ATM10 8.6収録",
+    "desc": "武器・防具・戦闘要素を拡張するMOD",
     "modId": "utilityvest",
     "version": "1.3.1",
     "modrinthHash": "ddeb7095722bdb97cf2819b8cb66ade2f2822f98",
@@ -4187,7 +4187,7 @@ window.ATM10_MODS=[
   {
     "name": "Valhelsia Core",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.1.5 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "valhelsia_core",
     "version": "1.1.5",
     "modrinthHash": "e7498e89bd7347c6d0f4411f55bd312490dfe814",
@@ -4196,7 +4196,7 @@ window.ATM10_MODS=[
   {
     "name": "Variants&Ventures",
     "cat": "モブ・ペット・NPC",
-    "desc": "v1.0.29 / ATM10 8.6収録",
+    "desc": "新しいモブ・ペット・NPC要素を追加するMOD",
     "modId": "variantsandventures",
     "version": "1.0.29",
     "modrinthHash": "b5b2bf38b0cd8623246619b3d00c9c1cbfe19276",
@@ -4205,7 +4205,7 @@ window.ATM10_MODS=[
   {
     "name": "Villages&Pillages",
     "cat": "ワールド生成・構造物",
-    "desc": "v2.0.0 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "villagesandpillages",
     "version": "2.0.0",
     "modrinthHash": "5093a1cdcf72cf188e4c8c899e9ae087a96b2a8f",
@@ -4214,7 +4214,7 @@ window.ATM10_MODS=[
   {
     "name": "Waystones",
     "cat": "移動・ワープ",
-    "desc": "登録地点へのワープ",
+    "desc": "登録した地点同士をワープ移動できるMOD",
     "modId": "waystones",
     "version": "21.1.46",
     "modrinthHash": "75718161662d9ec957ba22e10e497788ec1687ba",
@@ -4223,7 +4223,7 @@ window.ATM10_MODS=[
   {
     "name": "When Dungeons Arise",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "v2.1.68 / ATM10 8.6収録",
+    "desc": "世界中に巨大なダンジョンや建造物を生成するMOD",
     "modId": "dungeons_arise",
     "version": "2.1.68",
     "modrinthHash": "c651339154da7b9e9cf47a80fdef22c4d59cad5c",
@@ -4232,7 +4232,7 @@ window.ATM10_MODS=[
   {
     "name": "Wireless Chargers",
     "cat": "工業・自動化",
-    "desc": "v1.0.9+a / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "wirelesschargers",
     "version": "1.0.9+a",
     "modrinthHash": "129e88001446f07d8d7c790d169f26814346befb",
@@ -4241,7 +4241,7 @@ window.ATM10_MODS=[
   {
     "name": "Wither Skeleton Tweaks",
     "cat": "モブ・ペット・NPC",
-    "desc": "v10.1.1 / ATM10 8.6収録",
+    "desc": "新しいモブ・ペット・NPC要素を追加するMOD",
     "modId": "wstweaks",
     "version": "10.1.1",
     "modrinthHash": "eda07efc2f5e47492abe205295b182c219c6199f",
@@ -4250,7 +4250,7 @@ window.ATM10_MODS=[
   {
     "name": "Wits",
     "cat": "UI・便利",
-    "desc": "v1.3.1 / ATM10 8.6収録",
+    "desc": "操作や表示、日常プレイを便利にするMOD",
     "modId": "wits",
     "version": "1.3.1",
     "modrinthHash": "a03b6bd7d05bb1955036a9cd37e0e14121193d3e",
@@ -4259,7 +4259,7 @@ window.ATM10_MODS=[
   {
     "name": "XNet",
     "cat": "工業・自動化",
-    "desc": "v1.21-7.0.7 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "xnet",
     "version": "1.21-7.0.7",
     "modrinthHash": "3ee807801ee484ee06d53d0bdb9ed85a6f10abf5",
@@ -4268,7 +4268,7 @@ window.ATM10_MODS=[
   {
     "name": "XTones Reworked",
     "cat": "建築・装飾",
-    "desc": "v1.1.1-1.21.1 / ATM10 8.6収録",
+    "desc": "建築ブロックや家具・装飾を増やすMOD",
     "modId": "xtonesreworked",
     "version": "1.1.1-1.21.1",
     "modrinthHash": "2daa001d39b43ba379991b944e022ab365c74cfd",
@@ -4277,7 +4277,7 @@ window.ATM10_MODS=[
   {
     "name": "XyCraft Core",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v0.7.53 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "xycraft_core",
     "version": "0.7.53",
     "modrinthHash": "c734345c9c5eff8f50551a344fff6b5f1c14c6e7",
@@ -4286,7 +4286,7 @@ window.ATM10_MODS=[
   {
     "name": "XyCraft Machines",
     "cat": "工業・自動化",
-    "desc": "v0.7.53 / ATM10 8.6収録",
+    "desc": "機械・電力・自動化要素を追加する工業系MOD",
     "modId": "xycraft_machines",
     "version": "0.7.53",
     "modrinthHash": "db40db00830c67a33ac48c1dd9617f67069b22b4",
@@ -4295,7 +4295,7 @@ window.ATM10_MODS=[
   {
     "name": "XyCraft Override",
     "cat": "アドオン・連携",
-    "desc": "v0.7.53 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "xycraft_override",
     "version": "0.7.53",
     "modrinthHash": "0fe04397966d3a6a04fd65b6d55a8e6b5623b7be",
@@ -4304,7 +4304,7 @@ window.ATM10_MODS=[
   {
     "name": "XyCraft World",
     "cat": "ワールド生成・構造物",
-    "desc": "v0.7.53 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "xycraft_world",
     "version": "0.7.53",
     "modrinthHash": "100aed4d7cc9f10aa21f3571d9c367a4bd44cf6f",
@@ -4313,7 +4313,7 @@ window.ATM10_MODS=[
   {
     "name": "Yeetus Experimentus",
     "cat": "軽量化・管理",
-    "desc": "v87.0.0 / ATM10 8.6収録",
+    "desc": "ATM10に収録されているMOD",
     "modId": "yeetusexperimentus",
     "version": "87.0.0",
     "modrinthHash": "7132c346103d75a7c84da64b35b92e3a6f1ce3da",
@@ -4322,7 +4322,7 @@ window.ATM10_MODS=[
   {
     "name": "YetAnotherConfigLib",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v3.8.2+1.21.1-neoforge / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "yet_another_config_lib_v3",
     "version": "3.8.2+1.21.1-neoforge",
     "modrinthHash": "fe270c9f6e0a8142cf316944087f5109cef08bbb",
@@ -4331,7 +4331,7 @@ window.ATM10_MODS=[
   {
     "name": "YUNG's API",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.21.1-NeoForge-5.1.9 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "yungsapi",
     "version": "1.21.1-NeoForge-5.1.9",
     "modrinthHash": "2c4b740c8ad27bbcb2a21b85b64f011b809aed91",
@@ -4340,7 +4340,7 @@ window.ATM10_MODS=[
   {
     "name": "YUNG's Better Desert Temples",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.21.1-NeoForge-4.1.5 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "betterdeserttemples",
     "version": "1.21.1-NeoForge-4.1.5",
     "modrinthHash": "90529257dbd92558998c65178294bc7b2fd16a64",
@@ -4349,7 +4349,7 @@ window.ATM10_MODS=[
   {
     "name": "YUNG's Better Dungeons",
     "cat": "冒険・ボス・ダンジョン",
-    "desc": "v1.21.1-NeoForge-5.1.4 / ATM10 8.6収録",
+    "desc": "新しいダンジョン・ボス・冒険要素を追加するMOD",
     "modId": "betterdungeons",
     "version": "1.21.1-NeoForge-5.1.4",
     "modrinthHash": "73a660c13063450e555e5e2c015ae24d606b32b4",
@@ -4358,7 +4358,7 @@ window.ATM10_MODS=[
   {
     "name": "YUNG's Better End Island",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.21.1-NeoForge-3.1.2 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "betterendisland",
     "version": "1.21.1-NeoForge-3.1.2",
     "modrinthHash": "832f2c17425debe74a9f267f4136f1a0f0221d19",
@@ -4367,7 +4367,7 @@ window.ATM10_MODS=[
   {
     "name": "YUNG's Better Jungle Temples",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.21.1-NeoForge-3.1.2 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "betterjungletemples",
     "version": "1.21.1-NeoForge-3.1.2",
     "modrinthHash": "d6b7ce6cf351b09cbd23147ff166c35cfdc572e8",
@@ -4376,7 +4376,7 @@ window.ATM10_MODS=[
   {
     "name": "YUNG's Better Mineshafts",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.21.1-NeoForge-5.1.1 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "bettermineshafts",
     "version": "1.21.1-NeoForge-5.1.1",
     "modrinthHash": "6a14e1d8201f068ca87ef8333e471c5378955906",
@@ -4385,7 +4385,7 @@ window.ATM10_MODS=[
   {
     "name": "YUNG's Better Nether Fortresses",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.21.1-NeoForge-3.1.5 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "betterfortresses",
     "version": "1.21.1-NeoForge-3.1.5",
     "modrinthHash": "4061ece2141475227646649046fc14c2da505922",
@@ -4394,7 +4394,7 @@ window.ATM10_MODS=[
   {
     "name": "YUNG's Better Ocean Monuments",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.21.1-NeoForge-4.1.2 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "betteroceanmonuments",
     "version": "1.21.1-NeoForge-4.1.2",
     "modrinthHash": "fba629defdb92ad99ec4f411895afb6e19555a18",
@@ -4403,7 +4403,7 @@ window.ATM10_MODS=[
   {
     "name": "YUNG's Better Strongholds",
     "cat": "ワールド生成・構造物",
-    "desc": "v1.21.1-NeoForge-5.1.3 / ATM10 8.6収録",
+    "desc": "バイオームや建物・構造物を追加するMOD",
     "modId": "betterstrongholds",
     "version": "1.21.1-NeoForge-5.1.3",
     "modrinthHash": "5d06a5850af7c577612d4592706a8e156bbe1cbf",
@@ -4412,7 +4412,7 @@ window.ATM10_MODS=[
   {
     "name": "YUNG's Better Witch Huts",
     "cat": "魔法",
-    "desc": "v1.21.1-NeoForge-4.1.1 / ATM10 8.6収録",
+    "desc": "魔法・呪文・魔術システムを追加するMOD",
     "modId": "betterwitchhuts",
     "version": "1.21.1-NeoForge-4.1.1",
     "modrinthHash": "bbf6c91f4a2829c58bc024eaaab821986bc93de6",
@@ -4421,7 +4421,7 @@ window.ATM10_MODS=[
   {
     "name": "YUNG's Extras",
     "cat": "アドオン・連携",
-    "desc": "v1.21.1-NeoForge-5.1.1 / ATM10 8.6収録",
+    "desc": "既存MODに機能追加や連携を加えるアドオン",
     "modId": "yungsextras",
     "version": "1.21.1-NeoForge-5.1.1",
     "modrinthHash": "62833733aaf407f36bdacf648ed4b2ef9940662b",
@@ -4430,7 +4430,7 @@ window.ATM10_MODS=[
   {
     "name": "Zero CORE 2",
     "cat": "前提MOD・ライブラリ",
-    "desc": "v1.21.1-2.4.21 / ATM10 8.6収録 / ⚠ 単体削除は依存関係確認",
+    "desc": "他MODを動かすための前提・ライブラリ系MOD ⚠単体削除は要確認",
     "modId": "zerocore",
     "version": "1.21.1-2.4.21",
     "modrinthHash": "7df2558f45c3e41bebe86a5ee2b28d56007bdbda",
