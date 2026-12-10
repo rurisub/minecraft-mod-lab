@@ -104,12 +104,22 @@ window.addEventListener("beforeunload",()=>{try{presenceChannel?.untrack()}catch
 async function init(){
  let r=await sb.from("mod_items").select("*").eq("room_id",room);
  if(r.error){document.querySelector("#conn").textContent="接続エラー";console.error(r.error);return}
- const existing=new Set((r.data||[]).map(x=>x.mod_name));
+ const existingRows=r.data||[];
+ const existing=new Set(existingRows.map(x=>x.mod_name));
  const missing=BASE.filter(x=>!existing.has(x.name)).map(x=>db({...x,status:"pool",note:""}));
  for(let i=0;i<missing.length;i+=100){
    const part=missing.slice(i,i+100);
    const ins=await sb.from("mod_items").upsert(part,{onConflict:"room_id,mod_name"});
    if(ins.error){console.error(ins.error);break}
+ }
+ const baseByName=new Map(BASE.map(x=>[x.name,x]));
+ const categoryUpdates=existingRows
+   .filter(x=>baseByName.has(x.mod_name)&&baseByName.get(x.mod_name).cat&&x.category!==baseByName.get(x.mod_name).cat)
+   .map(x=>({...x,category:baseByName.get(x.mod_name).cat,description:baseByName.get(x.mod_name).desc||x.description,updated_at:new Date().toISOString()}));
+ for(let i=0;i<categoryUpdates.length;i+=100){
+   const part=categoryUpdates.slice(i,i+100);
+   const up=await sb.from("mod_items").upsert(part,{onConflict:"room_id,mod_name"});
+   if(up.error){console.error(up.error);break}
  }
  await refresh();
  document.querySelector("#conn").textContent="リアルタイム";document.querySelector("#conn").className="live";
@@ -130,7 +140,7 @@ function card(x){
  const e=document.createElement("article");e.className="card";e.dataset.cat=x.cat;e.dataset.search=(x.name+" "+x.cat+" "+x.desc+" "+x.note).toLowerCase();
  const fs=favs(x.name);
  e.innerHTML='<div class="top"><div><div class="name"></div><div class="cat"></div></div><button class="star"></button></div><div class="desc"></div><div class="favline"></div><div class="actions"><button>残す</button><button>検討</button><button>外す</button></div><input class="note" placeholder="通話メモ…"><div class="who"></div>';
- e.querySelector(".name").textContent=x.name;const isOfficial=OFFICIAL_NAMES.has(x.name);e.querySelector(".cat").textContent=(x.cat==="ATM10収録"?"未分類（ATM10収録）":x.cat+(isOfficial?" · ATM10":" · 追加候補"));e.querySelector(".desc").textContent=x.desc||"";
+ e.querySelector(".name").textContent=x.name;const isOfficial=OFFICIAL_NAMES.has(x.name);const isLib=x.cat==="前提MOD・ライブラリ";e.querySelector(".cat").textContent=(isLib?"⚠ "+x.cat:x.cat)+(isOfficial?" · ATM10":" · 追加候補");e.querySelector(".desc").textContent=x.desc||"";
  const st=e.querySelector(".star");st.textContent=mine(x.name)?"★":"☆";st.classList.toggle("on",mine(x.name));st.onclick=()=>toggleFav(x.name);
  const line=e.querySelector(".favline");const cnt=document.createElement("span");cnt.className="favcount";cnt.textContent="★ "+fs.length;line.appendChild(cnt);
  fs.sort((a,b)=>(a.user_name||"").localeCompare(b.user_name||"","ja")).forEach(f=>{const c=document.createElement("span");c.className="chip";const d=document.createElement("span");d.className="dot";d.style.setProperty("--h",hue(f.user_id||f.user_name));d.textContent=[...(f.user_name||"?")][0];const t=document.createElement("span");t.textContent=f.user_name||"匿名";c.append(d,t);line.appendChild(c)});
