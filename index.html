@@ -53,6 +53,7 @@ input,select,button,textarea{font:inherit}input,select,textarea{background:#0f12
 <script src="./mods-data.js"></script>
 <script>
 const BASE=window.ATM10_MODS||[];
+const BASE_BY_NAME=new Map(BASE.map(x=>[x.name,x]));
 const OFFICIAL_NAMES=new Set(BASE.map(x=>x.name));
 const cfg=window.MOD_LAB_CONFIG;
 const sb=supabase.createClient(cfg.supabaseUrl,cfg.supabaseKey);
@@ -69,7 +70,7 @@ const favs=n=>favorites.filter(f=>f.mod_name===n);
 const mine=n=>favorites.some(f=>f.mod_name===n&&f.user_id===uid);
 const hue=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))%360;return h};
 const status=s=>["pool","keep","maybe","drop"].includes(s)?s:"pool";
-const row=x=>({name:x.mod_name,cat:x.category,desc:x.description,status:status(x.status),note:x.note||"",updated_by:x.updated_by||""});
+const row=x=>{const meta=BASE_BY_NAME.get(x.mod_name);return {name:x.mod_name,cat:meta?.cat||x.category,desc:meta?.desc||x.description,status:status(x.status),note:x.note||"",updated_by:x.updated_by||""}};
 const db=x=>({room_id:room,mod_name:x.name,category:x.cat||"その他",description:x.desc||"",wish:false,status:x.status||"pool",note:x.note||"",updated_by:myName(),updated_at:new Date().toISOString()});
 
 async function refresh(){
